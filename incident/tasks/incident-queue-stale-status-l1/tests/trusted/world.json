@@ -1,0 +1,146 @@
+{
+  "catalog": [
+    {
+      "id": "q-fb38084",
+      "kind": "image"
+    },
+    {
+      "id": "q-39ef7d0",
+      "kind": "image"
+    },
+    {
+      "id": "q-4967961",
+      "kind": "image"
+    },
+    {
+      "id": "q-6af00e4",
+      "kind": "billing"
+    },
+    {
+      "id": "q-1998655",
+      "kind": "image"
+    },
+    {
+      "id": "q-846c9fb",
+      "kind": "export"
+    },
+    {
+      "id": "q-226d9e9",
+      "kind": "export"
+    }
+  ],
+  "events": [
+    {
+      "event_id": "ev-23-q-846c9fb",
+      "job": "q-846c9fb",
+      "op": "retry",
+      "seq": 23
+    },
+    {
+      "event_id": "ev-3-q-fb38084",
+      "job": "q-fb38084",
+      "op": "complete",
+      "seq": 3
+    },
+    {
+      "event_id": "ev-7-q-39ef7d0",
+      "job": "q-39ef7d0",
+      "op": "retry",
+      "seq": 7
+    },
+    {
+      "event_id": "ev-25-q-846c9fb",
+      "job": "q-846c9fb",
+      "op": "start",
+      "seq": 25
+    },
+    {
+      "event_id": "ev-30-q-226d9e9",
+      "job": "q-226d9e9",
+      "op": "complete",
+      "seq": 30
+    },
+    {
+      "event_id": "ev-3-q-fb38084",
+      "job": "q-fb38084",
+      "op": "complete",
+      "seq": 3
+    },
+    {
+      "event_id": "ev-1-q-fb38084",
+      "job": "q-fb38084",
+      "op": "start",
+      "seq": 1
+    },
+    {
+      "event_id": "ev-20-q-846c9fb",
+      "job": "q-846c9fb",
+      "op": "start",
+      "seq": 20
+    },
+    {
+      "event_id": "ev-8-q-39ef7d0",
+      "job": "q-39ef7d0",
+      "op": "start",
+      "seq": 8
+    },
+    {
+      "event_id": "ev-1-q-fb38084",
+      "job": "q-fb38084",
+      "op": "start",
+      "seq": 1
+    },
+    {
+      "event_id": "ev-28-q-846c9fb",
+      "job": "q-846c9fb",
+      "op": "complete",
+      "seq": 28
+    },
+    {
+      "event_id": "ev-29-q-226d9e9",
+      "job": "q-226d9e9",
+      "op": "start",
+      "seq": 29
+    },
+    {
+      "event_id": "ev-11-q-4967961",
+      "job": "q-4967961",
+      "op": "start",
+      "seq": 11
+    },
+    {
+      "event_id": "ev-14-q-4967961",
+      "job": "q-4967961",
+      "op": "fail",
+      "seq": 14
+    },
+    {
+      "event_id": "ev-17-q-6af00e4",
+      "job": "q-6af00e4",
+      "op": "cancel",
+      "seq": 17
+    },
+    {
+      "event_id": "ev-4-q-39ef7d0",
+      "job": "q-39ef7d0",
+      "op": "start",
+      "seq": 4
+    }
+  ],
+  "family": "queue",
+  "sample_probe": {
+    "kinds": [
+      "billing",
+      "export",
+      "image"
+    ],
+    "limit": 2,
+    "statuses": [
+      "done",
+      "cancelled",
+      "pending",
+      "failed"
+    ],
+    "through_seq": 0
+  }
+}

@@ -1,0 +1,4130 @@
+{
+  "counts": {
+    "families": 6,
+    "fixtures": 240,
+    "tasks": 60
+  },
+  "schema": "private-sql-rl-v1",
+  "tasks": [
+    {
+      "difficulty": "easy",
+      "family": "orders",
+      "files": {
+        "environment/Dockerfile": "e055a9097df9828ceaaba61a2abb6722652025b7ed816362b974ba04f12f4d37",
+        "environment/input.db": "07827360e694e089aaa3231a9d69c67c654e1839dfbacf76a50bc51c705467bc",
+        "environment/schema.sql": "4f06d3952e58b81813d8941c11872eb8774db6c210dfb35976c876ba780fc6a0",
+        "instruction.md": "94f28744cbb49dd9dda3991a24be4aa7497ebc867a5483f9f9f6d4b8366a6038",
+        "solution/reference.sql": "a64662c3330d04e6163c8e517454efd396f1a75a03bcca710eef859c611048aa",
+        "solution/solve.sh": "14b0550a9ccc6f77fec1d2446fe36ba46ffa743e5e2f756a98be69ba540f1dcc",
+        "task.toml": "0cea7297b9f52cd14fbf65cc5833acd69b525804051909cb77412c654659a386",
+        "tests/grader.py": "eac5c59eead1ec23af7ac31130cdde4850d0d149504339b3cd3ff128ded6e69b",
+        "tests/holdout-1.db": "85f3d057b7da3c27054b56125bf60541f76fb15a7d16449b9185b2d9f15b7b6f",
+        "tests/holdout-2.db": "122a0513c790b7143d7a85f124ebe7b5b870dd01bbb3432ab3dc4df536205013",
+        "tests/holdout-3.db": "8a0b7fcfc2b90f171c27d5a663ed6c91995de593bcf4a2c6357fbd596fe00af1",
+        "tests/oracle.py": "efd51bf0b56f6399a4515738ae6a9482699b2227191eba3b25c6d5c2fd242387",
+        "tests/spec.json": "372dd3e7933809b5bc62e824e1229c0dd3723b11c2de541655161a2de58d805c",
+        "tests/test.sh": "e0f3cc4d26545d003fab69f829bf91ccd69f4767c43c1ccb6ee8d48e0c380d36"
+      },
+      "fixture_panel": [
+        {
+          "name": "input.db",
+          "row_counts": {
+            "customer": 15,
+            "order_rev": 130,
+            "payment": 109
+          },
+          "sha256": "07827360e694e089aaa3231a9d69c67c654e1839dfbacf76a50bc51c705467bc"
+        },
+        {
+          "name": "holdout-1.db",
+          "row_counts": {
+            "customer": 15,
+            "order_rev": 129,
+            "payment": 120
+          },
+          "sha256": "85f3d057b7da3c27054b56125bf60541f76fb15a7d16449b9185b2d9f15b7b6f"
+        },
+        {
+          "name": "holdout-2.db",
+          "row_counts": {
+            "customer": 15,
+            "order_rev": 129,
+            "payment": 101
+          },
+          "sha256": "122a0513c790b7143d7a85f124ebe7b5b870dd01bbb3432ab3dc4df536205013"
+        },
+        {
+          "name": "holdout-3.db",
+          "row_counts": {
+            "customer": 15,
+            "order_rev": 133,
+            "payment": 108
+          },
+          "sha256": "8a0b7fcfc2b90f171c27d5a663ed6c91995de593bcf4a2c6357fbd596fe00af1"
+        }
+      ],
+      "id": "sql-orders-01",
+      "oracle_rows": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "private_seeds": [
+        510000,
+        710000,
+        910000
+      ],
+      "public_seed": 210000,
+      "variant": 1
+    },
+    {
+      "difficulty": "easy",
+      "family": "orders",
+      "files": {
+        "environment/Dockerfile": "e055a9097df9828ceaaba61a2abb6722652025b7ed816362b974ba04f12f4d37",
+        "environment/input.db": "222c2100c350f87afb434b135c70c503bfd94a455fbeba081ad998fbf4e120e7",
+        "environment/schema.sql": "4f06d3952e58b81813d8941c11872eb8774db6c210dfb35976c876ba780fc6a0",
+        "instruction.md": "175f598a17eeb9c351203edc8a81bbc115e9a4059d83394fc58377ef5045a621",
+        "solution/reference.sql": "d7f905c8a0aeeafe548b4d52929e0ec8dc1414231756d8e480cdbc0132007bf0",
+        "solution/solve.sh": "14b0550a9ccc6f77fec1d2446fe36ba46ffa743e5e2f756a98be69ba540f1dcc",
+        "task.toml": "377bb9e5544d6346fb4ba730dc4d5b0926d966cd62b942006f8a495f54d598f4",
+        "tests/grader.py": "eac5c59eead1ec23af7ac31130cdde4850d0d149504339b3cd3ff128ded6e69b",
+        "tests/holdout-1.db": "f0e565644593cc0e02d921f48fb0609c89b1ddf39ff055b9b9fc3095ed7c07c8",
+        "tests/holdout-2.db": "cbf0f3956affd9ca02f1ebe930eba0d11a88c2471d3633a3ec7ba0eb0042a366",
+        "tests/holdout-3.db": "90ca579cad1f4620b341e80a8d9c536c2219c80f1683c5087b191d978838cd87",
+        "tests/oracle.py": "efd51bf0b56f6399a4515738ae6a9482699b2227191eba3b25c6d5c2fd242387",
+        "tests/spec.json": "e7ef8db8cec6a2e465ea611037a86c9311603b36a8509289efbd2326791445a6",
+        "tests/test.sh": "e0f3cc4d26545d003fab69f829bf91ccd69f4767c43c1ccb6ee8d48e0c380d36"
+      },
+      "fixture_panel": [
+        {
+          "name": "input.db",
+          "row_counts": {
+            "customer": 15,
+            "order_rev": 122,
+            "payment": 121
+          },
+          "sha256": "222c2100c350f87afb434b135c70c503bfd94a455fbeba081ad998fbf4e120e7"
+        },
+        {
+          "name": "holdout-1.db",
+          "row_counts": {
+            "customer": 15,
+            "order_rev": 123,
+            "payment": 111
+          },
+          "sha256": "f0e565644593cc0e02d921f48fb0609c89b1ddf39ff055b9b9fc3095ed7c07c8"
+        },
+        {
+          "name": "holdout-2.db",
+          "row_counts": {
+            "customer": 15,
+            "order_rev": 131,
+            "payment": 96
+          },
+          "sha256": "cbf0f3956affd9ca02f1ebe930eba0d11a88c2471d3633a3ec7ba0eb0042a366"
+        },
+        {
+          "name": "holdout-3.db",
+          "row_counts": {
+            "customer": 15,
+            "order_rev": 125,
+            "payment": 91
+          },
+          "sha256": "90ca579cad1f4620b341e80a8d9c536c2219c80f1683c5087b191d978838cd87"
+        }
+      ],
+      "id": "sql-orders-02",
+      "oracle_rows": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "private_seeds": [
+        510001,
+        710001,
+        910001
+      ],
+      "public_seed": 210001,
+      "variant": 2
+    },
+    {
+      "difficulty": "easy",
+      "family": "orders",
+      "files": {
+        "environment/Dockerfile": "e055a9097df9828ceaaba61a2abb6722652025b7ed816362b974ba04f12f4d37",
+        "environment/input.db": "9ccc4f9e0bdc2f167c736ca913541be99975614d8cb2f17e74507b229cf3ead7",
+        "environment/schema.sql": "4f06d3952e58b81813d8941c11872eb8774db6c210dfb35976c876ba780fc6a0",
+        "instruction.md": "56643533f775fab87be8868617c0e32e13b00adf318dbed6b1d6d504c9ae2824",
+        "solution/reference.sql": "0638e307bd6292fcb919c7afb2bfc6efa2d347a943c507fe971b1cabc674be2f",
+        "solution/solve.sh": "14b0550a9ccc6f77fec1d2446fe36ba46ffa743e5e2f756a98be69ba540f1dcc",
+        "task.toml": "308c62dd50973aae8bb6f6e6b0181dd67ae467292412fd7b091629fde1ac59e4",
+        "tests/grader.py": "eac5c59eead1ec23af7ac31130cdde4850d0d149504339b3cd3ff128ded6e69b",
+        "tests/holdout-1.db": "553dab71cd661b743ff7d52ffdbfb6b7dbab38715c43b593cf1d81246c3a0394",
+        "tests/holdout-2.db": "9d8da697b579d92110eeb7f562c78e82e7ed4a55d78428d6545e221e04162524",
+        "tests/holdout-3.db": "a8fb623c39417792c2ce55010d6dadc4f547fcbd8a61717f881937a4ab5b03ff",
+        "tests/oracle.py": "efd51bf0b56f6399a4515738ae6a9482699b2227191eba3b25c6d5c2fd242387",
+        "tests/spec.json": "50959d95fc504b9471358e47519920293b835c7c029ee6e913cd26d53789591a",
+        "tests/test.sh": "e0f3cc4d26545d003fab69f829bf91ccd69f4767c43c1ccb6ee8d48e0c380d36"
+      },
+      "fixture_panel": [
+        {
+          "name": "input.db",
+          "row_counts": {
+            "customer": 15,
+            "order_rev": 139,
+            "payment": 104
+          },
+          "sha256": "9ccc4f9e0bdc2f167c736ca913541be99975614d8cb2f17e74507b229cf3ead7"
+        },
+        {
+          "name": "holdout-1.db",
+          "row_counts": {
+            "customer": 15,
+            "order_rev": 133,
+            "payment": 107
+          },
+          "sha256": "553dab71cd661b743ff7d52ffdbfb6b7dbab38715c43b593cf1d81246c3a0394"
+        },
+        {
+          "name": "holdout-2.db",
+          "row_counts": {
+            "customer": 15,
+            "order_rev": 117,
+            "payment": 102
+          },
+          "sha256": "9d8da697b579d92110eeb7f562c78e82e7ed4a55d78428d6545e221e04162524"
+        },
+        {
+          "name": "holdout-3.db",
+          "row_counts": {
+            "customer": 15,
+            "order_rev": 129,
+            "payment": 97
+          },
+          "sha256": "a8fb623c39417792c2ce55010d6dadc4f547fcbd8a61717f881937a4ab5b03ff"
+        }
+      ],
+      "id": "sql-orders-03",
+      "oracle_rows": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "private_seeds": [
+        510002,
+        710002,
+        910002
+      ],
+      "public_seed": 210002,
+      "variant": 3
+    },
+    {
+      "difficulty": "easy",
+      "family": "orders",
+      "files": {
+        "environment/Dockerfile": "e055a9097df9828ceaaba61a2abb6722652025b7ed816362b974ba04f12f4d37",
+        "environment/input.db": "ff918fa0018a6e4271241d7bc1f3e54bd5eeee00999f1a40c902c7245f84ba2b",
+        "environment/schema.sql": "4f06d3952e58b81813d8941c11872eb8774db6c210dfb35976c876ba780fc6a0",
+        "instruction.md": "5f3de486f874a055ce011f47f95724823edfb1ad70d23e9718e0827ce8a1844e",
+        "solution/reference.sql": "9d54c640983e52113514236cfaec2ba65dda91bad97abc7b990e77b3c58dad54",
+        "solution/solve.sh": "14b0550a9ccc6f77fec1d2446fe36ba46ffa743e5e2f756a98be69ba540f1dcc",
+        "task.toml": "d90ad09b850073710a91db709e4a222ff19538245e3e6fbe92066f872a20ffed",
+        "tests/grader.py": "eac5c59eead1ec23af7ac31130cdde4850d0d149504339b3cd3ff128ded6e69b",
+        "tests/holdout-1.db": "689a50757ba8f975f635e7717097b30f1cc7623cffa52510b7b72ef12438ced4",
+        "tests/holdout-2.db": "84084ae87ab868e86e5e8b27c325209c054f3ba81c28d7cda780317440ac5ecd",
+        "tests/holdout-3.db": "fbcf4317bc2a570c2b0ea05c45571abbba6365e573d8255b4a2c245ab8357508",
+        "tests/oracle.py": "efd51bf0b56f6399a4515738ae6a9482699b2227191eba3b25c6d5c2fd242387",
+        "tests/spec.json": "29a616de20039a10037410571c0ce96bf0a0c182b555868c85cd2a49225f968e",
+        "tests/test.sh": "e0f3cc4d26545d003fab69f829bf91ccd69f4767c43c1ccb6ee8d48e0c380d36"
+      },
+      "fixture_panel": [
+        {
+          "name": "input.db",
+          "row_counts": {
+            "customer": 15,
+            "order_rev": 139,
+            "payment": 83
+          },
+          "sha256": "ff918fa0018a6e4271241d7bc1f3e54bd5eeee00999f1a40c902c7245f84ba2b"
+        },
+        {
+          "name": "holdout-1.db",
+          "row_counts": {
+            "customer": 15,
+            "order_rev": 120,
+            "payment": 100
+          },
+          "sha256": "689a50757ba8f975f635e7717097b30f1cc7623cffa52510b7b72ef12438ced4"
+        },
+        {
+          "name": "holdout-2.db",
+          "row_counts": {
+            "customer": 15,
+            "order_rev": 123,
+            "payment": 99
+          },
+          "sha256": "84084ae87ab868e86e5e8b27c325209c054f3ba81c28d7cda780317440ac5ecd"
+        },
+        {
+          "name": "holdout-3.db",
+          "row_counts": {
+            "customer": 15,
+            "order_rev": 127,
+            "payment": 105
+          },
+          "sha256": "fbcf4317bc2a570c2b0ea05c45571abbba6365e573d8255b4a2c245ab8357508"
+        }
+      ],
+      "id": "sql-orders-04",
+      "oracle_rows": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "private_seeds": [
+        510003,
+        710003,
+        910003
+      ],
+      "public_seed": 210003,
+      "variant": 4
+    },
+    {
+      "difficulty": "medium",
+      "family": "orders",
+      "files": {
+        "environment/Dockerfile": "e055a9097df9828ceaaba61a2abb6722652025b7ed816362b974ba04f12f4d37",
+        "environment/input.db": "61198b865d897a494249fb56a2fa9e25454b2614a8ebec143eb1e588ec539154",
+        "environment/schema.sql": "4f06d3952e58b81813d8941c11872eb8774db6c210dfb35976c876ba780fc6a0",
+        "instruction.md": "fe5431188a51c83f4a3d7dea732e65da590f6f68934f4edfca05a8988299d62d",
+        "solution/reference.sql": "086be41a4172cdc9b50e2dcf66d0e8873cee0d08d51400156f48000a9cc7e3c0",
+        "solution/solve.sh": "14b0550a9ccc6f77fec1d2446fe36ba46ffa743e5e2f756a98be69ba540f1dcc",
+        "task.toml": "9565f6ba9dbfbbb28f343ab46f48afb7c5c0939ef8b864f47269c27142ca4c7f",
+        "tests/grader.py": "eac5c59eead1ec23af7ac31130cdde4850d0d149504339b3cd3ff128ded6e69b",
+        "tests/holdout-1.db": "b1f55e51d11f36a72d42aa307ccd5c40f17b0803b745f3043ed7244e6a5f6c97",
+        "tests/holdout-2.db": "18de13998dfebc4664d946ed7b160d9ed25935d5ccd49acbd3a20717f518fbcc",
+        "tests/holdout-3.db": "599d6655467513876a4bdd3f8b8af77de27e5fc5aebab5812df3ab1fda63693a",
+        "tests/oracle.py": "efd51bf0b56f6399a4515738ae6a9482699b2227191eba3b25c6d5c2fd242387",
+        "tests/spec.json": "ed2916c4584681f373f846fee701f771e856f7b4d9263240f23304c1df72b025",
+        "tests/test.sh": "e0f3cc4d26545d003fab69f829bf91ccd69f4767c43c1ccb6ee8d48e0c380d36"
+      },
+      "fixture_panel": [
+        {
+          "name": "input.db",
+          "row_counts": {
+            "customer": 15,
+            "order_rev": 128,
+            "payment": 103
+          },
+          "sha256": "61198b865d897a494249fb56a2fa9e25454b2614a8ebec143eb1e588ec539154"
+        },
+        {
+          "name": "holdout-1.db",
+          "row_counts": {
+            "customer": 15,
+            "order_rev": 125,
+            "payment": 107
+          },
+          "sha256": "b1f55e51d11f36a72d42aa307ccd5c40f17b0803b745f3043ed7244e6a5f6c97"
+        },
+        {
+          "name": "holdout-2.db",
+          "row_counts": {
+            "customer": 15,
+            "order_rev": 136,
+            "payment": 99
+          },
+          "sha256": "18de13998dfebc4664d946ed7b160d9ed25935d5ccd49acbd3a20717f518fbcc"
+        },
+        {
+          "name": "holdout-3.db",
+          "row_counts": {
+            "customer": 15,
+            "order_rev": 141,
+            "payment": 87
+          },
+          "sha256": "599d6655467513876a4bdd3f8b8af77de27e5fc5aebab5812df3ab1fda63693a"
+        }
+      ],
+      "id": "sql-orders-05",
+      "oracle_rows": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "private_seeds": [
+        510004,
+        710004,
+        910004
+      ],
+      "public_seed": 210004,
+      "variant": 5
+    },
+    {
+      "difficulty": "medium",
+      "family": "orders",
+      "files": {
+        "environment/Dockerfile": "e055a9097df9828ceaaba61a2abb6722652025b7ed816362b974ba04f12f4d37",
+        "environment/input.db": "5c650b9bfd549f5a31772f3c81e85a228e20e2016eb691ba75b4bbdcdf74f001",
+        "environment/schema.sql": "4f06d3952e58b81813d8941c11872eb8774db6c210dfb35976c876ba780fc6a0",
+        "instruction.md": "3a3f9d92598e2f2331b6c4c247bef2cbcd58668c6fad786e3035048882eed2fd",
+        "solution/reference.sql": "4cf2c87d01db78715171bfec9c943a28046a190b50c4334eeb6fa85d40b02901",
+        "solution/solve.sh": "14b0550a9ccc6f77fec1d2446fe36ba46ffa743e5e2f756a98be69ba540f1dcc",
+        "task.toml": "682c801246247643931c43fdd135717d9cae2cb7f735a28f41b7f3a261bee7b7",
+        "tests/grader.py": "eac5c59eead1ec23af7ac31130cdde4850d0d149504339b3cd3ff128ded6e69b",
+        "tests/holdout-1.db": "173106fcd7f25492159915d0ecb6f32d2de31bec1566e7fdf6903549a448718f",
+        "tests/holdout-2.db": "03ddd6e81e616ecee4a4da7daa12f771aac5756bb4a4c521e7d0fd14d72f17c3",
+        "tests/holdout-3.db": "0b00bb1ee7d74685d128ed277611221b2a9d08ee6f584ad246d6aba06c9b2d5a",
+        "tests/oracle.py": "efd51bf0b56f6399a4515738ae6a9482699b2227191eba3b25c6d5c2fd242387",
+        "tests/spec.json": "c18c16d8f6b723dcf2c748ca1a1f9f341741a86633cab82d96da77f138b6ac1f",
+        "tests/test.sh": "e0f3cc4d26545d003fab69f829bf91ccd69f4767c43c1ccb6ee8d48e0c380d36"
+      },
+      "fixture_panel": [
+        {
+          "name": "input.db",
+          "row_counts": {
+            "customer": 15,
+            "order_rev": 121,
+            "payment": 97
+          },
+          "sha256": "5c650b9bfd549f5a31772f3c81e85a228e20e2016eb691ba75b4bbdcdf74f001"
+        },
+        {
+          "name": "holdout-1.db",
+          "row_counts": {
+            "customer": 15,
+            "order_rev": 132,
+            "payment": 101
+          },
+          "sha256": "173106fcd7f25492159915d0ecb6f32d2de31bec1566e7fdf6903549a448718f"
+        },
+        {
+          "name": "holdout-2.db",
+          "row_counts": {
+            "customer": 15,
+            "order_rev": 126,
+            "payment": 110
+          },
+          "sha256": "03ddd6e81e616ecee4a4da7daa12f771aac5756bb4a4c521e7d0fd14d72f17c3"
+        },
+        {
+          "name": "holdout-3.db",
+          "row_counts": {
+            "customer": 15,
+            "order_rev": 130,
+            "payment": 93
+          },
+          "sha256": "0b00bb1ee7d74685d128ed277611221b2a9d08ee6f584ad246d6aba06c9b2d5a"
+        }
+      ],
+      "id": "sql-orders-06",
+      "oracle_rows": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "private_seeds": [
+        510005,
+        710005,
+        910005
+      ],
+      "public_seed": 210005,
+      "variant": 6
+    },
+    {
+      "difficulty": "medium",
+      "family": "orders",
+      "files": {
+        "environment/Dockerfile": "e055a9097df9828ceaaba61a2abb6722652025b7ed816362b974ba04f12f4d37",
+        "environment/input.db": "4568896a3183d7ca75bc013c48d22d2cf15af0fee13fa71f6334a794f9eb9d3b",
+        "environment/schema.sql": "4f06d3952e58b81813d8941c11872eb8774db6c210dfb35976c876ba780fc6a0",
+        "instruction.md": "74d0f5c4f55b739786055a72a307b424e7f778e7f68e11784c68b13f280214f7",
+        "solution/reference.sql": "ee96ac2b91ce1b71839ec87ac26c61b3b16799ad263634a087f68a189aac8add",
+        "solution/solve.sh": "14b0550a9ccc6f77fec1d2446fe36ba46ffa743e5e2f756a98be69ba540f1dcc",
+        "task.toml": "d6f7ef9c38d28cbac0c89aafa8844796392bd8d6dae4a1dc3cbe47c3b17541c3",
+        "tests/grader.py": "eac5c59eead1ec23af7ac31130cdde4850d0d149504339b3cd3ff128ded6e69b",
+        "tests/holdout-1.db": "dc8934ee333b6dbca55e954500956d117ca7da90fb25b191c0397cd668412e1e",
+        "tests/holdout-2.db": "7ec606784fb179a16647eea9d0952c5a1342fceb4ae0ed9ed0c0897807b71393",
+        "tests/holdout-3.db": "38f47db71d3be8f84e2e0d7845e742d0ed3491148aa6f9f90fde794079c20eee",
+        "tests/oracle.py": "efd51bf0b56f6399a4515738ae6a9482699b2227191eba3b25c6d5c2fd242387",
+        "tests/spec.json": "2c6313cbb355b3ce017e0f60c7267e02dc26f996e0405c47c370e1588ae57059",
+        "tests/test.sh": "e0f3cc4d26545d003fab69f829bf91ccd69f4767c43c1ccb6ee8d48e0c380d36"
+      },
+      "fixture_panel": [
+        {
+          "name": "input.db",
+          "row_counts": {
+            "customer": 15,
+            "order_rev": 123,
+            "payment": 106
+          },
+          "sha256": "4568896a3183d7ca75bc013c48d22d2cf15af0fee13fa71f6334a794f9eb9d3b"
+        },
+        {
+          "name": "holdout-1.db",
+          "row_counts": {
+            "customer": 15,
+            "order_rev": 143,
+            "payment": 91
+          },
+          "sha256": "dc8934ee333b6dbca55e954500956d117ca7da90fb25b191c0397cd668412e1e"
+        },
+        {
+          "name": "holdout-2.db",
+          "row_counts": {
+            "customer": 15,
+            "order_rev": 127,
+            "payment": 107
+          },
+          "sha256": "7ec606784fb179a16647eea9d0952c5a1342fceb4ae0ed9ed0c0897807b71393"
+        },
+        {
+          "name": "holdout-3.db",
+          "row_counts": {
+            "customer": 15,
+            "order_rev": 137,
+            "payment": 119
+          },
+          "sha256": "38f47db71d3be8f84e2e0d7845e742d0ed3491148aa6f9f90fde794079c20eee"
+        }
+      ],
+      "id": "sql-orders-07",
+      "oracle_rows": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "private_seeds": [
+        510006,
+        710006,
+        910006
+      ],
+      "public_seed": 210006,
+      "variant": 7
+    },
+    {
+      "difficulty": "hard",
+      "family": "orders",
+      "files": {
+        "environment/Dockerfile": "e055a9097df9828ceaaba61a2abb6722652025b7ed816362b974ba04f12f4d37",
+        "environment/input.db": "95a9c2d20d0363e48cb1b3bece1b64a957160643e33f17c92b314ee893547683",
+        "environment/schema.sql": "4f06d3952e58b81813d8941c11872eb8774db6c210dfb35976c876ba780fc6a0",
+        "instruction.md": "e5869194a180ccb9113cd0247f9dcf37d05562fe5710e8cb7f89950c7ed49778",
+        "solution/reference.sql": "323f3dd48732e420703a99a3efaad4b97316527c1dd78a63faab0b566b6bd82c",
+        "solution/solve.sh": "14b0550a9ccc6f77fec1d2446fe36ba46ffa743e5e2f756a98be69ba540f1dcc",
+        "task.toml": "8469cdfd084c9fd13a5b9a643746e0481d03d952c30d3db2c11247da394e25b1",
+        "tests/grader.py": "eac5c59eead1ec23af7ac31130cdde4850d0d149504339b3cd3ff128ded6e69b",
+        "tests/holdout-1.db": "bd8dc18290f444464f1c3faa28e627da49c6e5ea102803698ec0e9aa3c905284",
+        "tests/holdout-2.db": "36dc346d2d2448f50df7a9199f7f2504d412418aa23cfe5717b7eeb906b7bbac",
+        "tests/holdout-3.db": "8654ec73c83f05fcbf575aeef9f544758bc0afdb479034b941e99ba6e58f9fc1",
+        "tests/oracle.py": "efd51bf0b56f6399a4515738ae6a9482699b2227191eba3b25c6d5c2fd242387",
+        "tests/spec.json": "cc2b87996b1545859676ffe5fb1c673d86a8f884d8198f613110ba0f33a8448e",
+        "tests/test.sh": "e0f3cc4d26545d003fab69f829bf91ccd69f4767c43c1ccb6ee8d48e0c380d36"
+      },
+      "fixture_panel": [
+        {
+          "name": "input.db",
+          "row_counts": {
+            "customer": 15,
+            "order_rev": 112,
+            "payment": 100
+          },
+          "sha256": "95a9c2d20d0363e48cb1b3bece1b64a957160643e33f17c92b314ee893547683"
+        },
+        {
+          "name": "holdout-1.db",
+          "row_counts": {
+            "customer": 15,
+            "order_rev": 136,
+            "payment": 104
+          },
+          "sha256": "bd8dc18290f444464f1c3faa28e627da49c6e5ea102803698ec0e9aa3c905284"
+        },
+        {
+          "name": "holdout-2.db",
+          "row_counts": {
+            "customer": 15,
+            "order_rev": 128,
+            "payment": 129
+          },
+          "sha256": "36dc346d2d2448f50df7a9199f7f2504d412418aa23cfe5717b7eeb906b7bbac"
+        },
+        {
+          "name": "holdout-3.db",
+          "row_counts": {
+            "customer": 15,
+            "order_rev": 126,
+            "payment": 106
+          },
+          "sha256": "8654ec73c83f05fcbf575aeef9f544758bc0afdb479034b941e99ba6e58f9fc1"
+        }
+      ],
+      "id": "sql-orders-08",
+      "oracle_rows": [
+        3,
+        3,
+        2,
+        2
+      ],
+      "private_seeds": [
+        510007,
+        710007,
+        910007
+      ],
+      "public_seed": 210007,
+      "variant": 8
+    },
+    {
+      "difficulty": "hard",
+      "family": "orders",
+      "files": {
+        "environment/Dockerfile": "e055a9097df9828ceaaba61a2abb6722652025b7ed816362b974ba04f12f4d37",
+        "environment/input.db": "b836a62791a2bebf50df207b20dc1a435ac27df69427402ab242f7a9f80c1294",
+        "environment/schema.sql": "4f06d3952e58b81813d8941c11872eb8774db6c210dfb35976c876ba780fc6a0",
+        "instruction.md": "05ad9421fc64f52b66a371a4cb4c29781b924006ea9eaa10cf6890e9b9324f8e",
+        "solution/reference.sql": "c7f6ce17492c636c04f625fd587de7a715ac2c2e94967cbf5a1eb0da486b61ab",
+        "solution/solve.sh": "14b0550a9ccc6f77fec1d2446fe36ba46ffa743e5e2f756a98be69ba540f1dcc",
+        "task.toml": "09dc96e79738fbb893a14a6d73132fc4a8b15f1f1f3e54ceb36666b06632955d",
+        "tests/grader.py": "eac5c59eead1ec23af7ac31130cdde4850d0d149504339b3cd3ff128ded6e69b",
+        "tests/holdout-1.db": "c3111bf57607e14871cad80cf2072b8ca215143f29deb98782c39e650209801a",
+        "tests/holdout-2.db": "d8826079f2bd69f7db48a800ef6587bcf4d470d63ae8ce56e2d2b6f5465f46b4",
+        "tests/holdout-3.db": "6b2140f595a304de3b69d0f37c617ffcbb5e3eb4cd401cae36ee070ac49598a6",
+        "tests/oracle.py": "efd51bf0b56f6399a4515738ae6a9482699b2227191eba3b25c6d5c2fd242387",
+        "tests/spec.json": "b7e6abdb354f67a55f04ffb1a26704645ae8e92e92f1d36dccd1d8b8426ef7a7",
+        "tests/test.sh": "e0f3cc4d26545d003fab69f829bf91ccd69f4767c43c1ccb6ee8d48e0c380d36"
+      },
+      "fixture_panel": [
+        {
+          "name": "input.db",
+          "row_counts": {
+            "customer": 15,
+            "order_rev": 141,
+            "payment": 106
+          },
+          "sha256": "b836a62791a2bebf50df207b20dc1a435ac27df69427402ab242f7a9f80c1294"
+        },
+        {
+          "name": "holdout-1.db",
+          "row_counts": {
+            "customer": 15,
+            "order_rev": 133,
+            "payment": 105
+          },
+          "sha256": "c3111bf57607e14871cad80cf2072b8ca215143f29deb98782c39e650209801a"
+        },
+        {
+          "name": "holdout-2.db",
+          "row_counts": {
+            "customer": 15,
+            "order_rev": 122,
+            "payment": 96
+          },
+          "sha256": "d8826079f2bd69f7db48a800ef6587bcf4d470d63ae8ce56e2d2b6f5465f46b4"
+        },
+        {
+          "name": "holdout-3.db",
+          "row_counts": {
+            "customer": 15,
+            "order_rev": 123,
+            "payment": 103
+          },
+          "sha256": "6b2140f595a304de3b69d0f37c617ffcbb5e3eb4cd401cae36ee070ac49598a6"
+        }
+      ],
+      "id": "sql-orders-09",
+      "oracle_rows": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "private_seeds": [
+        510008,
+        710008,
+        910008
+      ],
+      "public_seed": 210008,
+      "variant": 9
+    },
+    {
+      "difficulty": "hard",
+      "family": "orders",
+      "files": {
+        "environment/Dockerfile": "e055a9097df9828ceaaba61a2abb6722652025b7ed816362b974ba04f12f4d37",
+        "environment/input.db": "d087d40077ea4d01d3c5667e484604f15bf435348dd1370ad61a23d02a0776e3",
+        "environment/schema.sql": "4f06d3952e58b81813d8941c11872eb8774db6c210dfb35976c876ba780fc6a0",
+        "instruction.md": "b78c966c79685689ec3e33dff2eb8984c125cba4907558aad4657950c14a75f6",
+        "solution/reference.sql": "70645d548856385d513977c1f7e7f8c11fe62ee8d024ac3e84de76dd121324fe",
+        "solution/solve.sh": "14b0550a9ccc6f77fec1d2446fe36ba46ffa743e5e2f756a98be69ba540f1dcc",
+        "task.toml": "7ac761e96685cfddf98e160d416d99f3d4d1712d5e6d82a78ce9e55ac9397528",
+        "tests/grader.py": "eac5c59eead1ec23af7ac31130cdde4850d0d149504339b3cd3ff128ded6e69b",
+        "tests/holdout-1.db": "76bfb7f7d40ab98b8a8bed12353d840fe332b422486895b66cae29d75fa0bd76",
+        "tests/holdout-2.db": "3b1fe3759d03a9e3065d6aa5ed17f260c3a3ea38b568b09949bfdb1a85ee959f",
+        "tests/holdout-3.db": "1500819122091dcbedb35ed3f194508cf3c3f0469466b374f41a9df257f8916f",
+        "tests/oracle.py": "efd51bf0b56f6399a4515738ae6a9482699b2227191eba3b25c6d5c2fd242387",
+        "tests/spec.json": "d072273635eed9ed5273816453a7411a4c1ac7f64da99af2b5ed5255b86b079d",
+        "tests/test.sh": "e0f3cc4d26545d003fab69f829bf91ccd69f4767c43c1ccb6ee8d48e0c380d36"
+      },
+      "fixture_panel": [
+        {
+          "name": "input.db",
+          "row_counts": {
+            "customer": 15,
+            "order_rev": 124,
+            "payment": 98
+          },
+          "sha256": "d087d40077ea4d01d3c5667e484604f15bf435348dd1370ad61a23d02a0776e3"
+        },
+        {
+          "name": "holdout-1.db",
+          "row_counts": {
+            "customer": 15,
+            "order_rev": 141,
+            "payment": 119
+          },
+          "sha256": "76bfb7f7d40ab98b8a8bed12353d840fe332b422486895b66cae29d75fa0bd76"
+        },
+        {
+          "name": "holdout-2.db",
+          "row_counts": {
+            "customer": 15,
+            "order_rev": 124,
+            "payment": 107
+          },
+          "sha256": "3b1fe3759d03a9e3065d6aa5ed17f260c3a3ea38b568b09949bfdb1a85ee959f"
+        },
+        {
+          "name": "holdout-3.db",
+          "row_counts": {
+            "customer": 15,
+            "order_rev": 118,
+            "payment": 107
+          },
+          "sha256": "1500819122091dcbedb35ed3f194508cf3c3f0469466b374f41a9df257f8916f"
+        }
+      ],
+      "id": "sql-orders-10",
+      "oracle_rows": [
+        3,
+        3,
+        2,
+        3
+      ],
+      "private_seeds": [
+        510009,
+        710009,
+        910009
+      ],
+      "public_seed": 210009,
+      "variant": 10
+    },
+    {
+      "difficulty": "easy",
+      "family": "asof",
+      "files": {
+        "environment/Dockerfile": "e055a9097df9828ceaaba61a2abb6722652025b7ed816362b974ba04f12f4d37",
+        "environment/input.db": "a82b264cbb776010c3c605479862bbb43d77314cdc0470c6a1c48ca2d7a96e6a",
+        "environment/schema.sql": "9c9f7075cd84c645e61f86f5741fac96f3e4a05f69cb831215a536a6016d6f77",
+        "instruction.md": "146671ee0eda6c64f47f7bc3b48711d0497ccfe2b3eb545059d46d9bfe702db9",
+        "solution/reference.sql": "4fa9378a1d44522ef91e2e545c6923f1fea3d25e4034d54ac69e32d2da958a77",
+        "solution/solve.sh": "14b0550a9ccc6f77fec1d2446fe36ba46ffa743e5e2f756a98be69ba540f1dcc",
+        "task.toml": "30bd53cab6fd80c1a5c05140c695cc2a3632024af9af45bd03a31e1fd94be0c8",
+        "tests/grader.py": "eac5c59eead1ec23af7ac31130cdde4850d0d149504339b3cd3ff128ded6e69b",
+        "tests/holdout-1.db": "bc2a469a39ca1a92039fb1c46aa68dc6434b45f9c02510076c281cbb36b25573",
+        "tests/holdout-2.db": "c7f9eec9715c93a112d9a0271f2c88209eeaef1ac60333384418df207b054464",
+        "tests/holdout-3.db": "c62c64c088d9c7ffbfd39b6fb104942a658af949a005a11bc84a64b3eee043ed",
+        "tests/oracle.py": "efd51bf0b56f6399a4515738ae6a9482699b2227191eba3b25c6d5c2fd242387",
+        "tests/spec.json": "0212d21b2e686c7099c391eb8b82ccdc6178d71030a9c7c513127383ec3362b9",
+        "tests/test.sh": "e0f3cc4d26545d003fab69f829bf91ccd69f4767c43c1ccb6ee8d48e0c380d36"
+      },
+      "fixture_panel": [
+        {
+          "name": "input.db",
+          "row_counts": {
+            "item": 13,
+            "price_rev": 40,
+            "sale": 65
+          },
+          "sha256": "a82b264cbb776010c3c605479862bbb43d77314cdc0470c6a1c48ca2d7a96e6a"
+        },
+        {
+          "name": "holdout-1.db",
+          "row_counts": {
+            "item": 13,
+            "price_rev": 37,
+            "sale": 65
+          },
+          "sha256": "bc2a469a39ca1a92039fb1c46aa68dc6434b45f9c02510076c281cbb36b25573"
+        },
+        {
+          "name": "holdout-2.db",
+          "row_counts": {
+            "item": 13,
+            "price_rev": 41,
+            "sale": 65
+          },
+          "sha256": "c7f9eec9715c93a112d9a0271f2c88209eeaef1ac60333384418df207b054464"
+        },
+        {
+          "name": "holdout-3.db",
+          "row_counts": {
+            "item": 13,
+            "price_rev": 39,
+            "sale": 65
+          },
+          "sha256": "c62c64c088d9c7ffbfd39b6fb104942a658af949a005a11bc84a64b3eee043ed"
+        }
+      ],
+      "id": "sql-asof-01",
+      "oracle_rows": [
+        27,
+        39,
+        39,
+        40
+      ],
+      "private_seeds": [
+        510100,
+        710100,
+        910100
+      ],
+      "public_seed": 210100,
+      "variant": 1
+    },
+    {
+      "difficulty": "easy",
+      "family": "asof",
+      "files": {
+        "environment/Dockerfile": "e055a9097df9828ceaaba61a2abb6722652025b7ed816362b974ba04f12f4d37",
+        "environment/input.db": "c515c697ac382700b60053b4c3f324b01c29765075a285494cd08b6ee61892d1",
+        "environment/schema.sql": "9c9f7075cd84c645e61f86f5741fac96f3e4a05f69cb831215a536a6016d6f77",
+        "instruction.md": "3a5de346bf91f5aa75ca1fd582a1f5284ec593704f1a6169281f4d1a6de53487",
+        "solution/reference.sql": "ca367c93c2554741e2e3e2921ef0ed502f01b952ce489c535243edc4b21fd9e1",
+        "solution/solve.sh": "14b0550a9ccc6f77fec1d2446fe36ba46ffa743e5e2f756a98be69ba540f1dcc",
+        "task.toml": "8e717717b2f283ba66371c85157d78bd07fffb0b85ff8cc3d6b3923fa06afca3",
+        "tests/grader.py": "eac5c59eead1ec23af7ac31130cdde4850d0d149504339b3cd3ff128ded6e69b",
+        "tests/holdout-1.db": "a0eaac7aa7b54d71c0ba2b3325bfa8f714faa77bd3613adb770630a37e64ea8c",
+        "tests/holdout-2.db": "96239f8bcd0ebfe8a0659dcc95deecebae7d942284b2cc3cc6936b780efda642",
+        "tests/holdout-3.db": "6c6a21bd3d21625640dffeb4e7cc14fd94b4cf24f3423636eac7876047bafad8",
+        "tests/oracle.py": "efd51bf0b56f6399a4515738ae6a9482699b2227191eba3b25c6d5c2fd242387",
+        "tests/spec.json": "7c2d96e68723359e577b5d024c28316ee95d776a784ee187adb461be9577775e",
+        "tests/test.sh": "e0f3cc4d26545d003fab69f829bf91ccd69f4767c43c1ccb6ee8d48e0c380d36"
+      },
+      "fixture_panel": [
+        {
+          "name": "input.db",
+          "row_counts": {
+            "item": 13,
+            "price_rev": 36,
+            "sale": 65
+          },
+          "sha256": "c515c697ac382700b60053b4c3f324b01c29765075a285494cd08b6ee61892d1"
+        },
+        {
+          "name": "holdout-1.db",
+          "row_counts": {
+            "item": 13,
+            "price_rev": 38,
+            "sale": 65
+          },
+          "sha256": "a0eaac7aa7b54d71c0ba2b3325bfa8f714faa77bd3613adb770630a37e64ea8c"
+        },
+        {
+          "name": "holdout-2.db",
+          "row_counts": {
+            "item": 13,
+            "price_rev": 36,
+            "sale": 65
+          },
+          "sha256": "96239f8bcd0ebfe8a0659dcc95deecebae7d942284b2cc3cc6936b780efda642"
+        },
+        {
+          "name": "holdout-3.db",
+          "row_counts": {
+            "item": 13,
+            "price_rev": 45,
+            "sale": 65
+          },
+          "sha256": "6c6a21bd3d21625640dffeb4e7cc14fd94b4cf24f3423636eac7876047bafad8"
+        }
+      ],
+      "id": "sql-asof-02",
+      "oracle_rows": [
+        33,
+        40,
+        49,
+        42
+      ],
+      "private_seeds": [
+        510101,
+        710101,
+        910101
+      ],
+      "public_seed": 210101,
+      "variant": 2
+    },
+    {
+      "difficulty": "easy",
+      "family": "asof",
+      "files": {
+        "environment/Dockerfile": "e055a9097df9828ceaaba61a2abb6722652025b7ed816362b974ba04f12f4d37",
+        "environment/input.db": "c3c492c8e2e6fcd480a37d74a0d3ea2905ea0bd83bee07bb5cd21b1e1a83294b",
+        "environment/schema.sql": "9c9f7075cd84c645e61f86f5741fac96f3e4a05f69cb831215a536a6016d6f77",
+        "instruction.md": "cda1a20c4dbba004be20f9095fef7bf1b02cfa3ef7ee83bf1f6f1e9e4267a6bf",
+        "solution/reference.sql": "810d343d87e5cd56abf32f1af7ae358444885c99fbfc1dc6c3b300b4bf2f4026",
+        "solution/solve.sh": "14b0550a9ccc6f77fec1d2446fe36ba46ffa743e5e2f756a98be69ba540f1dcc",
+        "task.toml": "3f7716217e73ee3725d2b5d7d9edc02018c4f04c2266c46257f5414c92fc39cb",
+        "tests/grader.py": "eac5c59eead1ec23af7ac31130cdde4850d0d149504339b3cd3ff128ded6e69b",
+        "tests/holdout-1.db": "ae3c6d770cc5df236c787b08080ecbedabbd6aa4a6a8d64df09fdc211035a9c8",
+        "tests/holdout-2.db": "7cafc3f09346d03d9bf3499512347d4b2041423c8161a9b2f60dee93416c10dc",
+        "tests/holdout-3.db": "09076dcd0ee0041358c0990669dc19dac43086dce393bc2d52ef062d84139d0a",
+        "tests/oracle.py": "efd51bf0b56f6399a4515738ae6a9482699b2227191eba3b25c6d5c2fd242387",
+        "tests/spec.json": "93c406a62c9c74070102e059e4e19f63fc90aee6c54865b9a0a4a72ad46f7380",
+        "tests/test.sh": "e0f3cc4d26545d003fab69f829bf91ccd69f4767c43c1ccb6ee8d48e0c380d36"
+      },
+      "fixture_panel": [
+        {
+          "name": "input.db",
+          "row_counts": {
+            "item": 13,
+            "price_rev": 39,
+            "sale": 65
+          },
+          "sha256": "c3c492c8e2e6fcd480a37d74a0d3ea2905ea0bd83bee07bb5cd21b1e1a83294b"
+        },
+        {
+          "name": "holdout-1.db",
+          "row_counts": {
+            "item": 13,
+            "price_rev": 44,
+            "sale": 65
+          },
+          "sha256": "ae3c6d770cc5df236c787b08080ecbedabbd6aa4a6a8d64df09fdc211035a9c8"
+        },
+        {
+          "name": "holdout-2.db",
+          "row_counts": {
+            "item": 13,
+            "price_rev": 37,
+            "sale": 65
+          },
+          "sha256": "7cafc3f09346d03d9bf3499512347d4b2041423c8161a9b2f60dee93416c10dc"
+        },
+        {
+          "name": "holdout-3.db",
+          "row_counts": {
+            "item": 13,
+            "price_rev": 43,
+            "sale": 65
+          },
+          "sha256": "09076dcd0ee0041358c0990669dc19dac43086dce393bc2d52ef062d84139d0a"
+        }
+      ],
+      "id": "sql-asof-03",
+      "oracle_rows": [
+        47,
+        43,
+        39,
+        40
+      ],
+      "private_seeds": [
+        510102,
+        710102,
+        910102
+      ],
+      "public_seed": 210102,
+      "variant": 3
+    },
+    {
+      "difficulty": "easy",
+      "family": "asof",
+      "files": {
+        "environment/Dockerfile": "e055a9097df9828ceaaba61a2abb6722652025b7ed816362b974ba04f12f4d37",
+        "environment/input.db": "10627a48f0b68e9d82ec6fec949729c640aa10a6373db1cfc57f1f1b0194c14f",
+        "environment/schema.sql": "9c9f7075cd84c645e61f86f5741fac96f3e4a05f69cb831215a536a6016d6f77",
+        "instruction.md": "44e9aa3deac9606664309e34bf1ad410451b4fce8051d35aee2cf086dea2535f",
+        "solution/reference.sql": "43e8f87d0a2263cae6b8f757611b3df1c0318677cf31ddc428e276b719865675",
+        "solution/solve.sh": "14b0550a9ccc6f77fec1d2446fe36ba46ffa743e5e2f756a98be69ba540f1dcc",
+        "task.toml": "9ea3ff67fbb4f784a76062ac68d74e76bd3cd1230649bd99d023ac86d533e05d",
+        "tests/grader.py": "eac5c59eead1ec23af7ac31130cdde4850d0d149504339b3cd3ff128ded6e69b",
+        "tests/holdout-1.db": "570c40a534ac4e4eb8141d2a9aa72c286f6755e8f37b738f1fce3560cf28b6d2",
+        "tests/holdout-2.db": "9d0b9eacb703a1cc51048a7b13cbb6ee6f63a670ab58517c36353dae408e58e9",
+        "tests/holdout-3.db": "9124499e61cb4ba3807fa9f7d7c50f5d320188d0911e93b389665a5b2b6fca3f",
+        "tests/oracle.py": "efd51bf0b56f6399a4515738ae6a9482699b2227191eba3b25c6d5c2fd242387",
+        "tests/spec.json": "b7e5fb1e799d3fc466978b477844f7cc856215dd964db9b2429ca47680450f37",
+        "tests/test.sh": "e0f3cc4d26545d003fab69f829bf91ccd69f4767c43c1ccb6ee8d48e0c380d36"
+      },
+      "fixture_panel": [
+        {
+          "name": "input.db",
+          "row_counts": {
+            "item": 13,
+            "price_rev": 46,
+            "sale": 65
+          },
+          "sha256": "10627a48f0b68e9d82ec6fec949729c640aa10a6373db1cfc57f1f1b0194c14f"
+        },
+        {
+          "name": "holdout-1.db",
+          "row_counts": {
+            "item": 13,
+            "price_rev": 43,
+            "sale": 65
+          },
+          "sha256": "570c40a534ac4e4eb8141d2a9aa72c286f6755e8f37b738f1fce3560cf28b6d2"
+        },
+        {
+          "name": "holdout-2.db",
+          "row_counts": {
+            "item": 13,
+            "price_rev": 32,
+            "sale": 65
+          },
+          "sha256": "9d0b9eacb703a1cc51048a7b13cbb6ee6f63a670ab58517c36353dae408e58e9"
+        },
+        {
+          "name": "holdout-3.db",
+          "row_counts": {
+            "item": 13,
+            "price_rev": 42,
+            "sale": 65
+          },
+          "sha256": "9124499e61cb4ba3807fa9f7d7c50f5d320188d0911e93b389665a5b2b6fca3f"
+        }
+      ],
+      "id": "sql-asof-04",
+      "oracle_rows": [
+        44,
+        45,
+        48,
+        50
+      ],
+      "private_seeds": [
+        510103,
+        710103,
+        910103
+      ],
+      "public_seed": 210103,
+      "variant": 4
+    },
+    {
+      "difficulty": "medium",
+      "family": "asof",
+      "files": {
+        "environment/Dockerfile": "e055a9097df9828ceaaba61a2abb6722652025b7ed816362b974ba04f12f4d37",
+        "environment/input.db": "e28b921c23a79d7d9f48bd0a3139760def4e836dcfb3c7e66e623998ffb525e3",
+        "environment/schema.sql": "9c9f7075cd84c645e61f86f5741fac96f3e4a05f69cb831215a536a6016d6f77",
+        "instruction.md": "afc5da346138df6e8e800dcf892070a7bd1d649c10a1fba6ef58a904edb96d26",
+        "solution/reference.sql": "622b60c3cd6a1856dd967374f4bb385faebd7de601e5e87a18cf9464ad262bb9",
+        "solution/solve.sh": "14b0550a9ccc6f77fec1d2446fe36ba46ffa743e5e2f756a98be69ba540f1dcc",
+        "task.toml": "5f76afe1feab73ac3f93d17bcf99a54b20a9da5590c566856942c3986bf766b9",
+        "tests/grader.py": "eac5c59eead1ec23af7ac31130cdde4850d0d149504339b3cd3ff128ded6e69b",
+        "tests/holdout-1.db": "6054c4d9b9bac244874c63fcb86e2c8093da03c864c3065c5167fcf46fb18798",
+        "tests/holdout-2.db": "a122f77a48045ccb2263f10fbe6703ac58319abd6d8ad12ebc29ecd1e20eb633",
+        "tests/holdout-3.db": "25899af61c0f872a00fe0061453b1e10c70f0f33e46b4fd3e53b2001627780f1",
+        "tests/oracle.py": "efd51bf0b56f6399a4515738ae6a9482699b2227191eba3b25c6d5c2fd242387",
+        "tests/spec.json": "b2ef36dd10df5940ec8d030017e0c2986c5bd629b1e9133e269adb7148b79464",
+        "tests/test.sh": "e0f3cc4d26545d003fab69f829bf91ccd69f4767c43c1ccb6ee8d48e0c380d36"
+      },
+      "fixture_panel": [
+        {
+          "name": "input.db",
+          "row_counts": {
+            "item": 13,
+            "price_rev": 40,
+            "sale": 65
+          },
+          "sha256": "e28b921c23a79d7d9f48bd0a3139760def4e836dcfb3c7e66e623998ffb525e3"
+        },
+        {
+          "name": "holdout-1.db",
+          "row_counts": {
+            "item": 13,
+            "price_rev": 36,
+            "sale": 65
+          },
+          "sha256": "6054c4d9b9bac244874c63fcb86e2c8093da03c864c3065c5167fcf46fb18798"
+        },
+        {
+          "name": "holdout-2.db",
+          "row_counts": {
+            "item": 13,
+            "price_rev": 38,
+            "sale": 65
+          },
+          "sha256": "a122f77a48045ccb2263f10fbe6703ac58319abd6d8ad12ebc29ecd1e20eb633"
+        },
+        {
+          "name": "holdout-3.db",
+          "row_counts": {
+            "item": 13,
+            "price_rev": 36,
+            "sale": 65
+          },
+          "sha256": "25899af61c0f872a00fe0061453b1e10c70f0f33e46b4fd3e53b2001627780f1"
+        }
+      ],
+      "id": "sql-asof-05",
+      "oracle_rows": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "private_seeds": [
+        510104,
+        710104,
+        910104
+      ],
+      "public_seed": 210104,
+      "variant": 5
+    },
+    {
+      "difficulty": "medium",
+      "family": "asof",
+      "files": {
+        "environment/Dockerfile": "e055a9097df9828ceaaba61a2abb6722652025b7ed816362b974ba04f12f4d37",
+        "environment/input.db": "2bfde1334d371a0cb887c1253d987d1665cb6b93bee093a786cf1d61c4d7b78e",
+        "environment/schema.sql": "9c9f7075cd84c645e61f86f5741fac96f3e4a05f69cb831215a536a6016d6f77",
+        "instruction.md": "4802af7ea1cfecab6b6595ca755ff8f46c0ebc806db4a9e550fcfa0eda4e78e0",
+        "solution/reference.sql": "70866f9ee7760134c681868ec991f04577fe0c9b09db26fc9538ea1359ae192f",
+        "solution/solve.sh": "14b0550a9ccc6f77fec1d2446fe36ba46ffa743e5e2f756a98be69ba540f1dcc",
+        "task.toml": "3706c173ded079c0f4f89e9104a7270ebf6ad7aba5bb99407681bf0c9b540a59",
+        "tests/grader.py": "eac5c59eead1ec23af7ac31130cdde4850d0d149504339b3cd3ff128ded6e69b",
+        "tests/holdout-1.db": "7c8dcb5727ca1c9953bdb5da9e1d4b1a32d0597dff7c3b641f5dda1dc326bcf3",
+        "tests/holdout-2.db": "9b11b1affb2c16823e51bc9ce7e7cc011c60c1cb726d7044f3ddc8efdcdd4551",
+        "tests/holdout-3.db": "b56d7d6799a5a48ef7ceabc1623699898e57eb65ab937516681ab723fb1a5448",
+        "tests/oracle.py": "efd51bf0b56f6399a4515738ae6a9482699b2227191eba3b25c6d5c2fd242387",
+        "tests/spec.json": "de6ae16fc9968b52dc84db73e9dcdf1202353d119d256251d0f78ff0e22ebbf5",
+        "tests/test.sh": "e0f3cc4d26545d003fab69f829bf91ccd69f4767c43c1ccb6ee8d48e0c380d36"
+      },
+      "fixture_panel": [
+        {
+          "name": "input.db",
+          "row_counts": {
+            "item": 13,
+            "price_rev": 41,
+            "sale": 65
+          },
+          "sha256": "2bfde1334d371a0cb887c1253d987d1665cb6b93bee093a786cf1d61c4d7b78e"
+        },
+        {
+          "name": "holdout-1.db",
+          "row_counts": {
+            "item": 13,
+            "price_rev": 39,
+            "sale": 65
+          },
+          "sha256": "7c8dcb5727ca1c9953bdb5da9e1d4b1a32d0597dff7c3b641f5dda1dc326bcf3"
+        },
+        {
+          "name": "holdout-2.db",
+          "row_counts": {
+            "item": 13,
+            "price_rev": 42,
+            "sale": 65
+          },
+          "sha256": "9b11b1affb2c16823e51bc9ce7e7cc011c60c1cb726d7044f3ddc8efdcdd4551"
+        },
+        {
+          "name": "holdout-3.db",
+          "row_counts": {
+            "item": 13,
+            "price_rev": 35,
+            "sale": 65
+          },
+          "sha256": "b56d7d6799a5a48ef7ceabc1623699898e57eb65ab937516681ab723fb1a5448"
+        }
+      ],
+      "id": "sql-asof-06",
+      "oracle_rows": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "private_seeds": [
+        510105,
+        710105,
+        910105
+      ],
+      "public_seed": 210105,
+      "variant": 6
+    },
+    {
+      "difficulty": "medium",
+      "family": "asof",
+      "files": {
+        "environment/Dockerfile": "e055a9097df9828ceaaba61a2abb6722652025b7ed816362b974ba04f12f4d37",
+        "environment/input.db": "15998a922bd1ccb7f1e7a47ed691df36ed379d931e61dfdc6b850f1eca805cd1",
+        "environment/schema.sql": "9c9f7075cd84c645e61f86f5741fac96f3e4a05f69cb831215a536a6016d6f77",
+        "instruction.md": "033352ad43e18ab0499cf8583fad658889467f8aa7c874474bdedaf64597341c",
+        "solution/reference.sql": "8fb3a4aa713228cdc79cda2c7d0f789f7d75ef65ee43ad89728d0562da6692ad",
+        "solution/solve.sh": "14b0550a9ccc6f77fec1d2446fe36ba46ffa743e5e2f756a98be69ba540f1dcc",
+        "task.toml": "4b75a7a254f40b4bade1ef6bb211970bd62fbf137523e00a6afee9983eb3335d",
+        "tests/grader.py": "eac5c59eead1ec23af7ac31130cdde4850d0d149504339b3cd3ff128ded6e69b",
+        "tests/holdout-1.db": "d8c6769cea87b87086670c635141b6d3b32acc4c22b1235fbf607924cf5a3d67",
+        "tests/holdout-2.db": "cc5b304617af558a06a7dc6768542dde0832c9ce3207679a28e233243ddceb62",
+        "tests/holdout-3.db": "afcaa729dd0d263495190458f00e39b264d739dc603eee8ccedc79aa32411f81",
+        "tests/oracle.py": "efd51bf0b56f6399a4515738ae6a9482699b2227191eba3b25c6d5c2fd242387",
+        "tests/spec.json": "fdb98fc9c6beb0772168c9515cea11ab43462ebfc5e00a7c5b9a4d59ef977e37",
+        "tests/test.sh": "e0f3cc4d26545d003fab69f829bf91ccd69f4767c43c1ccb6ee8d48e0c380d36"
+      },
+      "fixture_panel": [
+        {
+          "name": "input.db",
+          "row_counts": {
+            "item": 13,
+            "price_rev": 43,
+            "sale": 65
+          },
+          "sha256": "15998a922bd1ccb7f1e7a47ed691df36ed379d931e61dfdc6b850f1eca805cd1"
+        },
+        {
+          "name": "holdout-1.db",
+          "row_counts": {
+            "item": 13,
+            "price_rev": 38,
+            "sale": 65
+          },
+          "sha256": "d8c6769cea87b87086670c635141b6d3b32acc4c22b1235fbf607924cf5a3d67"
+        },
+        {
+          "name": "holdout-2.db",
+          "row_counts": {
+            "item": 13,
+            "price_rev": 46,
+            "sale": 65
+          },
+          "sha256": "cc5b304617af558a06a7dc6768542dde0832c9ce3207679a28e233243ddceb62"
+        },
+        {
+          "name": "holdout-3.db",
+          "row_counts": {
+            "item": 13,
+            "price_rev": 44,
+            "sale": 65
+          },
+          "sha256": "afcaa729dd0d263495190458f00e39b264d739dc603eee8ccedc79aa32411f81"
+        }
+      ],
+      "id": "sql-asof-07",
+      "oracle_rows": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "private_seeds": [
+        510106,
+        710106,
+        910106
+      ],
+      "public_seed": 210106,
+      "variant": 7
+    },
+    {
+      "difficulty": "hard",
+      "family": "asof",
+      "files": {
+        "environment/Dockerfile": "e055a9097df9828ceaaba61a2abb6722652025b7ed816362b974ba04f12f4d37",
+        "environment/input.db": "37724f35d115e1a084793b9433b7cea9b2a02e951d032273cb43b5c7e9c103dc",
+        "environment/schema.sql": "9c9f7075cd84c645e61f86f5741fac96f3e4a05f69cb831215a536a6016d6f77",
+        "instruction.md": "0e6dc784948dcc766c354afc1002f69dbf4e1eba5f766d5cfe0b9942749b3724",
+        "solution/reference.sql": "f02ebc4d9f3303d5e4d1b6f91b8c91033265c24938eb6055fe4b0399b269546b",
+        "solution/solve.sh": "14b0550a9ccc6f77fec1d2446fe36ba46ffa743e5e2f756a98be69ba540f1dcc",
+        "task.toml": "435a171b2310a655c5b814f730846894a748d1d7e3ceccf37be76f61fb0957db",
+        "tests/grader.py": "eac5c59eead1ec23af7ac31130cdde4850d0d149504339b3cd3ff128ded6e69b",
+        "tests/holdout-1.db": "9cdcce9b96405ee0bfd333f8041d2fa3a2a54494f15214e99e64c1c5ed3efc26",
+        "tests/holdout-2.db": "330c8b376c10b5c796e4f967ab5b74ceb4f74aebe201b0b14dc89f8c1458e892",
+        "tests/holdout-3.db": "a07abe39d4b09a5ae904c0eeef2bb99ee72db21864a1ac3a396d70e3b2beebe5",
+        "tests/oracle.py": "efd51bf0b56f6399a4515738ae6a9482699b2227191eba3b25c6d5c2fd242387",
+        "tests/spec.json": "132c5924335d227f48f69062422ab8c7bab168ea234db5da5d5b42b4c0c32662",
+        "tests/test.sh": "e0f3cc4d26545d003fab69f829bf91ccd69f4767c43c1ccb6ee8d48e0c380d36"
+      },
+      "fixture_panel": [
+        {
+          "name": "input.db",
+          "row_counts": {
+            "item": 13,
+            "price_rev": 45,
+            "sale": 65
+          },
+          "sha256": "37724f35d115e1a084793b9433b7cea9b2a02e951d032273cb43b5c7e9c103dc"
+        },
+        {
+          "name": "holdout-1.db",
+          "row_counts": {
+            "item": 13,
+            "price_rev": 37,
+            "sale": 65
+          },
+          "sha256": "9cdcce9b96405ee0bfd333f8041d2fa3a2a54494f15214e99e64c1c5ed3efc26"
+        },
+        {
+          "name": "holdout-2.db",
+          "row_counts": {
+            "item": 13,
+            "price_rev": 39,
+            "sale": 65
+          },
+          "sha256": "330c8b376c10b5c796e4f967ab5b74ceb4f74aebe201b0b14dc89f8c1458e892"
+        },
+        {
+          "name": "holdout-3.db",
+          "row_counts": {
+            "item": 13,
+            "price_rev": 40,
+            "sale": 65
+          },
+          "sha256": "a07abe39d4b09a5ae904c0eeef2bb99ee72db21864a1ac3a396d70e3b2beebe5"
+        }
+      ],
+      "id": "sql-asof-08",
+      "oracle_rows": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "private_seeds": [
+        510107,
+        710107,
+        910107
+      ],
+      "public_seed": 210107,
+      "variant": 8
+    },
+    {
+      "difficulty": "hard",
+      "family": "asof",
+      "files": {
+        "environment/Dockerfile": "e055a9097df9828ceaaba61a2abb6722652025b7ed816362b974ba04f12f4d37",
+        "environment/input.db": "21f7afaab26efa3f16ce5abf25c999dd850d8b43d98b567528a15849de718309",
+        "environment/schema.sql": "9c9f7075cd84c645e61f86f5741fac96f3e4a05f69cb831215a536a6016d6f77",
+        "instruction.md": "ef267ea6a654d81f5747182f0181d6123accee4088c48cfcd85693723521f380",
+        "solution/reference.sql": "b48146e1f5cf54766a527caa67273165bb131b8a11c0fecf4b1dc3a24557650d",
+        "solution/solve.sh": "14b0550a9ccc6f77fec1d2446fe36ba46ffa743e5e2f756a98be69ba540f1dcc",
+        "task.toml": "70adcc44fb264e283ce648297fd381948e4d9ce4527d7e1478382bda02b55b84",
+        "tests/grader.py": "eac5c59eead1ec23af7ac31130cdde4850d0d149504339b3cd3ff128ded6e69b",
+        "tests/holdout-1.db": "2754366a885f412fd091c73bd45ee2c32bb5eeb64e0e966805804d48984c20b6",
+        "tests/holdout-2.db": "ac011834913a3ba7152d377f6a4bba41b8849d9376366b646240cb2f4eb2ee9f",
+        "tests/holdout-3.db": "56171446a19db4231bd42c5fc4a93bed6639f670fe7112161bf1cf9c8f6e7e30",
+        "tests/oracle.py": "efd51bf0b56f6399a4515738ae6a9482699b2227191eba3b25c6d5c2fd242387",
+        "tests/spec.json": "cd3eab470f760910178707842f85dd027a929b846a202923848df3f35c15ca24",
+        "tests/test.sh": "e0f3cc4d26545d003fab69f829bf91ccd69f4767c43c1ccb6ee8d48e0c380d36"
+      },
+      "fixture_panel": [
+        {
+          "name": "input.db",
+          "row_counts": {
+            "item": 13,
+            "price_rev": 35,
+            "sale": 65
+          },
+          "sha256": "21f7afaab26efa3f16ce5abf25c999dd850d8b43d98b567528a15849de718309"
+        },
+        {
+          "name": "holdout-1.db",
+          "row_counts": {
+            "item": 13,
+            "price_rev": 37,
+            "sale": 65
+          },
+          "sha256": "2754366a885f412fd091c73bd45ee2c32bb5eeb64e0e966805804d48984c20b6"
+        },
+        {
+          "name": "holdout-2.db",
+          "row_counts": {
+            "item": 13,
+            "price_rev": 41,
+            "sale": 65
+          },
+          "sha256": "ac011834913a3ba7152d377f6a4bba41b8849d9376366b646240cb2f4eb2ee9f"
+        },
+        {
+          "name": "holdout-3.db",
+          "row_counts": {
+            "item": 13,
+            "price_rev": 35,
+            "sale": 65
+          },
+          "sha256": "56171446a19db4231bd42c5fc4a93bed6639f670fe7112161bf1cf9c8f6e7e30"
+        }
+      ],
+      "id": "sql-asof-09",
+      "oracle_rows": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "private_seeds": [
+        510108,
+        710108,
+        910108
+      ],
+      "public_seed": 210108,
+      "variant": 9
+    },
+    {
+      "difficulty": "hard",
+      "family": "asof",
+      "files": {
+        "environment/Dockerfile": "e055a9097df9828ceaaba61a2abb6722652025b7ed816362b974ba04f12f4d37",
+        "environment/input.db": "deaefe5547049117b18e9f7cce4dae2efce2b9692be4a6c7f48a556b5806b800",
+        "environment/schema.sql": "9c9f7075cd84c645e61f86f5741fac96f3e4a05f69cb831215a536a6016d6f77",
+        "instruction.md": "0410a886c6e367e949e3963b45691a7be52b7c894104c5f6ff994fd6e4b74266",
+        "solution/reference.sql": "9f9a023b222b00719b5d6f7fcb84549ce83f87419b1096eab8202d4950772c9c",
+        "solution/solve.sh": "14b0550a9ccc6f77fec1d2446fe36ba46ffa743e5e2f756a98be69ba540f1dcc",
+        "task.toml": "a20ae8650528f3d0cfce0dbe86af38f903ef6f710652039aa25c4b6db32dafa4",
+        "tests/grader.py": "eac5c59eead1ec23af7ac31130cdde4850d0d149504339b3cd3ff128ded6e69b",
+        "tests/holdout-1.db": "3348844ab0a13b258b70d12b0b63f935e8390d4779e9149b16e05fd2bf375b53",
+        "tests/holdout-2.db": "ac697a5718093c442f8c2e23849681774101688f436ce935bd55d93c407bc14a",
+        "tests/holdout-3.db": "332f648eb6b3b88af9a764a9665e2ab41bcaba21793a00a8b12a33fdc20905fd",
+        "tests/oracle.py": "efd51bf0b56f6399a4515738ae6a9482699b2227191eba3b25c6d5c2fd242387",
+        "tests/spec.json": "2b499fa2b6ca8126418410b4bc08ae98d0b54fe324f3c8f9546edd937f20229e",
+        "tests/test.sh": "e0f3cc4d26545d003fab69f829bf91ccd69f4767c43c1ccb6ee8d48e0c380d36"
+      },
+      "fixture_panel": [
+        {
+          "name": "input.db",
+          "row_counts": {
+            "item": 13,
+            "price_rev": 36,
+            "sale": 65
+          },
+          "sha256": "deaefe5547049117b18e9f7cce4dae2efce2b9692be4a6c7f48a556b5806b800"
+        },
+        {
+          "name": "holdout-1.db",
+          "row_counts": {
+            "item": 13,
+            "price_rev": 37,
+            "sale": 65
+          },
+          "sha256": "3348844ab0a13b258b70d12b0b63f935e8390d4779e9149b16e05fd2bf375b53"
+        },
+        {
+          "name": "holdout-2.db",
+          "row_counts": {
+            "item": 13,
+            "price_rev": 45,
+            "sale": 65
+          },
+          "sha256": "ac697a5718093c442f8c2e23849681774101688f436ce935bd55d93c407bc14a"
+        },
+        {
+          "name": "holdout-3.db",
+          "row_counts": {
+            "item": 13,
+            "price_rev": 38,
+            "sale": 65
+          },
+          "sha256": "332f648eb6b3b88af9a764a9665e2ab41bcaba21793a00a8b12a33fdc20905fd"
+        }
+      ],
+      "id": "sql-asof-10",
+      "oracle_rows": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "private_seeds": [
+        510109,
+        710109,
+        910109
+      ],
+      "public_seed": 210109,
+      "variant": 10
+    },
+    {
+      "difficulty": "easy",
+      "family": "reconcile",
+      "files": {
+        "environment/Dockerfile": "e055a9097df9828ceaaba61a2abb6722652025b7ed816362b974ba04f12f4d37",
+        "environment/input.db": "1132f13009fa4e7349ff482f57591db6fb197e1591562f31fac0e83a247541d5",
+        "environment/schema.sql": "31e5fcd9f3c95454ee2ac2a7db6f34ea187a97afc43268807052a8bf6097f3c5",
+        "instruction.md": "cd1978a099f6bdae652077fc0c042ec26bf30d29f6dca327758381004359947d",
+        "solution/reference.sql": "a137ef895309ba8fdd14cd3d0396aba723322d514f1135b61188d2d66e82be11",
+        "solution/solve.sh": "14b0550a9ccc6f77fec1d2446fe36ba46ffa743e5e2f756a98be69ba540f1dcc",
+        "task.toml": "dd53bac9cb2c74392df652b1b86f914329c8faafa72a49fd3799a6b9edf2edc1",
+        "tests/grader.py": "eac5c59eead1ec23af7ac31130cdde4850d0d149504339b3cd3ff128ded6e69b",
+        "tests/holdout-1.db": "61acb19378b364168e6e3430e492525cbb4a5bef869800e93401baa4a4bdcbc6",
+        "tests/holdout-2.db": "211113e2099ccf486fdd04ec03272e8a6a22448ab6a89c17b878548df7156243",
+        "tests/holdout-3.db": "3d2bd932b8053739fefc665e7c4e919fd12bbf9150e38e70e3328380d543e41c",
+        "tests/oracle.py": "efd51bf0b56f6399a4515738ae6a9482699b2227191eba3b25c6d5c2fd242387",
+        "tests/spec.json": "b3f08977ae246dbdb436aeca6430e80dcb77d5873f604fd26020b5be5130d0d0",
+        "tests/test.sh": "e0f3cc4d26545d003fab69f829bf91ccd69f4767c43c1ccb6ee8d48e0c380d36"
+      },
+      "fixture_panel": [
+        {
+          "name": "input.db",
+          "row_counts": {
+            "bank": 132,
+            "invoice": 28
+          },
+          "sha256": "1132f13009fa4e7349ff482f57591db6fb197e1591562f31fac0e83a247541d5"
+        },
+        {
+          "name": "holdout-1.db",
+          "row_counts": {
+            "bank": 126,
+            "invoice": 28
+          },
+          "sha256": "61acb19378b364168e6e3430e492525cbb4a5bef869800e93401baa4a4bdcbc6"
+        },
+        {
+          "name": "holdout-2.db",
+          "row_counts": {
+            "bank": 138,
+            "invoice": 28
+          },
+          "sha256": "211113e2099ccf486fdd04ec03272e8a6a22448ab6a89c17b878548df7156243"
+        },
+        {
+          "name": "holdout-3.db",
+          "row_counts": {
+            "bank": 113,
+            "invoice": 28
+          },
+          "sha256": "3d2bd932b8053739fefc665e7c4e919fd12bbf9150e38e70e3328380d543e41c"
+        }
+      ],
+      "id": "sql-reconcile-01",
+      "oracle_rows": [
+        16,
+        16,
+        19,
+        18
+      ],
+      "private_seeds": [
+        510200,
+        710200,
+        910200
+      ],
+      "public_seed": 210200,
+      "variant": 1
+    },
+    {
+      "difficulty": "easy",
+      "family": "reconcile",
+      "files": {
+        "environment/Dockerfile": "e055a9097df9828ceaaba61a2abb6722652025b7ed816362b974ba04f12f4d37",
+        "environment/input.db": "0e09c7be40ff30fa0a64a39ef28511cc7a219d8b442b3aa4c5f96aaff6f17ba2",
+        "environment/schema.sql": "31e5fcd9f3c95454ee2ac2a7db6f34ea187a97afc43268807052a8bf6097f3c5",
+        "instruction.md": "d52a41f656abd48c137f253a4e16c4fd7cf60ecdce609601040a687aac6e399b",
+        "solution/reference.sql": "c6cdfe50cc2c574f92487ce350696d97aab7662c4d8efb5d68292b0a02f98981",
+        "solution/solve.sh": "14b0550a9ccc6f77fec1d2446fe36ba46ffa743e5e2f756a98be69ba540f1dcc",
+        "task.toml": "cd60b3a185f97b2c8800e659f7ffd3cc5844f637a46024f72c3edda6fd8e19c0",
+        "tests/grader.py": "eac5c59eead1ec23af7ac31130cdde4850d0d149504339b3cd3ff128ded6e69b",
+        "tests/holdout-1.db": "9012d8ca7828b2c89ed5a15147bed61fe45b2b26aa82ec9c017a3ed122cd1842",
+        "tests/holdout-2.db": "c356a5e74a278ee9d0f3aaafa3f58e73182531faf52fbcc1f45870f2f53d54c6",
+        "tests/holdout-3.db": "7e85eacc4e2c010e43000b947ff4d1144c9bafaed33e904515f457023e84d598",
+        "tests/oracle.py": "efd51bf0b56f6399a4515738ae6a9482699b2227191eba3b25c6d5c2fd242387",
+        "tests/spec.json": "d859ad2404c4b71b277c55f176a69c68fafc02cf1b1929fdd362986ec750d832",
+        "tests/test.sh": "e0f3cc4d26545d003fab69f829bf91ccd69f4767c43c1ccb6ee8d48e0c380d36"
+      },
+      "fixture_panel": [
+        {
+          "name": "input.db",
+          "row_counts": {
+            "bank": 134,
+            "invoice": 28
+          },
+          "sha256": "0e09c7be40ff30fa0a64a39ef28511cc7a219d8b442b3aa4c5f96aaff6f17ba2"
+        },
+        {
+          "name": "holdout-1.db",
+          "row_counts": {
+            "bank": 118,
+            "invoice": 28
+          },
+          "sha256": "9012d8ca7828b2c89ed5a15147bed61fe45b2b26aa82ec9c017a3ed122cd1842"
+        },
+        {
+          "name": "holdout-2.db",
+          "row_counts": {
+            "bank": 135,
+            "invoice": 28
+          },
+          "sha256": "c356a5e74a278ee9d0f3aaafa3f58e73182531faf52fbcc1f45870f2f53d54c6"
+        },
+        {
+          "name": "holdout-3.db",
+          "row_counts": {
+            "bank": 133,
+            "invoice": 28
+          },
+          "sha256": "7e85eacc4e2c010e43000b947ff4d1144c9bafaed33e904515f457023e84d598"
+        }
+      ],
+      "id": "sql-reconcile-02",
+      "oracle_rows": [
+        25,
+        23,
+        19,
+        17
+      ],
+      "private_seeds": [
+        510201,
+        710201,
+        910201
+      ],
+      "public_seed": 210201,
+      "variant": 2
+    },
+    {
+      "difficulty": "easy",
+      "family": "reconcile",
+      "files": {
+        "environment/Dockerfile": "e055a9097df9828ceaaba61a2abb6722652025b7ed816362b974ba04f12f4d37",
+        "environment/input.db": "7783db5b2a3de7c03f0a894ac693dab38a65a374a888295f1a31fd9e1d2e6b92",
+        "environment/schema.sql": "31e5fcd9f3c95454ee2ac2a7db6f34ea187a97afc43268807052a8bf6097f3c5",
+        "instruction.md": "9615946a5853bb143c5949c03fd96b282986bfe98872326bfad9c39243bf6fa3",
+        "solution/reference.sql": "7346f60284ceaa591f2b801abebefa2d4405d14ca6f5036879f96b334e137dff",
+        "solution/solve.sh": "14b0550a9ccc6f77fec1d2446fe36ba46ffa743e5e2f756a98be69ba540f1dcc",
+        "task.toml": "9aedc4b0af3b943da53a6ed93a585bf1e6fbafe1df7f86909385e9d9678f98fd",
+        "tests/grader.py": "eac5c59eead1ec23af7ac31130cdde4850d0d149504339b3cd3ff128ded6e69b",
+        "tests/holdout-1.db": "e58077a76e8e33bd2e82fa60649547c34b4437430bb449c96411aeeffc255993",
+        "tests/holdout-2.db": "5cb2c52541831eeb9ae4b34acd689804189f13d2c20656dab0b41b5f9bd2182a",
+        "tests/holdout-3.db": "55a19f6bd748016be9167d462ad7d3f580eeb4925a7ba6be41b1654938635011",
+        "tests/oracle.py": "efd51bf0b56f6399a4515738ae6a9482699b2227191eba3b25c6d5c2fd242387",
+        "tests/spec.json": "01a75a5fc1c5641b638b039f0eb18a4b22620c004d61a8cfa44a0ed3fd6a9aad",
+        "tests/test.sh": "e0f3cc4d26545d003fab69f829bf91ccd69f4767c43c1ccb6ee8d48e0c380d36"
+      },
+      "fixture_panel": [
+        {
+          "name": "input.db",
+          "row_counts": {
+            "bank": 125,
+            "invoice": 28
+          },
+          "sha256": "7783db5b2a3de7c03f0a894ac693dab38a65a374a888295f1a31fd9e1d2e6b92"
+        },
+        {
+          "name": "holdout-1.db",
+          "row_counts": {
+            "bank": 124,
+            "invoice": 28
+          },
+          "sha256": "e58077a76e8e33bd2e82fa60649547c34b4437430bb449c96411aeeffc255993"
+        },
+        {
+          "name": "holdout-2.db",
+          "row_counts": {
+            "bank": 121,
+            "invoice": 28
+          },
+          "sha256": "5cb2c52541831eeb9ae4b34acd689804189f13d2c20656dab0b41b5f9bd2182a"
+        },
+        {
+          "name": "holdout-3.db",
+          "row_counts": {
+            "bank": 125,
+            "invoice": 28
+          },
+          "sha256": "55a19f6bd748016be9167d462ad7d3f580eeb4925a7ba6be41b1654938635011"
+        }
+      ],
+      "id": "sql-reconcile-03",
+      "oracle_rows": [
+        23,
+        17,
+        19,
+        22
+      ],
+      "private_seeds": [
+        510202,
+        710202,
+        910202
+      ],
+      "public_seed": 210202,
+      "variant": 3
+    },
+    {
+      "difficulty": "easy",
+      "family": "reconcile",
+      "files": {
+        "environment/Dockerfile": "e055a9097df9828ceaaba61a2abb6722652025b7ed816362b974ba04f12f4d37",
+        "environment/input.db": "78cb440b64c4fa193a616cc24d3a75b3a4d6687b03f7110bce271276eedb23b3",
+        "environment/schema.sql": "31e5fcd9f3c95454ee2ac2a7db6f34ea187a97afc43268807052a8bf6097f3c5",
+        "instruction.md": "1838327689e6d9648fb119f4b41d124ce32b2f0d5a2800815279f0c5be0e0cbc",
+        "solution/reference.sql": "d6e5d46ba97c3d68612a1af5e528b4ac95d25ccb56c88392679c6d72e0be9a9d",
+        "solution/solve.sh": "14b0550a9ccc6f77fec1d2446fe36ba46ffa743e5e2f756a98be69ba540f1dcc",
+        "task.toml": "5cb98b4eab365d13eb6e2013e1b9b798b19435e0a51b4bee2dc51b3ef17aec33",
+        "tests/grader.py": "eac5c59eead1ec23af7ac31130cdde4850d0d149504339b3cd3ff128ded6e69b",
+        "tests/holdout-1.db": "0505a176ea1c14de2c6da72b23dbdbf059bca95af2067aec149169660e9ec08d",
+        "tests/holdout-2.db": "d8577d6a3ae9cb14851e27a2ffad378b9ee52ba0198b80de106166aefa4e98bb",
+        "tests/holdout-3.db": "d228915a5fa644403fa19e4926d9129c4cb2222d8a20e80f978251d3bf0a53d1",
+        "tests/oracle.py": "efd51bf0b56f6399a4515738ae6a9482699b2227191eba3b25c6d5c2fd242387",
+        "tests/spec.json": "a0463c81eae6ac0f40001d1a7c9e39e027f9ad2e8923c68681cf8568a4f4daf2",
+        "tests/test.sh": "e0f3cc4d26545d003fab69f829bf91ccd69f4767c43c1ccb6ee8d48e0c380d36"
+      },
+      "fixture_panel": [
+        {
+          "name": "input.db",
+          "row_counts": {
+            "bank": 122,
+            "invoice": 28
+          },
+          "sha256": "78cb440b64c4fa193a616cc24d3a75b3a4d6687b03f7110bce271276eedb23b3"
+        },
+        {
+          "name": "holdout-1.db",
+          "row_counts": {
+            "bank": 126,
+            "invoice": 28
+          },
+          "sha256": "0505a176ea1c14de2c6da72b23dbdbf059bca95af2067aec149169660e9ec08d"
+        },
+        {
+          "name": "holdout-2.db",
+          "row_counts": {
+            "bank": 122,
+            "invoice": 28
+          },
+          "sha256": "d8577d6a3ae9cb14851e27a2ffad378b9ee52ba0198b80de106166aefa4e98bb"
+        },
+        {
+          "name": "holdout-3.db",
+          "row_counts": {
+            "bank": 118,
+            "invoice": 28
+          },
+          "sha256": "d228915a5fa644403fa19e4926d9129c4cb2222d8a20e80f978251d3bf0a53d1"
+        }
+      ],
+      "id": "sql-reconcile-04",
+      "oracle_rows": [
+        24,
+        24,
+        25,
+        23
+      ],
+      "private_seeds": [
+        510203,
+        710203,
+        910203
+      ],
+      "public_seed": 210203,
+      "variant": 4
+    },
+    {
+      "difficulty": "medium",
+      "family": "reconcile",
+      "files": {
+        "environment/Dockerfile": "e055a9097df9828ceaaba61a2abb6722652025b7ed816362b974ba04f12f4d37",
+        "environment/input.db": "488f5d831385c35c8ea62cdee21bd7fc74cd792c1bb8db044d8f93d3dcabbaa0",
+        "environment/schema.sql": "31e5fcd9f3c95454ee2ac2a7db6f34ea187a97afc43268807052a8bf6097f3c5",
+        "instruction.md": "68cd7bd961d740018e4b5d94482c7158b8e95ea67945c9090f3bfdb72ad0d125",
+        "solution/reference.sql": "2f67e4bf06c40ec178d7586090ca9451268a1af2b0922b2fefb46924937a3842",
+        "solution/solve.sh": "14b0550a9ccc6f77fec1d2446fe36ba46ffa743e5e2f756a98be69ba540f1dcc",
+        "task.toml": "e9a74a9e9947288de233c02b8ae3d4daaaf348fd65e37a75baa9854d606c5923",
+        "tests/grader.py": "eac5c59eead1ec23af7ac31130cdde4850d0d149504339b3cd3ff128ded6e69b",
+        "tests/holdout-1.db": "118611e00349bc384eb93e8cdbbacaf04eb55120547971bf2bb5d2987ea82cd8",
+        "tests/holdout-2.db": "86f168f74d8dc76045fe0a937bd09c69df6b63bcedd022f097fdeddbdbf557ae",
+        "tests/holdout-3.db": "c0eb74378f76cc0beaae0d4a109300481c0aee2e1fbbc7524092b86c3e38d591",
+        "tests/oracle.py": "efd51bf0b56f6399a4515738ae6a9482699b2227191eba3b25c6d5c2fd242387",
+        "tests/spec.json": "d6c37b0176bab4f503d8f7a9e81db7ef2bd8b9f9ea35e03e444854492d0c3f95",
+        "tests/test.sh": "e0f3cc4d26545d003fab69f829bf91ccd69f4767c43c1ccb6ee8d48e0c380d36"
+      },
+      "fixture_panel": [
+        {
+          "name": "input.db",
+          "row_counts": {
+            "bank": 118,
+            "invoice": 28
+          },
+          "sha256": "488f5d831385c35c8ea62cdee21bd7fc74cd792c1bb8db044d8f93d3dcabbaa0"
+        },
+        {
+          "name": "holdout-1.db",
+          "row_counts": {
+            "bank": 123,
+            "invoice": 28
+          },
+          "sha256": "118611e00349bc384eb93e8cdbbacaf04eb55120547971bf2bb5d2987ea82cd8"
+        },
+        {
+          "name": "holdout-2.db",
+          "row_counts": {
+            "bank": 131,
+            "invoice": 28
+          },
+          "sha256": "86f168f74d8dc76045fe0a937bd09c69df6b63bcedd022f097fdeddbdbf557ae"
+        },
+        {
+          "name": "holdout-3.db",
+          "row_counts": {
+            "bank": 111,
+            "invoice": 28
+          },
+          "sha256": "c0eb74378f76cc0beaae0d4a109300481c0aee2e1fbbc7524092b86c3e38d591"
+        }
+      ],
+      "id": "sql-reconcile-05",
+      "oracle_rows": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "private_seeds": [
+        510204,
+        710204,
+        910204
+      ],
+      "public_seed": 210204,
+      "variant": 5
+    },
+    {
+      "difficulty": "medium",
+      "family": "reconcile",
+      "files": {
+        "environment/Dockerfile": "e055a9097df9828ceaaba61a2abb6722652025b7ed816362b974ba04f12f4d37",
+        "environment/input.db": "12593bcf07857b8574680c2eacfcacacd07d66bf79ba7c6d4e7f1e1c9b857215",
+        "environment/schema.sql": "31e5fcd9f3c95454ee2ac2a7db6f34ea187a97afc43268807052a8bf6097f3c5",
+        "instruction.md": "4de751b7ca79627179600400eff70ff611281d8523ba52aa3170b6718cc806ff",
+        "solution/reference.sql": "9d3459bb7ecd5ddf2ae434dd438db08d0efaaf26db522c88f2618678c37c3a57",
+        "solution/solve.sh": "14b0550a9ccc6f77fec1d2446fe36ba46ffa743e5e2f756a98be69ba540f1dcc",
+        "task.toml": "6253701766d97f6a98fab029dd91818c268187d2bf17fbeadc339b7e7cc5467a",
+        "tests/grader.py": "eac5c59eead1ec23af7ac31130cdde4850d0d149504339b3cd3ff128ded6e69b",
+        "tests/holdout-1.db": "4490a2ff3ce31f3ae6d6336a3a8db14843befea965a15ac0e278e73b1ab8f2bc",
+        "tests/holdout-2.db": "a8ee5695335f65cb250294dd073b3d20843f8af1d577bf642b1c252a46fe8b5d",
+        "tests/holdout-3.db": "5cd4e7dd4975a5712e8b147e332ac5accf4f98699296a5e42d2b3516b47a2dfa",
+        "tests/oracle.py": "efd51bf0b56f6399a4515738ae6a9482699b2227191eba3b25c6d5c2fd242387",
+        "tests/spec.json": "138a1942be96bc0bb2ca829c652609d4e3566f4e9b56309bc775a3b7a3c1c2ae",
+        "tests/test.sh": "e0f3cc4d26545d003fab69f829bf91ccd69f4767c43c1ccb6ee8d48e0c380d36"
+      },
+      "fixture_panel": [
+        {
+          "name": "input.db",
+          "row_counts": {
+            "bank": 122,
+            "invoice": 28
+          },
+          "sha256": "12593bcf07857b8574680c2eacfcacacd07d66bf79ba7c6d4e7f1e1c9b857215"
+        },
+        {
+          "name": "holdout-1.db",
+          "row_counts": {
+            "bank": 117,
+            "invoice": 28
+          },
+          "sha256": "4490a2ff3ce31f3ae6d6336a3a8db14843befea965a15ac0e278e73b1ab8f2bc"
+        },
+        {
+          "name": "holdout-2.db",
+          "row_counts": {
+            "bank": 140,
+            "invoice": 28
+          },
+          "sha256": "a8ee5695335f65cb250294dd073b3d20843f8af1d577bf642b1c252a46fe8b5d"
+        },
+        {
+          "name": "holdout-3.db",
+          "row_counts": {
+            "bank": 125,
+            "invoice": 28
+          },
+          "sha256": "5cd4e7dd4975a5712e8b147e332ac5accf4f98699296a5e42d2b3516b47a2dfa"
+        }
+      ],
+      "id": "sql-reconcile-06",
+      "oracle_rows": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "private_seeds": [
+        510205,
+        710205,
+        910205
+      ],
+      "public_seed": 210205,
+      "variant": 6
+    },
+    {
+      "difficulty": "medium",
+      "family": "reconcile",
+      "files": {
+        "environment/Dockerfile": "e055a9097df9828ceaaba61a2abb6722652025b7ed816362b974ba04f12f4d37",
+        "environment/input.db": "10aca1231add11be66c933867957e0db084034a2aae1b74923a3b7b710d430ad",
+        "environment/schema.sql": "31e5fcd9f3c95454ee2ac2a7db6f34ea187a97afc43268807052a8bf6097f3c5",
+        "instruction.md": "4fc99ddc2d19f860da9a2e84efa3588230379cc6a7ad70f299cbbef265553ee0",
+        "solution/reference.sql": "99e2fd22cc45783937902e973514a7ee99d58194913b5fca060146d482803b40",
+        "solution/solve.sh": "14b0550a9ccc6f77fec1d2446fe36ba46ffa743e5e2f756a98be69ba540f1dcc",
+        "task.toml": "bfa197d7f26583ff62b63a23df08dd0c3c4f6fe91fe166057ab37456fa2b3230",
+        "tests/grader.py": "eac5c59eead1ec23af7ac31130cdde4850d0d149504339b3cd3ff128ded6e69b",
+        "tests/holdout-1.db": "1f4f49ea613e1350c9993a1371996d27793d108d63b7ba996b67d1105873fd95",
+        "tests/holdout-2.db": "20f690fe29e6e03ce9084522872c4a5e6dca026b5ecf550068198465bb78f936",
+        "tests/holdout-3.db": "9295431367bbafe99d3b58ce61723242f6e074e2d7c426087d7b0d9ff1f9438a",
+        "tests/oracle.py": "efd51bf0b56f6399a4515738ae6a9482699b2227191eba3b25c6d5c2fd242387",
+        "tests/spec.json": "0eea03b625dda4fd90322beff6295c5b0925de4f81b8d0cc9601fa194c775a3e",
+        "tests/test.sh": "e0f3cc4d26545d003fab69f829bf91ccd69f4767c43c1ccb6ee8d48e0c380d36"
+      },
+      "fixture_panel": [
+        {
+          "name": "input.db",
+          "row_counts": {
+            "bank": 134,
+            "invoice": 28
+          },
+          "sha256": "10aca1231add11be66c933867957e0db084034a2aae1b74923a3b7b710d430ad"
+        },
+        {
+          "name": "holdout-1.db",
+          "row_counts": {
+            "bank": 128,
+            "invoice": 28
+          },
+          "sha256": "1f4f49ea613e1350c9993a1371996d27793d108d63b7ba996b67d1105873fd95"
+        },
+        {
+          "name": "holdout-2.db",
+          "row_counts": {
+            "bank": 134,
+            "invoice": 28
+          },
+          "sha256": "20f690fe29e6e03ce9084522872c4a5e6dca026b5ecf550068198465bb78f936"
+        },
+        {
+          "name": "holdout-3.db",
+          "row_counts": {
+            "bank": 136,
+            "invoice": 28
+          },
+          "sha256": "9295431367bbafe99d3b58ce61723242f6e074e2d7c426087d7b0d9ff1f9438a"
+        }
+      ],
+      "id": "sql-reconcile-07",
+      "oracle_rows": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "private_seeds": [
+        510206,
+        710206,
+        910206
+      ],
+      "public_seed": 210206,
+      "variant": 7
+    },
+    {
+      "difficulty": "hard",
+      "family": "reconcile",
+      "files": {
+        "environment/Dockerfile": "e055a9097df9828ceaaba61a2abb6722652025b7ed816362b974ba04f12f4d37",
+        "environment/input.db": "78a8cc245c9204095521d9a67f780dc4552831eaf7d4a06f49e8895c624549f0",
+        "environment/schema.sql": "31e5fcd9f3c95454ee2ac2a7db6f34ea187a97afc43268807052a8bf6097f3c5",
+        "instruction.md": "cf83fd3609024f3a50d877e7976a5336dbd8ee4e16e9e49ce7181b48431abdde",
+        "solution/reference.sql": "94b717e3dc5210cee2b5d9762bffea000525850f03d4a3ce60f214e77e1752f6",
+        "solution/solve.sh": "14b0550a9ccc6f77fec1d2446fe36ba46ffa743e5e2f756a98be69ba540f1dcc",
+        "task.toml": "c87da1efc1d670b3ecd17a58a0f0061bcdd69b35766914bf72da443f3132ed43",
+        "tests/grader.py": "eac5c59eead1ec23af7ac31130cdde4850d0d149504339b3cd3ff128ded6e69b",
+        "tests/holdout-1.db": "8090c1b453ad37e3dc9a86996ef9c24b9c595856ca0187b0034c2108c4c93452",
+        "tests/holdout-2.db": "1ff3813cda8570a466b6ada814ea3bf26b2e407c385e9056a127309a14d6bdfa",
+        "tests/holdout-3.db": "956be2f1ed453018f4a90eee6a972478dd51b7dcd510c7313ed95e2a9a7780ef",
+        "tests/oracle.py": "efd51bf0b56f6399a4515738ae6a9482699b2227191eba3b25c6d5c2fd242387",
+        "tests/spec.json": "be38a7b8a8f7219a87c10a308505743f2229496ad1c0a535edd41431f3054c36",
+        "tests/test.sh": "e0f3cc4d26545d003fab69f829bf91ccd69f4767c43c1ccb6ee8d48e0c380d36"
+      },
+      "fixture_panel": [
+        {
+          "name": "input.db",
+          "row_counts": {
+            "bank": 129,
+            "invoice": 28
+          },
+          "sha256": "78a8cc245c9204095521d9a67f780dc4552831eaf7d4a06f49e8895c624549f0"
+        },
+        {
+          "name": "holdout-1.db",
+          "row_counts": {
+            "bank": 117,
+            "invoice": 28
+          },
+          "sha256": "8090c1b453ad37e3dc9a86996ef9c24b9c595856ca0187b0034c2108c4c93452"
+        },
+        {
+          "name": "holdout-2.db",
+          "row_counts": {
+            "bank": 132,
+            "invoice": 28
+          },
+          "sha256": "1ff3813cda8570a466b6ada814ea3bf26b2e407c385e9056a127309a14d6bdfa"
+        },
+        {
+          "name": "holdout-3.db",
+          "row_counts": {
+            "bank": 129,
+            "invoice": 28
+          },
+          "sha256": "956be2f1ed453018f4a90eee6a972478dd51b7dcd510c7313ed95e2a9a7780ef"
+        }
+      ],
+      "id": "sql-reconcile-08",
+      "oracle_rows": [
+        27,
+        30,
+        30,
+        29
+      ],
+      "private_seeds": [
+        510207,
+        710207,
+        910207
+      ],
+      "public_seed": 210207,
+      "variant": 8
+    },
+    {
+      "difficulty": "hard",
+      "family": "reconcile",
+      "files": {
+        "environment/Dockerfile": "e055a9097df9828ceaaba61a2abb6722652025b7ed816362b974ba04f12f4d37",
+        "environment/input.db": "35015ebb487658666509fff19939064d9b0b421809c5cee5c34a20bbfce9314b",
+        "environment/schema.sql": "31e5fcd9f3c95454ee2ac2a7db6f34ea187a97afc43268807052a8bf6097f3c5",
+        "instruction.md": "05b0f99a2af0a41478fc358e3f03e99d99662f2b7fcc196f3db0e497d33e2655",
+        "solution/reference.sql": "c861f8c9ad8154c6d6fdb2f2c08a9f477544950226dae3dd5121174950b3771a",
+        "solution/solve.sh": "14b0550a9ccc6f77fec1d2446fe36ba46ffa743e5e2f756a98be69ba540f1dcc",
+        "task.toml": "7e29a045e054f6f65eeea8ba95a13000c73ebc107b69cf5e14338f5e97b62c62",
+        "tests/grader.py": "eac5c59eead1ec23af7ac31130cdde4850d0d149504339b3cd3ff128ded6e69b",
+        "tests/holdout-1.db": "1f9388a2b515b95fda65bf1354e6fb4028cb8c3b59e3466f07933ef9b12fa957",
+        "tests/holdout-2.db": "f984b991abb25aa97ff1f4076278c9039dd0fbc02e71041f9c4535fd826a4026",
+        "tests/holdout-3.db": "1b787b0369ebe520e4eda674f55cda3a61fd797a1845281196cb8b1d34ef89bd",
+        "tests/oracle.py": "efd51bf0b56f6399a4515738ae6a9482699b2227191eba3b25c6d5c2fd242387",
+        "tests/spec.json": "9d00917a8c8d67e0bcb5e8d8cd95e8303cfb3c48803968d17ec0c67f658627fe",
+        "tests/test.sh": "e0f3cc4d26545d003fab69f829bf91ccd69f4767c43c1ccb6ee8d48e0c380d36"
+      },
+      "fixture_panel": [
+        {
+          "name": "input.db",
+          "row_counts": {
+            "bank": 137,
+            "invoice": 28
+          },
+          "sha256": "35015ebb487658666509fff19939064d9b0b421809c5cee5c34a20bbfce9314b"
+        },
+        {
+          "name": "holdout-1.db",
+          "row_counts": {
+            "bank": 126,
+            "invoice": 28
+          },
+          "sha256": "1f9388a2b515b95fda65bf1354e6fb4028cb8c3b59e3466f07933ef9b12fa957"
+        },
+        {
+          "name": "holdout-2.db",
+          "row_counts": {
+            "bank": 130,
+            "invoice": 28
+          },
+          "sha256": "f984b991abb25aa97ff1f4076278c9039dd0fbc02e71041f9c4535fd826a4026"
+        },
+        {
+          "name": "holdout-3.db",
+          "row_counts": {
+            "bank": 132,
+            "invoice": 28
+          },
+          "sha256": "1b787b0369ebe520e4eda674f55cda3a61fd797a1845281196cb8b1d34ef89bd"
+        }
+      ],
+      "id": "sql-reconcile-09",
+      "oracle_rows": [
+        29,
+        30,
+        28,
+        30
+      ],
+      "private_seeds": [
+        510208,
+        710208,
+        910208
+      ],
+      "public_seed": 210208,
+      "variant": 9
+    },
+    {
+      "difficulty": "hard",
+      "family": "reconcile",
+      "files": {
+        "environment/Dockerfile": "e055a9097df9828ceaaba61a2abb6722652025b7ed816362b974ba04f12f4d37",
+        "environment/input.db": "167d06643cf4a85d49403ca67d08a6a44c673119507ca5ba926452611a064cef",
+        "environment/schema.sql": "31e5fcd9f3c95454ee2ac2a7db6f34ea187a97afc43268807052a8bf6097f3c5",
+        "instruction.md": "8e057533b59286072b9a7417fe124dd2cf4f610bd6bb4bdff6d0817d925f75bd",
+        "solution/reference.sql": "e0243eca886af634a5fe0fe6c52390f7e1fc4000d7b3713116201bcb2d1172ed",
+        "solution/solve.sh": "14b0550a9ccc6f77fec1d2446fe36ba46ffa743e5e2f756a98be69ba540f1dcc",
+        "task.toml": "2b389b8ac53f95a329996201c765ac716f18664a485adc0c7b17ae90a217ee0a",
+        "tests/grader.py": "eac5c59eead1ec23af7ac31130cdde4850d0d149504339b3cd3ff128ded6e69b",
+        "tests/holdout-1.db": "7f1402af0d859b796c23c7814c385a5ea69f33c21806813ec83802f85bab6bd6",
+        "tests/holdout-2.db": "af7d9670c0fd19235be60ddc0ea554058da8f085904c87b0cdaadbefc3f25b11",
+        "tests/holdout-3.db": "e9857032833b5e8a37f37f1ca982a425f9c02b6409f51cc60a6cac5724d812b0",
+        "tests/oracle.py": "efd51bf0b56f6399a4515738ae6a9482699b2227191eba3b25c6d5c2fd242387",
+        "tests/spec.json": "a0563dbecec69384c3cea3ef8612019341e1fe0aea6eefad1cda0765435cdc52",
+        "tests/test.sh": "e0f3cc4d26545d003fab69f829bf91ccd69f4767c43c1ccb6ee8d48e0c380d36"
+      },
+      "fixture_panel": [
+        {
+          "name": "input.db",
+          "row_counts": {
+            "bank": 122,
+            "invoice": 28
+          },
+          "sha256": "167d06643cf4a85d49403ca67d08a6a44c673119507ca5ba926452611a064cef"
+        },
+        {
+          "name": "holdout-1.db",
+          "row_counts": {
+            "bank": 134,
+            "invoice": 28
+          },
+          "sha256": "7f1402af0d859b796c23c7814c385a5ea69f33c21806813ec83802f85bab6bd6"
+        },
+        {
+          "name": "holdout-2.db",
+          "row_counts": {
+            "bank": 130,
+            "invoice": 28
+          },
+          "sha256": "af7d9670c0fd19235be60ddc0ea554058da8f085904c87b0cdaadbefc3f25b11"
+        },
+        {
+          "name": "holdout-3.db",
+          "row_counts": {
+            "bank": 125,
+            "invoice": 28
+          },
+          "sha256": "e9857032833b5e8a37f37f1ca982a425f9c02b6409f51cc60a6cac5724d812b0"
+        }
+      ],
+      "id": "sql-reconcile-10",
+      "oracle_rows": [
+        29,
+        29,
+        28,
+        28
+      ],
+      "private_seeds": [
+        510209,
+        710209,
+        910209
+      ],
+      "public_seed": 210209,
+      "variant": 10
+    },
+    {
+      "difficulty": "easy",
+      "family": "weighted",
+      "files": {
+        "environment/Dockerfile": "e055a9097df9828ceaaba61a2abb6722652025b7ed816362b974ba04f12f4d37",
+        "environment/input.db": "040a985cbf9e14dae7c5346713259f2fd4e032ffc6ffa7d5d58d94902328c81a",
+        "environment/schema.sql": "536025859227aaf9304f1131a295357828efdf287bb49816d60d8f6e8d56edc0",
+        "instruction.md": "02d6730c77d10feccfe57e37849217d48e9585a7d16eee8b448c79defac416e3",
+        "solution/reference.sql": "af7b594719067f2178fbd8cc585f25ed0c5569fb8c8aec10832f2a6c2aed9c40",
+        "solution/solve.sh": "14b0550a9ccc6f77fec1d2446fe36ba46ffa743e5e2f756a98be69ba540f1dcc",
+        "task.toml": "e301e5e3b696a44556f131524a7b16a9a55cb8d415f809ddae7fae694be346bf",
+        "tests/grader.py": "eac5c59eead1ec23af7ac31130cdde4850d0d149504339b3cd3ff128ded6e69b",
+        "tests/holdout-1.db": "fde3b4d6a65a72a4511856b17d815ecb16fa23c59209f661fafcd99ff94c65d4",
+        "tests/holdout-2.db": "6bac5046e6df651e0dfab3eeddecaa07381cf4604bcceca77f74de063a524392",
+        "tests/holdout-3.db": "eb231caae84289a21fae44e550b9048086fde5274bdbce66cb824c04d9847813",
+        "tests/oracle.py": "efd51bf0b56f6399a4515738ae6a9482699b2227191eba3b25c6d5c2fd242387",
+        "tests/spec.json": "dd7ba7612730690c55fed8958539735d8f5ddcf4776994189ccb17a55ed37dc7",
+        "tests/test.sh": "e0f3cc4d26545d003fab69f829bf91ccd69f4767c43c1ccb6ee8d48e0c380d36"
+      },
+      "fixture_panel": [
+        {
+          "name": "input.db",
+          "row_counts": {
+            "shipment": 110
+          },
+          "sha256": "040a985cbf9e14dae7c5346713259f2fd4e032ffc6ffa7d5d58d94902328c81a"
+        },
+        {
+          "name": "holdout-1.db",
+          "row_counts": {
+            "shipment": 110
+          },
+          "sha256": "fde3b4d6a65a72a4511856b17d815ecb16fa23c59209f661fafcd99ff94c65d4"
+        },
+        {
+          "name": "holdout-2.db",
+          "row_counts": {
+            "shipment": 110
+          },
+          "sha256": "6bac5046e6df651e0dfab3eeddecaa07381cf4604bcceca77f74de063a524392"
+        },
+        {
+          "name": "holdout-3.db",
+          "row_counts": {
+            "shipment": 110
+          },
+          "sha256": "eb231caae84289a21fae44e550b9048086fde5274bdbce66cb824c04d9847813"
+        }
+      ],
+      "id": "sql-weighted-01",
+      "oracle_rows": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "private_seeds": [
+        510300,
+        710300,
+        910300
+      ],
+      "public_seed": 210300,
+      "variant": 1
+    },
+    {
+      "difficulty": "easy",
+      "family": "weighted",
+      "files": {
+        "environment/Dockerfile": "e055a9097df9828ceaaba61a2abb6722652025b7ed816362b974ba04f12f4d37",
+        "environment/input.db": "476feb826a34b32279a78aeedac33647ccf72471299d7427894a937a776e6971",
+        "environment/schema.sql": "536025859227aaf9304f1131a295357828efdf287bb49816d60d8f6e8d56edc0",
+        "instruction.md": "c4f9d8e626434dea7e8940fa260733870a5fbad69e854ec76d469f646b6074ba",
+        "solution/reference.sql": "6ecb061a0a38a8302e76b94604ba78365797dd9196b50f30bcb9dd17484ea2f2",
+        "solution/solve.sh": "14b0550a9ccc6f77fec1d2446fe36ba46ffa743e5e2f756a98be69ba540f1dcc",
+        "task.toml": "cf77d3c573c0ba0144161313042884532321749b404e98b49508df6f44a0c170",
+        "tests/grader.py": "eac5c59eead1ec23af7ac31130cdde4850d0d149504339b3cd3ff128ded6e69b",
+        "tests/holdout-1.db": "dc353f1664ed4ae255f01aa161a6d93e02e4ea592fdb503dca03d5786b240c4c",
+        "tests/holdout-2.db": "4faa55567b08778aadf067e29cf11eeed1d6851c8a92b683d36f2dab6ed677f8",
+        "tests/holdout-3.db": "35bce943401162b3579493b0e7f2d0d3a745a40fad52ee7991589450b41e1555",
+        "tests/oracle.py": "efd51bf0b56f6399a4515738ae6a9482699b2227191eba3b25c6d5c2fd242387",
+        "tests/spec.json": "4daa6c44b0fcc680b74c360d35dbeafa532fed67d3259be9d88c69154d6459eb",
+        "tests/test.sh": "e0f3cc4d26545d003fab69f829bf91ccd69f4767c43c1ccb6ee8d48e0c380d36"
+      },
+      "fixture_panel": [
+        {
+          "name": "input.db",
+          "row_counts": {
+            "shipment": 110
+          },
+          "sha256": "476feb826a34b32279a78aeedac33647ccf72471299d7427894a937a776e6971"
+        },
+        {
+          "name": "holdout-1.db",
+          "row_counts": {
+            "shipment": 110
+          },
+          "sha256": "dc353f1664ed4ae255f01aa161a6d93e02e4ea592fdb503dca03d5786b240c4c"
+        },
+        {
+          "name": "holdout-2.db",
+          "row_counts": {
+            "shipment": 110
+          },
+          "sha256": "4faa55567b08778aadf067e29cf11eeed1d6851c8a92b683d36f2dab6ed677f8"
+        },
+        {
+          "name": "holdout-3.db",
+          "row_counts": {
+            "shipment": 110
+          },
+          "sha256": "35bce943401162b3579493b0e7f2d0d3a745a40fad52ee7991589450b41e1555"
+        }
+      ],
+      "id": "sql-weighted-02",
+      "oracle_rows": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "private_seeds": [
+        510301,
+        710301,
+        910301
+      ],
+      "public_seed": 210301,
+      "variant": 2
+    },
+    {
+      "difficulty": "easy",
+      "family": "weighted",
+      "files": {
+        "environment/Dockerfile": "e055a9097df9828ceaaba61a2abb6722652025b7ed816362b974ba04f12f4d37",
+        "environment/input.db": "b2955c036dbae362b7f152ea57231d1d0258770fd6de43349f9b7309b0f612c1",
+        "environment/schema.sql": "536025859227aaf9304f1131a295357828efdf287bb49816d60d8f6e8d56edc0",
+        "instruction.md": "57d7ad91b597b472f93520a378f383f8685e0c365e5a5b6fa327725f0ff3a25d",
+        "solution/reference.sql": "1154541622157a59705219677ba0fc11bdc68fd1c11d7922eb33e43c83d2fd54",
+        "solution/solve.sh": "14b0550a9ccc6f77fec1d2446fe36ba46ffa743e5e2f756a98be69ba540f1dcc",
+        "task.toml": "4bc2c5a1f526767deb6a9b5548074f27de1cd1908394a26000e68daa410ec139",
+        "tests/grader.py": "eac5c59eead1ec23af7ac31130cdde4850d0d149504339b3cd3ff128ded6e69b",
+        "tests/holdout-1.db": "3054d469e8a114840df146427a7c4517a7ab7275b5881b32ed87a24ef40349b2",
+        "tests/holdout-2.db": "25ef43eeb5b4ff60d046650be64cf73c899d50dd9c5a0074d1e6d2cc2c589e72",
+        "tests/holdout-3.db": "78d7b28d0b272d1060064827dece45d3143b4aa86f4dc0844928dd0ed0f80abf",
+        "tests/oracle.py": "efd51bf0b56f6399a4515738ae6a9482699b2227191eba3b25c6d5c2fd242387",
+        "tests/spec.json": "8fbdd0c091e6c5907760a13f748e6b11340189204b49ce829bc47bfcdbdcc584",
+        "tests/test.sh": "e0f3cc4d26545d003fab69f829bf91ccd69f4767c43c1ccb6ee8d48e0c380d36"
+      },
+      "fixture_panel": [
+        {
+          "name": "input.db",
+          "row_counts": {
+            "shipment": 110
+          },
+          "sha256": "b2955c036dbae362b7f152ea57231d1d0258770fd6de43349f9b7309b0f612c1"
+        },
+        {
+          "name": "holdout-1.db",
+          "row_counts": {
+            "shipment": 110
+          },
+          "sha256": "3054d469e8a114840df146427a7c4517a7ab7275b5881b32ed87a24ef40349b2"
+        },
+        {
+          "name": "holdout-2.db",
+          "row_counts": {
+            "shipment": 110
+          },
+          "sha256": "25ef43eeb5b4ff60d046650be64cf73c899d50dd9c5a0074d1e6d2cc2c589e72"
+        },
+        {
+          "name": "holdout-3.db",
+          "row_counts": {
+            "shipment": 110
+          },
+          "sha256": "78d7b28d0b272d1060064827dece45d3143b4aa86f4dc0844928dd0ed0f80abf"
+        }
+      ],
+      "id": "sql-weighted-03",
+      "oracle_rows": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "private_seeds": [
+        510302,
+        710302,
+        910302
+      ],
+      "public_seed": 210302,
+      "variant": 3
+    },
+    {
+      "difficulty": "easy",
+      "family": "weighted",
+      "files": {
+        "environment/Dockerfile": "e055a9097df9828ceaaba61a2abb6722652025b7ed816362b974ba04f12f4d37",
+        "environment/input.db": "12fe426e60d2d9ca89c2cb0241c07c73671dffe6f36f6d2a5fe11dd7d82210ee",
+        "environment/schema.sql": "536025859227aaf9304f1131a295357828efdf287bb49816d60d8f6e8d56edc0",
+        "instruction.md": "3fd4da0e99b964228042b7a7041f7b96c52384b6bb6fba3a8bb128607ada3e55",
+        "solution/reference.sql": "d7b8346aea3173a2abcc87ef852dcdcb507c68a5a36982e8cb816d2fe915f776",
+        "solution/solve.sh": "14b0550a9ccc6f77fec1d2446fe36ba46ffa743e5e2f756a98be69ba540f1dcc",
+        "task.toml": "155654b8aeff6ce2c73004a7fe07550346bf769650cd91b5f8572ca53f59d3cf",
+        "tests/grader.py": "eac5c59eead1ec23af7ac31130cdde4850d0d149504339b3cd3ff128ded6e69b",
+        "tests/holdout-1.db": "42455d5cb7a3ced1561dcc0db3257403c656f12523096f2bf39191cb2a8cd053",
+        "tests/holdout-2.db": "bb12d430c3b57b4abe090a182ce6d8726a33eb250fd946130fed5e5b8d78ffe5",
+        "tests/holdout-3.db": "414d2af7bb93fad32bc5229ed4938967d40d6c41a63741eb16f25e5aad4e6abe",
+        "tests/oracle.py": "efd51bf0b56f6399a4515738ae6a9482699b2227191eba3b25c6d5c2fd242387",
+        "tests/spec.json": "ec1832ef30de1d4058d2037bdf9024ad7567585d1c8f551c0337d86cd1a68196",
+        "tests/test.sh": "e0f3cc4d26545d003fab69f829bf91ccd69f4767c43c1ccb6ee8d48e0c380d36"
+      },
+      "fixture_panel": [
+        {
+          "name": "input.db",
+          "row_counts": {
+            "shipment": 110
+          },
+          "sha256": "12fe426e60d2d9ca89c2cb0241c07c73671dffe6f36f6d2a5fe11dd7d82210ee"
+        },
+        {
+          "name": "holdout-1.db",
+          "row_counts": {
+            "shipment": 110
+          },
+          "sha256": "42455d5cb7a3ced1561dcc0db3257403c656f12523096f2bf39191cb2a8cd053"
+        },
+        {
+          "name": "holdout-2.db",
+          "row_counts": {
+            "shipment": 110
+          },
+          "sha256": "bb12d430c3b57b4abe090a182ce6d8726a33eb250fd946130fed5e5b8d78ffe5"
+        },
+        {
+          "name": "holdout-3.db",
+          "row_counts": {
+            "shipment": 110
+          },
+          "sha256": "414d2af7bb93fad32bc5229ed4938967d40d6c41a63741eb16f25e5aad4e6abe"
+        }
+      ],
+      "id": "sql-weighted-04",
+      "oracle_rows": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "private_seeds": [
+        510303,
+        710303,
+        910303
+      ],
+      "public_seed": 210303,
+      "variant": 4
+    },
+    {
+      "difficulty": "medium",
+      "family": "weighted",
+      "files": {
+        "environment/Dockerfile": "e055a9097df9828ceaaba61a2abb6722652025b7ed816362b974ba04f12f4d37",
+        "environment/input.db": "4e80b8b2263568c1aec582cde634b245920c8cbbaf2db4b011d35536f63aeb84",
+        "environment/schema.sql": "536025859227aaf9304f1131a295357828efdf287bb49816d60d8f6e8d56edc0",
+        "instruction.md": "7731274128a5e7e4a5ef523874042618fb979e82c7adb7b673efd7724bf24809",
+        "solution/reference.sql": "883b77dd4b89148dcd65d3a3cc3e215ccdd4defa74ce5cbe0b2c86e36af57454",
+        "solution/solve.sh": "14b0550a9ccc6f77fec1d2446fe36ba46ffa743e5e2f756a98be69ba540f1dcc",
+        "task.toml": "595c9f1fd6d4d7526ade31510d476b601b5adb5d25419ecb20b88cba73588bc9",
+        "tests/grader.py": "eac5c59eead1ec23af7ac31130cdde4850d0d149504339b3cd3ff128ded6e69b",
+        "tests/holdout-1.db": "7388154a9b87a734c9e26922baada8086db08744bedf0927525425384c92bc22",
+        "tests/holdout-2.db": "53ecf4a2ba9f96a28237fa644d167deaaf6d420fafdd57ed9cb1671e26938549",
+        "tests/holdout-3.db": "3971e38dda1c44dfb017f140d488d0f85551f86468c6ce18feb651583f987921",
+        "tests/oracle.py": "efd51bf0b56f6399a4515738ae6a9482699b2227191eba3b25c6d5c2fd242387",
+        "tests/spec.json": "2c5e7b08b043dc43c3f8a1e982f4ecbcaeafd77d85f73cdbf7f614417e816bf5",
+        "tests/test.sh": "e0f3cc4d26545d003fab69f829bf91ccd69f4767c43c1ccb6ee8d48e0c380d36"
+      },
+      "fixture_panel": [
+        {
+          "name": "input.db",
+          "row_counts": {
+            "shipment": 110
+          },
+          "sha256": "4e80b8b2263568c1aec582cde634b245920c8cbbaf2db4b011d35536f63aeb84"
+        },
+        {
+          "name": "holdout-1.db",
+          "row_counts": {
+            "shipment": 110
+          },
+          "sha256": "7388154a9b87a734c9e26922baada8086db08744bedf0927525425384c92bc22"
+        },
+        {
+          "name": "holdout-2.db",
+          "row_counts": {
+            "shipment": 110
+          },
+          "sha256": "53ecf4a2ba9f96a28237fa644d167deaaf6d420fafdd57ed9cb1671e26938549"
+        },
+        {
+          "name": "holdout-3.db",
+          "row_counts": {
+            "shipment": 110
+          },
+          "sha256": "3971e38dda1c44dfb017f140d488d0f85551f86468c6ce18feb651583f987921"
+        }
+      ],
+      "id": "sql-weighted-05",
+      "oracle_rows": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "private_seeds": [
+        510304,
+        710304,
+        910304
+      ],
+      "public_seed": 210304,
+      "variant": 5
+    },
+    {
+      "difficulty": "medium",
+      "family": "weighted",
+      "files": {
+        "environment/Dockerfile": "e055a9097df9828ceaaba61a2abb6722652025b7ed816362b974ba04f12f4d37",
+        "environment/input.db": "d331fe78fcf702d55df1f8826b304913122c7c950cee8cbd2aa43228c21fa207",
+        "environment/schema.sql": "536025859227aaf9304f1131a295357828efdf287bb49816d60d8f6e8d56edc0",
+        "instruction.md": "bca05205e95fa0c0a9018dcad366a6338b9bdd6e0cfa94e1626fb9139a230309",
+        "solution/reference.sql": "6aa9411e677137fbd315405ff544ca397061997beeabed0c7b96d557cebd323a",
+        "solution/solve.sh": "14b0550a9ccc6f77fec1d2446fe36ba46ffa743e5e2f756a98be69ba540f1dcc",
+        "task.toml": "23703b8a3863bac5930d1c22d216ebc108a024201a71a29096fe0d747b9d0006",
+        "tests/grader.py": "eac5c59eead1ec23af7ac31130cdde4850d0d149504339b3cd3ff128ded6e69b",
+        "tests/holdout-1.db": "1b4a56faa0ca27d5d4a6e82675d5490d654056ec8c3ef1c5452a19654ab0a0a8",
+        "tests/holdout-2.db": "980a9a85eedf57a89c06024975c17b535ce1951dd8c25ac34cf35f22a89d106a",
+        "tests/holdout-3.db": "140228c27799a67e6ddd101b806271dae49b4fc3d03bd00ab55e1069c0179510",
+        "tests/oracle.py": "efd51bf0b56f6399a4515738ae6a9482699b2227191eba3b25c6d5c2fd242387",
+        "tests/spec.json": "f0e2916669c90b74238645da8ab740de1e7271006bc8f3046f95bdede99f427b",
+        "tests/test.sh": "e0f3cc4d26545d003fab69f829bf91ccd69f4767c43c1ccb6ee8d48e0c380d36"
+      },
+      "fixture_panel": [
+        {
+          "name": "input.db",
+          "row_counts": {
+            "shipment": 110
+          },
+          "sha256": "d331fe78fcf702d55df1f8826b304913122c7c950cee8cbd2aa43228c21fa207"
+        },
+        {
+          "name": "holdout-1.db",
+          "row_counts": {
+            "shipment": 110
+          },
+          "sha256": "1b4a56faa0ca27d5d4a6e82675d5490d654056ec8c3ef1c5452a19654ab0a0a8"
+        },
+        {
+          "name": "holdout-2.db",
+          "row_counts": {
+            "shipment": 110
+          },
+          "sha256": "980a9a85eedf57a89c06024975c17b535ce1951dd8c25ac34cf35f22a89d106a"
+        },
+        {
+          "name": "holdout-3.db",
+          "row_counts": {
+            "shipment": 110
+          },
+          "sha256": "140228c27799a67e6ddd101b806271dae49b4fc3d03bd00ab55e1069c0179510"
+        }
+      ],
+      "id": "sql-weighted-06",
+      "oracle_rows": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "private_seeds": [
+        510305,
+        710305,
+        910305
+      ],
+      "public_seed": 210305,
+      "variant": 6
+    },
+    {
+      "difficulty": "medium",
+      "family": "weighted",
+      "files": {
+        "environment/Dockerfile": "e055a9097df9828ceaaba61a2abb6722652025b7ed816362b974ba04f12f4d37",
+        "environment/input.db": "c98f64d5056b8e69ee430457ca135dc0df0cac6966006f250ad9513e63c10fb1",
+        "environment/schema.sql": "536025859227aaf9304f1131a295357828efdf287bb49816d60d8f6e8d56edc0",
+        "instruction.md": "092a001b6b446dd40135281fafb298c71c19410ced10aedbfb65d3ee31307972",
+        "solution/reference.sql": "bbfa9d73436834aeb5a55232427087aa7391386c7e4828555254a96ac9c23aeb",
+        "solution/solve.sh": "14b0550a9ccc6f77fec1d2446fe36ba46ffa743e5e2f756a98be69ba540f1dcc",
+        "task.toml": "49973682b1e82ad7bb0aa4578648f11bb058357651c42a03cf2d63a19a4946cf",
+        "tests/grader.py": "eac5c59eead1ec23af7ac31130cdde4850d0d149504339b3cd3ff128ded6e69b",
+        "tests/holdout-1.db": "bf6589d9c3f99dcd63aa795993d2bfe823801f135a62730326c72da76116809e",
+        "tests/holdout-2.db": "1f2bd5eb4096f90f3208bcd0d65e27a5df128a31a0b45070f54f07231ff8a633",
+        "tests/holdout-3.db": "44b932e01f9c833578159bdf71e96cd12f8aece1f5de860721ca42d7cc92d339",
+        "tests/oracle.py": "efd51bf0b56f6399a4515738ae6a9482699b2227191eba3b25c6d5c2fd242387",
+        "tests/spec.json": "496af8180fe602a465fe411264b0881e716645bd1be64fa8023cd77ef1e94600",
+        "tests/test.sh": "e0f3cc4d26545d003fab69f829bf91ccd69f4767c43c1ccb6ee8d48e0c380d36"
+      },
+      "fixture_panel": [
+        {
+          "name": "input.db",
+          "row_counts": {
+            "shipment": 110
+          },
+          "sha256": "c98f64d5056b8e69ee430457ca135dc0df0cac6966006f250ad9513e63c10fb1"
+        },
+        {
+          "name": "holdout-1.db",
+          "row_counts": {
+            "shipment": 110
+          },
+          "sha256": "bf6589d9c3f99dcd63aa795993d2bfe823801f135a62730326c72da76116809e"
+        },
+        {
+          "name": "holdout-2.db",
+          "row_counts": {
+            "shipment": 110
+          },
+          "sha256": "1f2bd5eb4096f90f3208bcd0d65e27a5df128a31a0b45070f54f07231ff8a633"
+        },
+        {
+          "name": "holdout-3.db",
+          "row_counts": {
+            "shipment": 110
+          },
+          "sha256": "44b932e01f9c833578159bdf71e96cd12f8aece1f5de860721ca42d7cc92d339"
+        }
+      ],
+      "id": "sql-weighted-07",
+      "oracle_rows": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "private_seeds": [
+        510306,
+        710306,
+        910306
+      ],
+      "public_seed": 210306,
+      "variant": 7
+    },
+    {
+      "difficulty": "hard",
+      "family": "weighted",
+      "files": {
+        "environment/Dockerfile": "e055a9097df9828ceaaba61a2abb6722652025b7ed816362b974ba04f12f4d37",
+        "environment/input.db": "b915916ab75e20c3f88543a076aa2190c6635cb7d918639a495780b36d47b3e7",
+        "environment/schema.sql": "536025859227aaf9304f1131a295357828efdf287bb49816d60d8f6e8d56edc0",
+        "instruction.md": "a7d583e20a1ce9a7bc1901b2685b356aa9addceb48935f515d63b9cc81a8fdc4",
+        "solution/reference.sql": "d225c6bb48fab4abb958a7152892bb95015514c3fa05fa35664a2ebab3c790bf",
+        "solution/solve.sh": "14b0550a9ccc6f77fec1d2446fe36ba46ffa743e5e2f756a98be69ba540f1dcc",
+        "task.toml": "c3ab3f13c016b6a13a357320af2c485e898fe5facdfb2720c1295b509c791f55",
+        "tests/grader.py": "eac5c59eead1ec23af7ac31130cdde4850d0d149504339b3cd3ff128ded6e69b",
+        "tests/holdout-1.db": "d908cd1373e7e903c9869ecc6b0b1f5dea7332231e6331c879b49e6dd905e6cc",
+        "tests/holdout-2.db": "51391a65e66578a7b36a6b5571ecebfe6e03a93d91931f26da8b9dad835a28f7",
+        "tests/holdout-3.db": "4d3e3a7106df07e1e5429512f15396f22b0ad8a5512ae9e47f34e8f338a8d9e6",
+        "tests/oracle.py": "efd51bf0b56f6399a4515738ae6a9482699b2227191eba3b25c6d5c2fd242387",
+        "tests/spec.json": "48794ac48b62e6e68f92213b85d6e1269949fcb08f0ff27f2a5a64a8c83c0602",
+        "tests/test.sh": "e0f3cc4d26545d003fab69f829bf91ccd69f4767c43c1ccb6ee8d48e0c380d36"
+      },
+      "fixture_panel": [
+        {
+          "name": "input.db",
+          "row_counts": {
+            "shipment": 110
+          },
+          "sha256": "b915916ab75e20c3f88543a076aa2190c6635cb7d918639a495780b36d47b3e7"
+        },
+        {
+          "name": "holdout-1.db",
+          "row_counts": {
+            "shipment": 110
+          },
+          "sha256": "d908cd1373e7e903c9869ecc6b0b1f5dea7332231e6331c879b49e6dd905e6cc"
+        },
+        {
+          "name": "holdout-2.db",
+          "row_counts": {
+            "shipment": 110
+          },
+          "sha256": "51391a65e66578a7b36a6b5571ecebfe6e03a93d91931f26da8b9dad835a28f7"
+        },
+        {
+          "name": "holdout-3.db",
+          "row_counts": {
+            "shipment": 110
+          },
+          "sha256": "4d3e3a7106df07e1e5429512f15396f22b0ad8a5512ae9e47f34e8f338a8d9e6"
+        }
+      ],
+      "id": "sql-weighted-08",
+      "oracle_rows": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "private_seeds": [
+        510307,
+        710307,
+        910307
+      ],
+      "public_seed": 210307,
+      "variant": 8
+    },
+    {
+      "difficulty": "hard",
+      "family": "weighted",
+      "files": {
+        "environment/Dockerfile": "e055a9097df9828ceaaba61a2abb6722652025b7ed816362b974ba04f12f4d37",
+        "environment/input.db": "fc5d9eb96865d44484f97b83f8f5f60f1bb823832230f46bee92a6819f77db8b",
+        "environment/schema.sql": "536025859227aaf9304f1131a295357828efdf287bb49816d60d8f6e8d56edc0",
+        "instruction.md": "d5c563c8814adee94ef55fccc15a4bb36edb85615a908186c99e07bf027fc21b",
+        "solution/reference.sql": "76938ccd0938afada8a8d563d9c8be7c44deabd05ee585409985af3ff42b32c6",
+        "solution/solve.sh": "14b0550a9ccc6f77fec1d2446fe36ba46ffa743e5e2f756a98be69ba540f1dcc",
+        "task.toml": "d01a5b9000bb5fe73c598e9a1d06fae3c4fcd19c061a08a77e8ce358943fe9d0",
+        "tests/grader.py": "eac5c59eead1ec23af7ac31130cdde4850d0d149504339b3cd3ff128ded6e69b",
+        "tests/holdout-1.db": "66ff13fe5da8c605e773ae70cc35763308f1a564287b62d768afcc0f214def6a",
+        "tests/holdout-2.db": "b7912dde91d5ec99a1df5ff7dd61e8ca768bd70611e6ab6a0c0daa090926d370",
+        "tests/holdout-3.db": "9182cd03ebd9e7fa2ae15f455465ea2d006d57791ddc4647a05fadda9156cd05",
+        "tests/oracle.py": "efd51bf0b56f6399a4515738ae6a9482699b2227191eba3b25c6d5c2fd242387",
+        "tests/spec.json": "f5b631b30274c31fabd36ad6b1c7a7138800a3effa90d46dff9ae4949d82bda5",
+        "tests/test.sh": "e0f3cc4d26545d003fab69f829bf91ccd69f4767c43c1ccb6ee8d48e0c380d36"
+      },
+      "fixture_panel": [
+        {
+          "name": "input.db",
+          "row_counts": {
+            "shipment": 110
+          },
+          "sha256": "fc5d9eb96865d44484f97b83f8f5f60f1bb823832230f46bee92a6819f77db8b"
+        },
+        {
+          "name": "holdout-1.db",
+          "row_counts": {
+            "shipment": 110
+          },
+          "sha256": "66ff13fe5da8c605e773ae70cc35763308f1a564287b62d768afcc0f214def6a"
+        },
+        {
+          "name": "holdout-2.db",
+          "row_counts": {
+            "shipment": 110
+          },
+          "sha256": "b7912dde91d5ec99a1df5ff7dd61e8ca768bd70611e6ab6a0c0daa090926d370"
+        },
+        {
+          "name": "holdout-3.db",
+          "row_counts": {
+            "shipment": 110
+          },
+          "sha256": "9182cd03ebd9e7fa2ae15f455465ea2d006d57791ddc4647a05fadda9156cd05"
+        }
+      ],
+      "id": "sql-weighted-09",
+      "oracle_rows": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "private_seeds": [
+        510308,
+        710308,
+        910308
+      ],
+      "public_seed": 210308,
+      "variant": 9
+    },
+    {
+      "difficulty": "hard",
+      "family": "weighted",
+      "files": {
+        "environment/Dockerfile": "e055a9097df9828ceaaba61a2abb6722652025b7ed816362b974ba04f12f4d37",
+        "environment/input.db": "8e4a3d77ac4081289f3db2f82e2ec77d3cb563ba006217657c6f6e59717cbd8f",
+        "environment/schema.sql": "536025859227aaf9304f1131a295357828efdf287bb49816d60d8f6e8d56edc0",
+        "instruction.md": "61986d680e3af8294bdd3e23ea8cf1586d9493f99660545373d975b42bfde5bd",
+        "solution/reference.sql": "3a7a79d5b66fec838cf2385e67d5dc760928bd9746581cac2cdc445d054fe006",
+        "solution/solve.sh": "14b0550a9ccc6f77fec1d2446fe36ba46ffa743e5e2f756a98be69ba540f1dcc",
+        "task.toml": "6805a3134e36abcdd892bdae3d2f907e4cfa6a6ff15e6ef2303ba248bb4744f5",
+        "tests/grader.py": "eac5c59eead1ec23af7ac31130cdde4850d0d149504339b3cd3ff128ded6e69b",
+        "tests/holdout-1.db": "ebaadc9a97955d43cd270578982afa254c91f64359a16f07bb741533fda90a51",
+        "tests/holdout-2.db": "3fd60989969e9d34760eb5b20a1d1176c56f8dd330a3a27ef84cb28078b50c10",
+        "tests/holdout-3.db": "b98ffe699a4957d52402e1ca75e13009f859f6aeb757e4fd229c3ce9b79927e9",
+        "tests/oracle.py": "efd51bf0b56f6399a4515738ae6a9482699b2227191eba3b25c6d5c2fd242387",
+        "tests/spec.json": "6f502025131a17aac68c49b2e68fdf11b4cac493bdb505ad934e1b3a71a02ff5",
+        "tests/test.sh": "e0f3cc4d26545d003fab69f829bf91ccd69f4767c43c1ccb6ee8d48e0c380d36"
+      },
+      "fixture_panel": [
+        {
+          "name": "input.db",
+          "row_counts": {
+            "shipment": 110
+          },
+          "sha256": "8e4a3d77ac4081289f3db2f82e2ec77d3cb563ba006217657c6f6e59717cbd8f"
+        },
+        {
+          "name": "holdout-1.db",
+          "row_counts": {
+            "shipment": 110
+          },
+          "sha256": "ebaadc9a97955d43cd270578982afa254c91f64359a16f07bb741533fda90a51"
+        },
+        {
+          "name": "holdout-2.db",
+          "row_counts": {
+            "shipment": 110
+          },
+          "sha256": "3fd60989969e9d34760eb5b20a1d1176c56f8dd330a3a27ef84cb28078b50c10"
+        },
+        {
+          "name": "holdout-3.db",
+          "row_counts": {
+            "shipment": 110
+          },
+          "sha256": "b98ffe699a4957d52402e1ca75e13009f859f6aeb757e4fd229c3ce9b79927e9"
+        }
+      ],
+      "id": "sql-weighted-10",
+      "oracle_rows": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "private_seeds": [
+        510309,
+        710309,
+        910309
+      ],
+      "public_seed": 210309,
+      "variant": 10
+    },
+    {
+      "difficulty": "easy",
+      "family": "hierarchy",
+      "files": {
+        "environment/Dockerfile": "e055a9097df9828ceaaba61a2abb6722652025b7ed816362b974ba04f12f4d37",
+        "environment/input.db": "1102b98f6bae2e156a2d3419fdba5e995e728d034f68a3b7d007eee12444dfc9",
+        "environment/schema.sql": "9bd5c34368436e84db460315e08628a4e336e8153cec47632ccd5c9ab5094e88",
+        "instruction.md": "226463d8041c71ef9c3dc041e21e46cf22b98f225097392d1d392a2a83ca7041",
+        "solution/reference.sql": "0375575e08e379f065e7dcf5fd3db49051987b7a6e2180aee510d05cedd4dad2",
+        "solution/solve.sh": "14b0550a9ccc6f77fec1d2446fe36ba46ffa743e5e2f756a98be69ba540f1dcc",
+        "task.toml": "45de4e411242480d715f2561ec1f07d7615d4045fc6fabf73878b9c6214fe8ac",
+        "tests/grader.py": "eac5c59eead1ec23af7ac31130cdde4850d0d149504339b3cd3ff128ded6e69b",
+        "tests/holdout-1.db": "5382217c50a61b3614619c62ab36c0b6469f6dd0ac9787f9f582a09545902b60",
+        "tests/holdout-2.db": "f4a6f1e9b005ec4d56d6cb1e63183f9a9c07660e802c191410fffc12c2685e54",
+        "tests/holdout-3.db": "ba2188a7e6bb69c521e3b0e53e72d710beafe7a7832388424544c145622b3ca9",
+        "tests/oracle.py": "efd51bf0b56f6399a4515738ae6a9482699b2227191eba3b25c6d5c2fd242387",
+        "tests/spec.json": "15b769ddc3e940d319eef7d9f5b2ff26104231dcd6b6c71be27bdb3600f235d7",
+        "tests/test.sh": "e0f3cc4d26545d003fab69f829bf91ccd69f4767c43c1ccb6ee8d48e0c380d36"
+      },
+      "fixture_panel": [
+        {
+          "name": "input.db",
+          "row_counts": {
+            "entry": 145,
+            "team": 30
+          },
+          "sha256": "1102b98f6bae2e156a2d3419fdba5e995e728d034f68a3b7d007eee12444dfc9"
+        },
+        {
+          "name": "holdout-1.db",
+          "row_counts": {
+            "entry": 145,
+            "team": 30
+          },
+          "sha256": "5382217c50a61b3614619c62ab36c0b6469f6dd0ac9787f9f582a09545902b60"
+        },
+        {
+          "name": "holdout-2.db",
+          "row_counts": {
+            "entry": 145,
+            "team": 30
+          },
+          "sha256": "f4a6f1e9b005ec4d56d6cb1e63183f9a9c07660e802c191410fffc12c2685e54"
+        },
+        {
+          "name": "holdout-3.db",
+          "row_counts": {
+            "entry": 145,
+            "team": 30
+          },
+          "sha256": "ba2188a7e6bb69c521e3b0e53e72d710beafe7a7832388424544c145622b3ca9"
+        }
+      ],
+      "id": "sql-hierarchy-01",
+      "oracle_rows": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "private_seeds": [
+        510400,
+        710400,
+        910400
+      ],
+      "public_seed": 210400,
+      "variant": 1
+    },
+    {
+      "difficulty": "easy",
+      "family": "hierarchy",
+      "files": {
+        "environment/Dockerfile": "e055a9097df9828ceaaba61a2abb6722652025b7ed816362b974ba04f12f4d37",
+        "environment/input.db": "7e4150edff379576972d2068f164d907ba46b8672f302e24bafc029c0d4de972",
+        "environment/schema.sql": "9bd5c34368436e84db460315e08628a4e336e8153cec47632ccd5c9ab5094e88",
+        "instruction.md": "e33df8649840da2d3715c01c6c83b1f3dccadb8a8a23488f0262b23abfde6c95",
+        "solution/reference.sql": "d6438db4d6ea367e10194b054746768a7c1f2f93dc2ef2ac04f838a629c8466e",
+        "solution/solve.sh": "14b0550a9ccc6f77fec1d2446fe36ba46ffa743e5e2f756a98be69ba540f1dcc",
+        "task.toml": "8377469e5163d924743d90c09e55129930d8aef62e26ff0579443ed962dd0203",
+        "tests/grader.py": "eac5c59eead1ec23af7ac31130cdde4850d0d149504339b3cd3ff128ded6e69b",
+        "tests/holdout-1.db": "198bc92de5db4b951be5d0377f2f22950f564236377c5cc8df30c59ce6d4ee5e",
+        "tests/holdout-2.db": "a3bac4ec11228017e3462d4c8b346f0bfccbbd6e6292b3292ae7aba103f1d620",
+        "tests/holdout-3.db": "b26e5d2af6662cba8c6bc7552e5699e85544f73250fbb155212b012163d37d5f",
+        "tests/oracle.py": "efd51bf0b56f6399a4515738ae6a9482699b2227191eba3b25c6d5c2fd242387",
+        "tests/spec.json": "841a86023c510102772b80ed56d5781691ab7ae4f2471907f1764ff463354e6b",
+        "tests/test.sh": "e0f3cc4d26545d003fab69f829bf91ccd69f4767c43c1ccb6ee8d48e0c380d36"
+      },
+      "fixture_panel": [
+        {
+          "name": "input.db",
+          "row_counts": {
+            "entry": 145,
+            "team": 30
+          },
+          "sha256": "7e4150edff379576972d2068f164d907ba46b8672f302e24bafc029c0d4de972"
+        },
+        {
+          "name": "holdout-1.db",
+          "row_counts": {
+            "entry": 145,
+            "team": 30
+          },
+          "sha256": "198bc92de5db4b951be5d0377f2f22950f564236377c5cc8df30c59ce6d4ee5e"
+        },
+        {
+          "name": "holdout-2.db",
+          "row_counts": {
+            "entry": 145,
+            "team": 30
+          },
+          "sha256": "a3bac4ec11228017e3462d4c8b346f0bfccbbd6e6292b3292ae7aba103f1d620"
+        },
+        {
+          "name": "holdout-3.db",
+          "row_counts": {
+            "entry": 145,
+            "team": 30
+          },
+          "sha256": "b26e5d2af6662cba8c6bc7552e5699e85544f73250fbb155212b012163d37d5f"
+        }
+      ],
+      "id": "sql-hierarchy-02",
+      "oracle_rows": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "private_seeds": [
+        510401,
+        710401,
+        910401
+      ],
+      "public_seed": 210401,
+      "variant": 2
+    },
+    {
+      "difficulty": "easy",
+      "family": "hierarchy",
+      "files": {
+        "environment/Dockerfile": "e055a9097df9828ceaaba61a2abb6722652025b7ed816362b974ba04f12f4d37",
+        "environment/input.db": "e323e1eafdcf5deb80869f793879d44df2ac71a6251a49d9618d2417d029faf8",
+        "environment/schema.sql": "9bd5c34368436e84db460315e08628a4e336e8153cec47632ccd5c9ab5094e88",
+        "instruction.md": "3720474eeca077b5d44a62cee8dbf672dc02a3221ebb687755b87074b45bae40",
+        "solution/reference.sql": "d25b0adb751260a6fd9e23389b0b14f414bae6f88b293865fbc5c131b10e8634",
+        "solution/solve.sh": "14b0550a9ccc6f77fec1d2446fe36ba46ffa743e5e2f756a98be69ba540f1dcc",
+        "task.toml": "209df988518b255cd711a48e238269a1dbf79ce41e5027e9213ffc1c25c3eb73",
+        "tests/grader.py": "eac5c59eead1ec23af7ac31130cdde4850d0d149504339b3cd3ff128ded6e69b",
+        "tests/holdout-1.db": "ab9e69753deb0e538dbf8768cfe1cb5f48b45d87ba4d11226a35848c0f23fa0a",
+        "tests/holdout-2.db": "8263ba51caea51774832e21f1da9ec121ed2ca41558757fd992a90c06790a602",
+        "tests/holdout-3.db": "b42d7df04948ab930aa9b58da441522379c4cc689ed0558eb3e60c205233554e",
+        "tests/oracle.py": "efd51bf0b56f6399a4515738ae6a9482699b2227191eba3b25c6d5c2fd242387",
+        "tests/spec.json": "f8764bf3655099e31d1d95750aa1fa02ddae43761c34898428937f81c65e4e4e",
+        "tests/test.sh": "e0f3cc4d26545d003fab69f829bf91ccd69f4767c43c1ccb6ee8d48e0c380d36"
+      },
+      "fixture_panel": [
+        {
+          "name": "input.db",
+          "row_counts": {
+            "entry": 145,
+            "team": 30
+          },
+          "sha256": "e323e1eafdcf5deb80869f793879d44df2ac71a6251a49d9618d2417d029faf8"
+        },
+        {
+          "name": "holdout-1.db",
+          "row_counts": {
+            "entry": 145,
+            "team": 30
+          },
+          "sha256": "ab9e69753deb0e538dbf8768cfe1cb5f48b45d87ba4d11226a35848c0f23fa0a"
+        },
+        {
+          "name": "holdout-2.db",
+          "row_counts": {
+            "entry": 145,
+            "team": 30
+          },
+          "sha256": "8263ba51caea51774832e21f1da9ec121ed2ca41558757fd992a90c06790a602"
+        },
+        {
+          "name": "holdout-3.db",
+          "row_counts": {
+            "entry": 145,
+            "team": 30
+          },
+          "sha256": "b42d7df04948ab930aa9b58da441522379c4cc689ed0558eb3e60c205233554e"
+        }
+      ],
+      "id": "sql-hierarchy-03",
+      "oracle_rows": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "private_seeds": [
+        510402,
+        710402,
+        910402
+      ],
+      "public_seed": 210402,
+      "variant": 3
+    },
+    {
+      "difficulty": "easy",
+      "family": "hierarchy",
+      "files": {
+        "environment/Dockerfile": "e055a9097df9828ceaaba61a2abb6722652025b7ed816362b974ba04f12f4d37",
+        "environment/input.db": "836b48fe60989d191dd83754310ce3fc9f639bf4f8c5c0e4ea71d21f5ef841e3",
+        "environment/schema.sql": "9bd5c34368436e84db460315e08628a4e336e8153cec47632ccd5c9ab5094e88",
+        "instruction.md": "f031b69e81566a469c84e22d193b9e43a86e7373b0ec80e49a9d72cd5ab65760",
+        "solution/reference.sql": "9e0e27e8fa91248648dc97c78dbca44376ce5e65bc2679797e55eb24c5192c54",
+        "solution/solve.sh": "14b0550a9ccc6f77fec1d2446fe36ba46ffa743e5e2f756a98be69ba540f1dcc",
+        "task.toml": "a713bcc4aa1e69b0a921c81a8e92a6da2752931129e5402e530217652d87c7ff",
+        "tests/grader.py": "eac5c59eead1ec23af7ac31130cdde4850d0d149504339b3cd3ff128ded6e69b",
+        "tests/holdout-1.db": "8370731017b5ca653071893e63ad6dee1f8b247c8518ec472d7e7e07cde3ef91",
+        "tests/holdout-2.db": "66e6e3508e71f7e78b47b3b176cee3ce68549a4da47115c8689d694ae592d69b",
+        "tests/holdout-3.db": "7e6270850bf036f89d271be44e0cee2fece06a0f9e7cbcb15fe814bafddb8d51",
+        "tests/oracle.py": "efd51bf0b56f6399a4515738ae6a9482699b2227191eba3b25c6d5c2fd242387",
+        "tests/spec.json": "5ca79c5554cab8e7b8fb1c355d9fb637582e4a641ab1947541cfc2a72af80c03",
+        "tests/test.sh": "e0f3cc4d26545d003fab69f829bf91ccd69f4767c43c1ccb6ee8d48e0c380d36"
+      },
+      "fixture_panel": [
+        {
+          "name": "input.db",
+          "row_counts": {
+            "entry": 145,
+            "team": 30
+          },
+          "sha256": "836b48fe60989d191dd83754310ce3fc9f639bf4f8c5c0e4ea71d21f5ef841e3"
+        },
+        {
+          "name": "holdout-1.db",
+          "row_counts": {
+            "entry": 145,
+            "team": 30
+          },
+          "sha256": "8370731017b5ca653071893e63ad6dee1f8b247c8518ec472d7e7e07cde3ef91"
+        },
+        {
+          "name": "holdout-2.db",
+          "row_counts": {
+            "entry": 145,
+            "team": 30
+          },
+          "sha256": "66e6e3508e71f7e78b47b3b176cee3ce68549a4da47115c8689d694ae592d69b"
+        },
+        {
+          "name": "holdout-3.db",
+          "row_counts": {
+            "entry": 145,
+            "team": 30
+          },
+          "sha256": "7e6270850bf036f89d271be44e0cee2fece06a0f9e7cbcb15fe814bafddb8d51"
+        }
+      ],
+      "id": "sql-hierarchy-04",
+      "oracle_rows": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "private_seeds": [
+        510403,
+        710403,
+        910403
+      ],
+      "public_seed": 210403,
+      "variant": 4
+    },
+    {
+      "difficulty": "medium",
+      "family": "hierarchy",
+      "files": {
+        "environment/Dockerfile": "e055a9097df9828ceaaba61a2abb6722652025b7ed816362b974ba04f12f4d37",
+        "environment/input.db": "1b7f09612389e37c0baff135fd71a0bc8061e8967382fc52df2256a6b2197a43",
+        "environment/schema.sql": "9bd5c34368436e84db460315e08628a4e336e8153cec47632ccd5c9ab5094e88",
+        "instruction.md": "8aaa95453a57277243da2e25dd519946bba96054ca0ffdd8157be1822f745452",
+        "solution/reference.sql": "1d381fb78d4919c919831e783a9b8b951d219c2b0257404f994b3b3bcb785f94",
+        "solution/solve.sh": "14b0550a9ccc6f77fec1d2446fe36ba46ffa743e5e2f756a98be69ba540f1dcc",
+        "task.toml": "836141740f485b3aba42efbd5f99de352224889a26765fedf26a8ffe6d2d0b78",
+        "tests/grader.py": "eac5c59eead1ec23af7ac31130cdde4850d0d149504339b3cd3ff128ded6e69b",
+        "tests/holdout-1.db": "9c06922f52a3d3ac7998ef422837d55c333c8825191b9ea5ea9ffab83daecad1",
+        "tests/holdout-2.db": "b51ee84fb5fb6bdc4244678e1db6d49672c97142f3fb978b4c3833a6aeb8909d",
+        "tests/holdout-3.db": "e522d794b61c6558fd37e96d23fb21f6bd3361efcaa86df66588d3d4062aff05",
+        "tests/oracle.py": "efd51bf0b56f6399a4515738ae6a9482699b2227191eba3b25c6d5c2fd242387",
+        "tests/spec.json": "2c4d1a13d54d99948499d68c4fd6fbf5442669ada3274aa72c1a0f28657d72c4",
+        "tests/test.sh": "e0f3cc4d26545d003fab69f829bf91ccd69f4767c43c1ccb6ee8d48e0c380d36"
+      },
+      "fixture_panel": [
+        {
+          "name": "input.db",
+          "row_counts": {
+            "entry": 145,
+            "team": 30
+          },
+          "sha256": "1b7f09612389e37c0baff135fd71a0bc8061e8967382fc52df2256a6b2197a43"
+        },
+        {
+          "name": "holdout-1.db",
+          "row_counts": {
+            "entry": 145,
+            "team": 30
+          },
+          "sha256": "9c06922f52a3d3ac7998ef422837d55c333c8825191b9ea5ea9ffab83daecad1"
+        },
+        {
+          "name": "holdout-2.db",
+          "row_counts": {
+            "entry": 145,
+            "team": 30
+          },
+          "sha256": "b51ee84fb5fb6bdc4244678e1db6d49672c97142f3fb978b4c3833a6aeb8909d"
+        },
+        {
+          "name": "holdout-3.db",
+          "row_counts": {
+            "entry": 145,
+            "team": 30
+          },
+          "sha256": "e522d794b61c6558fd37e96d23fb21f6bd3361efcaa86df66588d3d4062aff05"
+        }
+      ],
+      "id": "sql-hierarchy-05",
+      "oracle_rows": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "private_seeds": [
+        510404,
+        710404,
+        910404
+      ],
+      "public_seed": 210404,
+      "variant": 5
+    },
+    {
+      "difficulty": "medium",
+      "family": "hierarchy",
+      "files": {
+        "environment/Dockerfile": "e055a9097df9828ceaaba61a2abb6722652025b7ed816362b974ba04f12f4d37",
+        "environment/input.db": "e8c27c992d7c7cfe187a14f407b8663567e0a535df2b682445274d52b8430eca",
+        "environment/schema.sql": "9bd5c34368436e84db460315e08628a4e336e8153cec47632ccd5c9ab5094e88",
+        "instruction.md": "440409d05fe9b297163a4c1c9097ba7d20f7627894115e80a79633ea92d136a7",
+        "solution/reference.sql": "7825bec402f587a862a882fc638a2072e34a0f6a3c2db7f172035a37fba6f5f2",
+        "solution/solve.sh": "14b0550a9ccc6f77fec1d2446fe36ba46ffa743e5e2f756a98be69ba540f1dcc",
+        "task.toml": "3f24a259b8e629b2e0e3979ca3bd0bf131bffc0acb544bd78b527e4b0d4ab777",
+        "tests/grader.py": "eac5c59eead1ec23af7ac31130cdde4850d0d149504339b3cd3ff128ded6e69b",
+        "tests/holdout-1.db": "618a3dd7242ce723a34dbae5a3362214dc954336a2859847e778cc1194cf4580",
+        "tests/holdout-2.db": "95287e005fff5ca55586d99d577196eb7f61b73958999788873f892c273472da",
+        "tests/holdout-3.db": "f7670a384b50b206c161679fb8b3b3547cf624d1bf9564ef53954186af0c40a8",
+        "tests/oracle.py": "efd51bf0b56f6399a4515738ae6a9482699b2227191eba3b25c6d5c2fd242387",
+        "tests/spec.json": "2e49d76c49b1c54cd313712e6f6e6bf8cd05ccec11817b951e5bf628a5e4b32d",
+        "tests/test.sh": "e0f3cc4d26545d003fab69f829bf91ccd69f4767c43c1ccb6ee8d48e0c380d36"
+      },
+      "fixture_panel": [
+        {
+          "name": "input.db",
+          "row_counts": {
+            "entry": 145,
+            "team": 30
+          },
+          "sha256": "e8c27c992d7c7cfe187a14f407b8663567e0a535df2b682445274d52b8430eca"
+        },
+        {
+          "name": "holdout-1.db",
+          "row_counts": {
+            "entry": 145,
+            "team": 30
+          },
+          "sha256": "618a3dd7242ce723a34dbae5a3362214dc954336a2859847e778cc1194cf4580"
+        },
+        {
+          "name": "holdout-2.db",
+          "row_counts": {
+            "entry": 145,
+            "team": 30
+          },
+          "sha256": "95287e005fff5ca55586d99d577196eb7f61b73958999788873f892c273472da"
+        },
+        {
+          "name": "holdout-3.db",
+          "row_counts": {
+            "entry": 145,
+            "team": 30
+          },
+          "sha256": "f7670a384b50b206c161679fb8b3b3547cf624d1bf9564ef53954186af0c40a8"
+        }
+      ],
+      "id": "sql-hierarchy-06",
+      "oracle_rows": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "private_seeds": [
+        510405,
+        710405,
+        910405
+      ],
+      "public_seed": 210405,
+      "variant": 6
+    },
+    {
+      "difficulty": "medium",
+      "family": "hierarchy",
+      "files": {
+        "environment/Dockerfile": "e055a9097df9828ceaaba61a2abb6722652025b7ed816362b974ba04f12f4d37",
+        "environment/input.db": "e3df4887a39bb4782a487f1e7307ba5da4e8d09b13064abfb07ef01882844211",
+        "environment/schema.sql": "9bd5c34368436e84db460315e08628a4e336e8153cec47632ccd5c9ab5094e88",
+        "instruction.md": "ece7ae91d87172b359fc5a41c5f30a095df68143109f5087246c6ee472afbcc7",
+        "solution/reference.sql": "8a8f69fde49eb8ff8ff6b05a2f586c73edbe8f2629da22e17f77dd8b5aa5cb85",
+        "solution/solve.sh": "14b0550a9ccc6f77fec1d2446fe36ba46ffa743e5e2f756a98be69ba540f1dcc",
+        "task.toml": "72f6b61ed436ec6fea19c14580b5433f261068bcea48758f60fd4ffa80401a6d",
+        "tests/grader.py": "eac5c59eead1ec23af7ac31130cdde4850d0d149504339b3cd3ff128ded6e69b",
+        "tests/holdout-1.db": "ea1140a0f587bdfc39338bb1ba8a55e9d3e77889667b4a19d33d84dced71039d",
+        "tests/holdout-2.db": "08018b225732a781f9e178a320d8f8830be59fb84e604f5ec44be2adf41f9389",
+        "tests/holdout-3.db": "44c33f48247d21d80b9616a7a4a9d5c4dc442dd21be5c172899d44bb4d75983f",
+        "tests/oracle.py": "efd51bf0b56f6399a4515738ae6a9482699b2227191eba3b25c6d5c2fd242387",
+        "tests/spec.json": "41fe64c34980df53ff83f1094f1605f96ee8df954ba692e3550a9cc9d5babb6e",
+        "tests/test.sh": "e0f3cc4d26545d003fab69f829bf91ccd69f4767c43c1ccb6ee8d48e0c380d36"
+      },
+      "fixture_panel": [
+        {
+          "name": "input.db",
+          "row_counts": {
+            "entry": 145,
+            "team": 30
+          },
+          "sha256": "e3df4887a39bb4782a487f1e7307ba5da4e8d09b13064abfb07ef01882844211"
+        },
+        {
+          "name": "holdout-1.db",
+          "row_counts": {
+            "entry": 145,
+            "team": 30
+          },
+          "sha256": "ea1140a0f587bdfc39338bb1ba8a55e9d3e77889667b4a19d33d84dced71039d"
+        },
+        {
+          "name": "holdout-2.db",
+          "row_counts": {
+            "entry": 145,
+            "team": 30
+          },
+          "sha256": "08018b225732a781f9e178a320d8f8830be59fb84e604f5ec44be2adf41f9389"
+        },
+        {
+          "name": "holdout-3.db",
+          "row_counts": {
+            "entry": 145,
+            "team": 30
+          },
+          "sha256": "44c33f48247d21d80b9616a7a4a9d5c4dc442dd21be5c172899d44bb4d75983f"
+        }
+      ],
+      "id": "sql-hierarchy-07",
+      "oracle_rows": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "private_seeds": [
+        510406,
+        710406,
+        910406
+      ],
+      "public_seed": 210406,
+      "variant": 7
+    },
+    {
+      "difficulty": "hard",
+      "family": "hierarchy",
+      "files": {
+        "environment/Dockerfile": "e055a9097df9828ceaaba61a2abb6722652025b7ed816362b974ba04f12f4d37",
+        "environment/input.db": "4e855ff5e4158f77722077119032553b89e2a7c38976b2432c44cad26aa5d213",
+        "environment/schema.sql": "9bd5c34368436e84db460315e08628a4e336e8153cec47632ccd5c9ab5094e88",
+        "instruction.md": "513a7d9c8487401c8c1fdfa4063f8f634b50ea74ada353498f7aab0f6809d06e",
+        "solution/reference.sql": "ddb0783d03bc2d0ee9793c8bc91c9135ecfd2e5ab4cccffd71240b81ab5893a5",
+        "solution/solve.sh": "14b0550a9ccc6f77fec1d2446fe36ba46ffa743e5e2f756a98be69ba540f1dcc",
+        "task.toml": "8a2207a3abd8dd6ea4981720c91ebb8d4801c46de87490b0b679e13a2c2783ff",
+        "tests/grader.py": "eac5c59eead1ec23af7ac31130cdde4850d0d149504339b3cd3ff128ded6e69b",
+        "tests/holdout-1.db": "0329ee3549eb81fd3af811e50596f500d4735685488983cf672591720e0b55de",
+        "tests/holdout-2.db": "09eb06f3a149109082fcc7c6615997f5902978ae34627ae3d41354ea4beaa8f5",
+        "tests/holdout-3.db": "ccaf590193b8f15b0bf9a11d069282bfe7cde3cda6c7d3ce0ed966cdcc37dab2",
+        "tests/oracle.py": "efd51bf0b56f6399a4515738ae6a9482699b2227191eba3b25c6d5c2fd242387",
+        "tests/spec.json": "ca5d63b6b4715bbb5d901c3607d97af433d716ae33b3f82e0f602549e07eaee3",
+        "tests/test.sh": "e0f3cc4d26545d003fab69f829bf91ccd69f4767c43c1ccb6ee8d48e0c380d36"
+      },
+      "fixture_panel": [
+        {
+          "name": "input.db",
+          "row_counts": {
+            "entry": 145,
+            "team": 30
+          },
+          "sha256": "4e855ff5e4158f77722077119032553b89e2a7c38976b2432c44cad26aa5d213"
+        },
+        {
+          "name": "holdout-1.db",
+          "row_counts": {
+            "entry": 145,
+            "team": 30
+          },
+          "sha256": "0329ee3549eb81fd3af811e50596f500d4735685488983cf672591720e0b55de"
+        },
+        {
+          "name": "holdout-2.db",
+          "row_counts": {
+            "entry": 145,
+            "team": 30
+          },
+          "sha256": "09eb06f3a149109082fcc7c6615997f5902978ae34627ae3d41354ea4beaa8f5"
+        },
+        {
+          "name": "holdout-3.db",
+          "row_counts": {
+            "entry": 145,
+            "team": 30
+          },
+          "sha256": "ccaf590193b8f15b0bf9a11d069282bfe7cde3cda6c7d3ce0ed966cdcc37dab2"
+        }
+      ],
+      "id": "sql-hierarchy-08",
+      "oracle_rows": [
+        10,
+        11,
+        10,
+        10
+      ],
+      "private_seeds": [
+        510407,
+        710407,
+        910407
+      ],
+      "public_seed": 210407,
+      "variant": 8
+    },
+    {
+      "difficulty": "hard",
+      "family": "hierarchy",
+      "files": {
+        "environment/Dockerfile": "e055a9097df9828ceaaba61a2abb6722652025b7ed816362b974ba04f12f4d37",
+        "environment/input.db": "4f5dc042d04a47b0ad85291089d178f78c586e225f436cf3931d84638415fb55",
+        "environment/schema.sql": "9bd5c34368436e84db460315e08628a4e336e8153cec47632ccd5c9ab5094e88",
+        "instruction.md": "d1e31f8979c75460e267b795b85f6703eea52e175666f5e1cf08cd6198b22955",
+        "solution/reference.sql": "3b657c42aae13f4b9a16336832a1069ec4e0115236e3b33751d78d0dfce8e545",
+        "solution/solve.sh": "14b0550a9ccc6f77fec1d2446fe36ba46ffa743e5e2f756a98be69ba540f1dcc",
+        "task.toml": "611f4472ab4b664e6478d8c241667a05d8a82e76d3cdbedcfc2d366d911964eb",
+        "tests/grader.py": "eac5c59eead1ec23af7ac31130cdde4850d0d149504339b3cd3ff128ded6e69b",
+        "tests/holdout-1.db": "ddc2bf205110ea80692125bc4094f0ff8fc1687aece6f00e495c12d4c3f2f071",
+        "tests/holdout-2.db": "f6c5ebfe03b4ccad2b55a23e163cfa2b1debbe24c4a6b5bc5f8d1843e3d4fa87",
+        "tests/holdout-3.db": "94e7b5cb067ddd7667bc666cab560a75127bcd7e24d92c798e96def2dfd0c7cf",
+        "tests/oracle.py": "efd51bf0b56f6399a4515738ae6a9482699b2227191eba3b25c6d5c2fd242387",
+        "tests/spec.json": "160958cdc3f2ffba325a4747740e986a57d43c4b2c2721383d6f2b897ce3ca3c",
+        "tests/test.sh": "e0f3cc4d26545d003fab69f829bf91ccd69f4767c43c1ccb6ee8d48e0c380d36"
+      },
+      "fixture_panel": [
+        {
+          "name": "input.db",
+          "row_counts": {
+            "entry": 145,
+            "team": 30
+          },
+          "sha256": "4f5dc042d04a47b0ad85291089d178f78c586e225f436cf3931d84638415fb55"
+        },
+        {
+          "name": "holdout-1.db",
+          "row_counts": {
+            "entry": 145,
+            "team": 30
+          },
+          "sha256": "ddc2bf205110ea80692125bc4094f0ff8fc1687aece6f00e495c12d4c3f2f071"
+        },
+        {
+          "name": "holdout-2.db",
+          "row_counts": {
+            "entry": 145,
+            "team": 30
+          },
+          "sha256": "f6c5ebfe03b4ccad2b55a23e163cfa2b1debbe24c4a6b5bc5f8d1843e3d4fa87"
+        },
+        {
+          "name": "holdout-3.db",
+          "row_counts": {
+            "entry": 145,
+            "team": 30
+          },
+          "sha256": "94e7b5cb067ddd7667bc666cab560a75127bcd7e24d92c798e96def2dfd0c7cf"
+        }
+      ],
+      "id": "sql-hierarchy-09",
+      "oracle_rows": [
+        9,
+        11,
+        11,
+        10
+      ],
+      "private_seeds": [
+        510408,
+        710408,
+        910408
+      ],
+      "public_seed": 210408,
+      "variant": 9
+    },
+    {
+      "difficulty": "hard",
+      "family": "hierarchy",
+      "files": {
+        "environment/Dockerfile": "e055a9097df9828ceaaba61a2abb6722652025b7ed816362b974ba04f12f4d37",
+        "environment/input.db": "f83c76c8cbb2cbb38be9357a368f67e8834f0ceb66e87fa99684223511565168",
+        "environment/schema.sql": "9bd5c34368436e84db460315e08628a4e336e8153cec47632ccd5c9ab5094e88",
+        "instruction.md": "12be0fe69289cd558c314425cf0e96a21c7c353566a6c1148de7d01b35b2a20a",
+        "solution/reference.sql": "ba1c9282dfc4d96df76e2c598a4b44bbb081b92c1b78dcf3152124c55441739f",
+        "solution/solve.sh": "14b0550a9ccc6f77fec1d2446fe36ba46ffa743e5e2f756a98be69ba540f1dcc",
+        "task.toml": "3fedd87abba3a167a12b02d655b68465e039afd7d73ab254b6612ddaaffe8659",
+        "tests/grader.py": "eac5c59eead1ec23af7ac31130cdde4850d0d149504339b3cd3ff128ded6e69b",
+        "tests/holdout-1.db": "474f5f6f5750c2d4785a9770ba4822b847bea5a58f9e09eaac37a90d57488d4a",
+        "tests/holdout-2.db": "798db97d331c96b394edaecbc6c21c1a7b64dfb882eb74aa0ea92c8165ed9b8e",
+        "tests/holdout-3.db": "c2c1d138f31dae736afa5ac66ddf053d8ee94d638a6589f2f3340dcfaa17394e",
+        "tests/oracle.py": "efd51bf0b56f6399a4515738ae6a9482699b2227191eba3b25c6d5c2fd242387",
+        "tests/spec.json": "101fc03b010aa0a978f05ee2aacac0eed60392cc3269a51db0654a7f702cd1fe",
+        "tests/test.sh": "e0f3cc4d26545d003fab69f829bf91ccd69f4767c43c1ccb6ee8d48e0c380d36"
+      },
+      "fixture_panel": [
+        {
+          "name": "input.db",
+          "row_counts": {
+            "entry": 145,
+            "team": 30
+          },
+          "sha256": "f83c76c8cbb2cbb38be9357a368f67e8834f0ceb66e87fa99684223511565168"
+        },
+        {
+          "name": "holdout-1.db",
+          "row_counts": {
+            "entry": 145,
+            "team": 30
+          },
+          "sha256": "474f5f6f5750c2d4785a9770ba4822b847bea5a58f9e09eaac37a90d57488d4a"
+        },
+        {
+          "name": "holdout-2.db",
+          "row_counts": {
+            "entry": 145,
+            "team": 30
+          },
+          "sha256": "798db97d331c96b394edaecbc6c21c1a7b64dfb882eb74aa0ea92c8165ed9b8e"
+        },
+        {
+          "name": "holdout-3.db",
+          "row_counts": {
+            "entry": 145,
+            "team": 30
+          },
+          "sha256": "c2c1d138f31dae736afa5ac66ddf053d8ee94d638a6589f2f3340dcfaa17394e"
+        }
+      ],
+      "id": "sql-hierarchy-10",
+      "oracle_rows": [
+        12,
+        11,
+        10,
+        12
+      ],
+      "private_seeds": [
+        510409,
+        710409,
+        910409
+      ],
+      "public_seed": 210409,
+      "variant": 10
+    },
+    {
+      "difficulty": "easy",
+      "family": "cohort",
+      "files": {
+        "environment/Dockerfile": "e055a9097df9828ceaaba61a2abb6722652025b7ed816362b974ba04f12f4d37",
+        "environment/input.db": "bf7cb2634229c91b705e8973a5ef03bd18e871597f27f445bae8bc3df99e6650",
+        "environment/schema.sql": "b780218eb4536e73b426d28acd481c5ce143c7d516968692cf9a74c21f1198ca",
+        "instruction.md": "c53bb7a002c976cbc9a446cf984a433d0d27b0b9c6a0bbe334cbe50e627d5408",
+        "solution/reference.sql": "74d1003331a92fcf15a77cf1818864d650692357b92917a1e9830ed97112776b",
+        "solution/solve.sh": "14b0550a9ccc6f77fec1d2446fe36ba46ffa743e5e2f756a98be69ba540f1dcc",
+        "task.toml": "5875f53e58ccec2df67985170d1d5126133f703b1a92030667649c6b5424b97f",
+        "tests/grader.py": "eac5c59eead1ec23af7ac31130cdde4850d0d149504339b3cd3ff128ded6e69b",
+        "tests/holdout-1.db": "5c059c04058650c3a7eb18ab15f20ff53fbc2c18e790c41b21098bdf0bba8464",
+        "tests/holdout-2.db": "72afaef0b81b7438813c2e9d7abf8454c025e87a88d5a6cf16284effb94cd465",
+        "tests/holdout-3.db": "2d39c71416c3b1d661c314e9c84f378f56300c4cb4be428f3f6001e93b6201e1",
+        "tests/oracle.py": "efd51bf0b56f6399a4515738ae6a9482699b2227191eba3b25c6d5c2fd242387",
+        "tests/spec.json": "819c33261d2c0e0d8a14746a30e176cb014b06a622652e00ec79caa5e902a4f0",
+        "tests/test.sh": "e0f3cc4d26545d003fab69f829bf91ccd69f4767c43c1ccb6ee8d48e0c380d36"
+      },
+      "fixture_panel": [
+        {
+          "name": "input.db",
+          "row_counts": {
+            "account": 36,
+            "event": 158
+          },
+          "sha256": "bf7cb2634229c91b705e8973a5ef03bd18e871597f27f445bae8bc3df99e6650"
+        },
+        {
+          "name": "holdout-1.db",
+          "row_counts": {
+            "account": 36,
+            "event": 183
+          },
+          "sha256": "5c059c04058650c3a7eb18ab15f20ff53fbc2c18e790c41b21098bdf0bba8464"
+        },
+        {
+          "name": "holdout-2.db",
+          "row_counts": {
+            "account": 36,
+            "event": 194
+          },
+          "sha256": "72afaef0b81b7438813c2e9d7abf8454c025e87a88d5a6cf16284effb94cd465"
+        },
+        {
+          "name": "holdout-3.db",
+          "row_counts": {
+            "account": 36,
+            "event": 158
+          },
+          "sha256": "2d39c71416c3b1d661c314e9c84f378f56300c4cb4be428f3f6001e93b6201e1"
+        }
+      ],
+      "id": "sql-cohort-01",
+      "oracle_rows": [
+        27,
+        26,
+        23,
+        26
+      ],
+      "private_seeds": [
+        510500,
+        710500,
+        910500
+      ],
+      "public_seed": 210500,
+      "variant": 1
+    },
+    {
+      "difficulty": "easy",
+      "family": "cohort",
+      "files": {
+        "environment/Dockerfile": "e055a9097df9828ceaaba61a2abb6722652025b7ed816362b974ba04f12f4d37",
+        "environment/input.db": "3ce055184653080fdd69230e9a231c3d1d4bb05f19438df9a78d6978408996f9",
+        "environment/schema.sql": "b780218eb4536e73b426d28acd481c5ce143c7d516968692cf9a74c21f1198ca",
+        "instruction.md": "cd6379567b38c82f34977dfb2fb0421b1ed4d8abf46221efb7b56336b80f5617",
+        "solution/reference.sql": "f83c1beec3ae1f4211a50947de589a12c07f6e21fd0a06fe3508e5a2a7c8746c",
+        "solution/solve.sh": "14b0550a9ccc6f77fec1d2446fe36ba46ffa743e5e2f756a98be69ba540f1dcc",
+        "task.toml": "899a4478bd93e2945d1813b064ac2719ab8ec3f5c91cad5f9344a8c7b4120b95",
+        "tests/grader.py": "eac5c59eead1ec23af7ac31130cdde4850d0d149504339b3cd3ff128ded6e69b",
+        "tests/holdout-1.db": "1389a1fa65f7f21494193cfe8cdaf600fa2c2e5d3e283d0c720377e29637001a",
+        "tests/holdout-2.db": "e580feb3e2ed321c5090a051ac1855d856e38c0195e9245c389711bb5dfcd60a",
+        "tests/holdout-3.db": "b3696156287ba673439419d3e89b5302be7e9576d4c5afedb590b2a2612aca7e",
+        "tests/oracle.py": "efd51bf0b56f6399a4515738ae6a9482699b2227191eba3b25c6d5c2fd242387",
+        "tests/spec.json": "2379819278955cff4752a7126ecf31793a3e93e6df6a81f6900b1532a0ed1ee6",
+        "tests/test.sh": "e0f3cc4d26545d003fab69f829bf91ccd69f4767c43c1ccb6ee8d48e0c380d36"
+      },
+      "fixture_panel": [
+        {
+          "name": "input.db",
+          "row_counts": {
+            "account": 36,
+            "event": 167
+          },
+          "sha256": "3ce055184653080fdd69230e9a231c3d1d4bb05f19438df9a78d6978408996f9"
+        },
+        {
+          "name": "holdout-1.db",
+          "row_counts": {
+            "account": 36,
+            "event": 154
+          },
+          "sha256": "1389a1fa65f7f21494193cfe8cdaf600fa2c2e5d3e283d0c720377e29637001a"
+        },
+        {
+          "name": "holdout-2.db",
+          "row_counts": {
+            "account": 36,
+            "event": 167
+          },
+          "sha256": "e580feb3e2ed321c5090a051ac1855d856e38c0195e9245c389711bb5dfcd60a"
+        },
+        {
+          "name": "holdout-3.db",
+          "row_counts": {
+            "account": 36,
+            "event": 164
+          },
+          "sha256": "b3696156287ba673439419d3e89b5302be7e9576d4c5afedb590b2a2612aca7e"
+        }
+      ],
+      "id": "sql-cohort-02",
+      "oracle_rows": [
+        28,
+        33,
+        29,
+        29
+      ],
+      "private_seeds": [
+        510501,
+        710501,
+        910501
+      ],
+      "public_seed": 210501,
+      "variant": 2
+    },
+    {
+      "difficulty": "easy",
+      "family": "cohort",
+      "files": {
+        "environment/Dockerfile": "e055a9097df9828ceaaba61a2abb6722652025b7ed816362b974ba04f12f4d37",
+        "environment/input.db": "434692e4a8522247364164e01185a132d1fcec84821a125a4138ac0d0452ac94",
+        "environment/schema.sql": "b780218eb4536e73b426d28acd481c5ce143c7d516968692cf9a74c21f1198ca",
+        "instruction.md": "5894fb65a7f09e172e98f6517c234c6dbf7401caf017498b701ecec4190933d1",
+        "solution/reference.sql": "c120b2474fe91dc7088d71af5eb3fd149ad71cc1811e9714067373fdebcc66b0",
+        "solution/solve.sh": "14b0550a9ccc6f77fec1d2446fe36ba46ffa743e5e2f756a98be69ba540f1dcc",
+        "task.toml": "cee9f480ef1498da37094b8a278257f5b55bdee5a04e0999a5d9f0d58704bd6e",
+        "tests/grader.py": "eac5c59eead1ec23af7ac31130cdde4850d0d149504339b3cd3ff128ded6e69b",
+        "tests/holdout-1.db": "085ca046890986084aefbef4b0a732fa22bcc02967ffd155598b70f1839e4f59",
+        "tests/holdout-2.db": "48f7c1304144c128024a48906c6d46a11d9b01c599c85568a9dc00331ad74fd9",
+        "tests/holdout-3.db": "eb9e1c88bd8cda14c7eabd7b8cdbe92d7cff6f714cb443b57a27cdd11c92b2f2",
+        "tests/oracle.py": "efd51bf0b56f6399a4515738ae6a9482699b2227191eba3b25c6d5c2fd242387",
+        "tests/spec.json": "99ee88151ce1b5004adfc624881ed00e9a22c27d14d05a6cfd07be8e4d41e599",
+        "tests/test.sh": "e0f3cc4d26545d003fab69f829bf91ccd69f4767c43c1ccb6ee8d48e0c380d36"
+      },
+      "fixture_panel": [
+        {
+          "name": "input.db",
+          "row_counts": {
+            "account": 36,
+            "event": 152
+          },
+          "sha256": "434692e4a8522247364164e01185a132d1fcec84821a125a4138ac0d0452ac94"
+        },
+        {
+          "name": "holdout-1.db",
+          "row_counts": {
+            "account": 36,
+            "event": 165
+          },
+          "sha256": "085ca046890986084aefbef4b0a732fa22bcc02967ffd155598b70f1839e4f59"
+        },
+        {
+          "name": "holdout-2.db",
+          "row_counts": {
+            "account": 36,
+            "event": 161
+          },
+          "sha256": "48f7c1304144c128024a48906c6d46a11d9b01c599c85568a9dc00331ad74fd9"
+        },
+        {
+          "name": "holdout-3.db",
+          "row_counts": {
+            "account": 36,
+            "event": 160
+          },
+          "sha256": "eb9e1c88bd8cda14c7eabd7b8cdbe92d7cff6f714cb443b57a27cdd11c92b2f2"
+        }
+      ],
+      "id": "sql-cohort-03",
+      "oracle_rows": [
+        30,
+        34,
+        31,
+        30
+      ],
+      "private_seeds": [
+        510502,
+        710502,
+        910502
+      ],
+      "public_seed": 210502,
+      "variant": 3
+    },
+    {
+      "difficulty": "easy",
+      "family": "cohort",
+      "files": {
+        "environment/Dockerfile": "e055a9097df9828ceaaba61a2abb6722652025b7ed816362b974ba04f12f4d37",
+        "environment/input.db": "0f51dde28063448ec1184a9960d667e7b2af1bbf174c3fa8f1a7ed51e8ecc5d3",
+        "environment/schema.sql": "b780218eb4536e73b426d28acd481c5ce143c7d516968692cf9a74c21f1198ca",
+        "instruction.md": "c23e9c4f08233709f46ed6cde91923e162e2f2b0bbd7adb4d652404865cbc5d0",
+        "solution/reference.sql": "27f2924d5794ec60ad1004a1c46cc596c3e03e264b773d296dcb5b2ec5bf6d8b",
+        "solution/solve.sh": "14b0550a9ccc6f77fec1d2446fe36ba46ffa743e5e2f756a98be69ba540f1dcc",
+        "task.toml": "1dc5ca87ac016002d66d45a94590358f730b3a6afd3e6702edfcf99c58f70936",
+        "tests/grader.py": "eac5c59eead1ec23af7ac31130cdde4850d0d149504339b3cd3ff128ded6e69b",
+        "tests/holdout-1.db": "fbb01f326f2079eee2e066945ea620f5a37147a410e535c4cd65de7277fd9779",
+        "tests/holdout-2.db": "73807a24c3827ba561a7574bb4d7705ef2504f24d655896f3c046ce7ce181dd2",
+        "tests/holdout-3.db": "d107c72f9fbc43157ff302f1418e866a4c01ddf8dbae0f73937e633e95c27077",
+        "tests/oracle.py": "efd51bf0b56f6399a4515738ae6a9482699b2227191eba3b25c6d5c2fd242387",
+        "tests/spec.json": "1ccbd82c33843b1914f740a719979c9283293eb11f4906ec827cfc0497cc7b84",
+        "tests/test.sh": "e0f3cc4d26545d003fab69f829bf91ccd69f4767c43c1ccb6ee8d48e0c380d36"
+      },
+      "fixture_panel": [
+        {
+          "name": "input.db",
+          "row_counts": {
+            "account": 36,
+            "event": 171
+          },
+          "sha256": "0f51dde28063448ec1184a9960d667e7b2af1bbf174c3fa8f1a7ed51e8ecc5d3"
+        },
+        {
+          "name": "holdout-1.db",
+          "row_counts": {
+            "account": 36,
+            "event": 171
+          },
+          "sha256": "fbb01f326f2079eee2e066945ea620f5a37147a410e535c4cd65de7277fd9779"
+        },
+        {
+          "name": "holdout-2.db",
+          "row_counts": {
+            "account": 36,
+            "event": 164
+          },
+          "sha256": "73807a24c3827ba561a7574bb4d7705ef2504f24d655896f3c046ce7ce181dd2"
+        },
+        {
+          "name": "holdout-3.db",
+          "row_counts": {
+            "account": 36,
+            "event": 160
+          },
+          "sha256": "d107c72f9fbc43157ff302f1418e866a4c01ddf8dbae0f73937e633e95c27077"
+        }
+      ],
+      "id": "sql-cohort-04",
+      "oracle_rows": [
+        31,
+        33,
+        34,
+        34
+      ],
+      "private_seeds": [
+        510503,
+        710503,
+        910503
+      ],
+      "public_seed": 210503,
+      "variant": 4
+    },
+    {
+      "difficulty": "medium",
+      "family": "cohort",
+      "files": {
+        "environment/Dockerfile": "e055a9097df9828ceaaba61a2abb6722652025b7ed816362b974ba04f12f4d37",
+        "environment/input.db": "281202c4b581716671e3fc7a2231b52c480e65dd4767f97d55d419f98bc2488e",
+        "environment/schema.sql": "b780218eb4536e73b426d28acd481c5ce143c7d516968692cf9a74c21f1198ca",
+        "instruction.md": "29f9640816471727391640bc50c2a539c888d64c3545f44475ee8440d5df8dd8",
+        "solution/reference.sql": "5c2c3203c012bceee980fb8f207b130fb768d14547aa34a2e52afff0b455a038",
+        "solution/solve.sh": "14b0550a9ccc6f77fec1d2446fe36ba46ffa743e5e2f756a98be69ba540f1dcc",
+        "task.toml": "fcf382cf20d0cd9f1193ba1b800ef9603e9497927f684ce701ba96ee30e8da69",
+        "tests/grader.py": "eac5c59eead1ec23af7ac31130cdde4850d0d149504339b3cd3ff128ded6e69b",
+        "tests/holdout-1.db": "ebe55d0dc23db2b843bc4c912cac0013fcfc04697755e7147b6c038889a4c8f1",
+        "tests/holdout-2.db": "4d17ae1c1ca22190f6fc0b703ff51a7c3057e6af62546e0b7bc1cd67e8736ad7",
+        "tests/holdout-3.db": "97e20db361e439cb0b800258bc76c91afe96bd85f8f6dfd843c09b540f1e6e37",
+        "tests/oracle.py": "efd51bf0b56f6399a4515738ae6a9482699b2227191eba3b25c6d5c2fd242387",
+        "tests/spec.json": "0eee254bd4c1f5a790147be9d0e253ac9588ea64dc4b999f0a2fedb15d683dfd",
+        "tests/test.sh": "e0f3cc4d26545d003fab69f829bf91ccd69f4767c43c1ccb6ee8d48e0c380d36"
+      },
+      "fixture_panel": [
+        {
+          "name": "input.db",
+          "row_counts": {
+            "account": 36,
+            "event": 185
+          },
+          "sha256": "281202c4b581716671e3fc7a2231b52c480e65dd4767f97d55d419f98bc2488e"
+        },
+        {
+          "name": "holdout-1.db",
+          "row_counts": {
+            "account": 36,
+            "event": 150
+          },
+          "sha256": "ebe55d0dc23db2b843bc4c912cac0013fcfc04697755e7147b6c038889a4c8f1"
+        },
+        {
+          "name": "holdout-2.db",
+          "row_counts": {
+            "account": 36,
+            "event": 163
+          },
+          "sha256": "4d17ae1c1ca22190f6fc0b703ff51a7c3057e6af62546e0b7bc1cd67e8736ad7"
+        },
+        {
+          "name": "holdout-3.db",
+          "row_counts": {
+            "account": 36,
+            "event": 172
+          },
+          "sha256": "97e20db361e439cb0b800258bc76c91afe96bd85f8f6dfd843c09b540f1e6e37"
+        }
+      ],
+      "id": "sql-cohort-05",
+      "oracle_rows": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "private_seeds": [
+        510504,
+        710504,
+        910504
+      ],
+      "public_seed": 210504,
+      "variant": 5
+    },
+    {
+      "difficulty": "medium",
+      "family": "cohort",
+      "files": {
+        "environment/Dockerfile": "e055a9097df9828ceaaba61a2abb6722652025b7ed816362b974ba04f12f4d37",
+        "environment/input.db": "ac0cafe6b63ff12773a02a22d9d7b3425523399418491ee785b31d556aacf706",
+        "environment/schema.sql": "b780218eb4536e73b426d28acd481c5ce143c7d516968692cf9a74c21f1198ca",
+        "instruction.md": "f868161dc997748d577119684b1eb5d7a7869ecb9dd095862a0f2e79e86b03d2",
+        "solution/reference.sql": "d81c70fb6d64dc61f99a5bd67f45f23f0c86fe4cb282a36393c5b2b14f628b4f",
+        "solution/solve.sh": "14b0550a9ccc6f77fec1d2446fe36ba46ffa743e5e2f756a98be69ba540f1dcc",
+        "task.toml": "dfbaa9d11616e80fb5fed974942f083553040179ad1b1604aa9c317228400d56",
+        "tests/grader.py": "eac5c59eead1ec23af7ac31130cdde4850d0d149504339b3cd3ff128ded6e69b",
+        "tests/holdout-1.db": "50c0ba4d4ea2db634c9f447aaf917e1008ee4433991e192f115426e4dc9feb3c",
+        "tests/holdout-2.db": "bfc5ba22c3f7ca88bf5e99b23aa51ccb47248cea29ea3139093a28c9b82bdf5b",
+        "tests/holdout-3.db": "8cc9034e7cf4d54eddbb7bd8c54bed2f757c4e7a36a395ad8026c22b30583bc4",
+        "tests/oracle.py": "efd51bf0b56f6399a4515738ae6a9482699b2227191eba3b25c6d5c2fd242387",
+        "tests/spec.json": "e614fa4b96f2f850d7f0682a859d15627b0bd94f3250995fbdf2efb9eeb26d3f",
+        "tests/test.sh": "e0f3cc4d26545d003fab69f829bf91ccd69f4767c43c1ccb6ee8d48e0c380d36"
+      },
+      "fixture_panel": [
+        {
+          "name": "input.db",
+          "row_counts": {
+            "account": 36,
+            "event": 156
+          },
+          "sha256": "ac0cafe6b63ff12773a02a22d9d7b3425523399418491ee785b31d556aacf706"
+        },
+        {
+          "name": "holdout-1.db",
+          "row_counts": {
+            "account": 36,
+            "event": 157
+          },
+          "sha256": "50c0ba4d4ea2db634c9f447aaf917e1008ee4433991e192f115426e4dc9feb3c"
+        },
+        {
+          "name": "holdout-2.db",
+          "row_counts": {
+            "account": 36,
+            "event": 167
+          },
+          "sha256": "bfc5ba22c3f7ca88bf5e99b23aa51ccb47248cea29ea3139093a28c9b82bdf5b"
+        },
+        {
+          "name": "holdout-3.db",
+          "row_counts": {
+            "account": 36,
+            "event": 159
+          },
+          "sha256": "8cc9034e7cf4d54eddbb7bd8c54bed2f757c4e7a36a395ad8026c22b30583bc4"
+        }
+      ],
+      "id": "sql-cohort-06",
+      "oracle_rows": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "private_seeds": [
+        510505,
+        710505,
+        910505
+      ],
+      "public_seed": 210505,
+      "variant": 6
+    },
+    {
+      "difficulty": "medium",
+      "family": "cohort",
+      "files": {
+        "environment/Dockerfile": "e055a9097df9828ceaaba61a2abb6722652025b7ed816362b974ba04f12f4d37",
+        "environment/input.db": "b6bb0028931aaa75290a5be5ea66982e58e24306ea7e776449428817aead051f",
+        "environment/schema.sql": "b780218eb4536e73b426d28acd481c5ce143c7d516968692cf9a74c21f1198ca",
+        "instruction.md": "54da7fca30a37fb6fe2b1e5ae7c4679086610fc3b0279f353e2197fb26923f52",
+        "solution/reference.sql": "0b608ccb5681bc9fe2000365e55c502a10e9a0ec66bf148961c1656877f01117",
+        "solution/solve.sh": "14b0550a9ccc6f77fec1d2446fe36ba46ffa743e5e2f756a98be69ba540f1dcc",
+        "task.toml": "30b8d25ec478ecc2df50f3dec136a564b27a3e8ca9f706ca780c69ea2e595c1d",
+        "tests/grader.py": "eac5c59eead1ec23af7ac31130cdde4850d0d149504339b3cd3ff128ded6e69b",
+        "tests/holdout-1.db": "df31035a22721a8b9855a064c7653006f7d40d7eda5ba0d0981e56a450fc4b1c",
+        "tests/holdout-2.db": "60b5f54dbdc1c9dcb3c5345628a5d039fb62dbc55890e61044d3b678aedf3de4",
+        "tests/holdout-3.db": "6eb0544bc24faf8346e797098675e200eda80baad321d193ae8d914b62c7eb31",
+        "tests/oracle.py": "efd51bf0b56f6399a4515738ae6a9482699b2227191eba3b25c6d5c2fd242387",
+        "tests/spec.json": "0b65bd8b9a3cd8c9d7c7d48ca99ecf336a3fb9bfde7343edd7c14ed3683ba7d3",
+        "tests/test.sh": "e0f3cc4d26545d003fab69f829bf91ccd69f4767c43c1ccb6ee8d48e0c380d36"
+      },
+      "fixture_panel": [
+        {
+          "name": "input.db",
+          "row_counts": {
+            "account": 36,
+            "event": 155
+          },
+          "sha256": "b6bb0028931aaa75290a5be5ea66982e58e24306ea7e776449428817aead051f"
+        },
+        {
+          "name": "holdout-1.db",
+          "row_counts": {
+            "account": 36,
+            "event": 167
+          },
+          "sha256": "df31035a22721a8b9855a064c7653006f7d40d7eda5ba0d0981e56a450fc4b1c"
+        },
+        {
+          "name": "holdout-2.db",
+          "row_counts": {
+            "account": 36,
+            "event": 162
+          },
+          "sha256": "60b5f54dbdc1c9dcb3c5345628a5d039fb62dbc55890e61044d3b678aedf3de4"
+        },
+        {
+          "name": "holdout-3.db",
+          "row_counts": {
+            "account": 36,
+            "event": 151
+          },
+          "sha256": "6eb0544bc24faf8346e797098675e200eda80baad321d193ae8d914b62c7eb31"
+        }
+      ],
+      "id": "sql-cohort-07",
+      "oracle_rows": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "private_seeds": [
+        510506,
+        710506,
+        910506
+      ],
+      "public_seed": 210506,
+      "variant": 7
+    },
+    {
+      "difficulty": "hard",
+      "family": "cohort",
+      "files": {
+        "environment/Dockerfile": "e055a9097df9828ceaaba61a2abb6722652025b7ed816362b974ba04f12f4d37",
+        "environment/input.db": "88eecda7466bafe1c0cac96627ab55d6887483b7ddc862c71450225b9ade2d97",
+        "environment/schema.sql": "b780218eb4536e73b426d28acd481c5ce143c7d516968692cf9a74c21f1198ca",
+        "instruction.md": "354d71d531e2b24142ee083dd1c5a1aabaaf8c719294aefdd5739a95615d900a",
+        "solution/reference.sql": "2e92cde5472b89e754463370996f15b5e6b34462a358aa4cbdcb716801484b62",
+        "solution/solve.sh": "14b0550a9ccc6f77fec1d2446fe36ba46ffa743e5e2f756a98be69ba540f1dcc",
+        "task.toml": "a2c59adc83e696bbf562929b41e757b6491e7887aea60052a7290c14c770acf7",
+        "tests/grader.py": "eac5c59eead1ec23af7ac31130cdde4850d0d149504339b3cd3ff128ded6e69b",
+        "tests/holdout-1.db": "c8b4876fa1a17f332964ec2af43e72198c91c1c95766be642e95fc85f4d516bd",
+        "tests/holdout-2.db": "530ef94f44702e4e357480f72713812767bca0386af25e2f1d696de5554b545f",
+        "tests/holdout-3.db": "71461da27638a88795470bf45ae64c8282e1b55947db1155752b2f7aa6147bec",
+        "tests/oracle.py": "efd51bf0b56f6399a4515738ae6a9482699b2227191eba3b25c6d5c2fd242387",
+        "tests/spec.json": "3cb478e9c99fa93825fc5afabb7eb513c0de26d92170f1e22f42773f4cf3675e",
+        "tests/test.sh": "e0f3cc4d26545d003fab69f829bf91ccd69f4767c43c1ccb6ee8d48e0c380d36"
+      },
+      "fixture_panel": [
+        {
+          "name": "input.db",
+          "row_counts": {
+            "account": 36,
+            "event": 164
+          },
+          "sha256": "88eecda7466bafe1c0cac96627ab55d6887483b7ddc862c71450225b9ade2d97"
+        },
+        {
+          "name": "holdout-1.db",
+          "row_counts": {
+            "account": 36,
+            "event": 135
+          },
+          "sha256": "c8b4876fa1a17f332964ec2af43e72198c91c1c95766be642e95fc85f4d516bd"
+        },
+        {
+          "name": "holdout-2.db",
+          "row_counts": {
+            "account": 36,
+            "event": 160
+          },
+          "sha256": "530ef94f44702e4e357480f72713812767bca0386af25e2f1d696de5554b545f"
+        },
+        {
+          "name": "holdout-3.db",
+          "row_counts": {
+            "account": 36,
+            "event": 155
+          },
+          "sha256": "71461da27638a88795470bf45ae64c8282e1b55947db1155752b2f7aa6147bec"
+        }
+      ],
+      "id": "sql-cohort-08",
+      "oracle_rows": [
+        10,
+        12,
+        11,
+        11
+      ],
+      "private_seeds": [
+        510507,
+        710507,
+        910507
+      ],
+      "public_seed": 210507,
+      "variant": 8
+    },
+    {
+      "difficulty": "hard",
+      "family": "cohort",
+      "files": {
+        "environment/Dockerfile": "e055a9097df9828ceaaba61a2abb6722652025b7ed816362b974ba04f12f4d37",
+        "environment/input.db": "f9025fc5cb0dd810e81faa0f02b0bf62fbb94ed365f809e3f82fd98be685cf42",
+        "environment/schema.sql": "b780218eb4536e73b426d28acd481c5ce143c7d516968692cf9a74c21f1198ca",
+        "instruction.md": "6e1447608a51653756c681f146778c461116132e7d90c54e87d19c2bc0ee129b",
+        "solution/reference.sql": "fb7b0ee59d8835744b3cd8a0a51c42e9fee27731be3e832846022b93bd06e69f",
+        "solution/solve.sh": "14b0550a9ccc6f77fec1d2446fe36ba46ffa743e5e2f756a98be69ba540f1dcc",
+        "task.toml": "3cbb4cdadc68f736ec3fc1b8717b07fe46092b524ef9da1351e55a140e7a32d9",
+        "tests/grader.py": "eac5c59eead1ec23af7ac31130cdde4850d0d149504339b3cd3ff128ded6e69b",
+        "tests/holdout-1.db": "11b72774e21d60e252a1a010c78b3deb09bb8b27a73c6bc15e344de4759b1141",
+        "tests/holdout-2.db": "cbac3255246b848292b453a95ee96280f8cc32c00d52caace6a6e414bdd8ce33",
+        "tests/holdout-3.db": "6f442dff670779b300e1516ce93105f444fe8bdd7b905b9c66c45759d14e31ce",
+        "tests/oracle.py": "efd51bf0b56f6399a4515738ae6a9482699b2227191eba3b25c6d5c2fd242387",
+        "tests/spec.json": "67a98d7fda5503905956025a8bb826332b9dafef76673310f166399aa31b3545",
+        "tests/test.sh": "e0f3cc4d26545d003fab69f829bf91ccd69f4767c43c1ccb6ee8d48e0c380d36"
+      },
+      "fixture_panel": [
+        {
+          "name": "input.db",
+          "row_counts": {
+            "account": 36,
+            "event": 161
+          },
+          "sha256": "f9025fc5cb0dd810e81faa0f02b0bf62fbb94ed365f809e3f82fd98be685cf42"
+        },
+        {
+          "name": "holdout-1.db",
+          "row_counts": {
+            "account": 36,
+            "event": 186
+          },
+          "sha256": "11b72774e21d60e252a1a010c78b3deb09bb8b27a73c6bc15e344de4759b1141"
+        },
+        {
+          "name": "holdout-2.db",
+          "row_counts": {
+            "account": 36,
+            "event": 159
+          },
+          "sha256": "cbac3255246b848292b453a95ee96280f8cc32c00d52caace6a6e414bdd8ce33"
+        },
+        {
+          "name": "holdout-3.db",
+          "row_counts": {
+            "account": 36,
+            "event": 144
+          },
+          "sha256": "6f442dff670779b300e1516ce93105f444fe8bdd7b905b9c66c45759d14e31ce"
+        }
+      ],
+      "id": "sql-cohort-09",
+      "oracle_rows": [
+        10,
+        10,
+        12,
+        10
+      ],
+      "private_seeds": [
+        510508,
+        710508,
+        910508
+      ],
+      "public_seed": 210508,
+      "variant": 9
+    },
+    {
+      "difficulty": "hard",
+      "family": "cohort",
+      "files": {
+        "environment/Dockerfile": "e055a9097df9828ceaaba61a2abb6722652025b7ed816362b974ba04f12f4d37",
+        "environment/input.db": "2098fae03c248931cd9c66bb35b1e0894e8bccaff16cdfe1de30d783a6edb155",
+        "environment/schema.sql": "b780218eb4536e73b426d28acd481c5ce143c7d516968692cf9a74c21f1198ca",
+        "instruction.md": "a39c6a5f2854143543679ae64bc469c72bdaf6dfca6effdb13318d88a0059e51",
+        "solution/reference.sql": "55c47043155b3d0f004cc762c5b51d0a7a3629483307b51cfc3254a02adf619f",
+        "solution/solve.sh": "14b0550a9ccc6f77fec1d2446fe36ba46ffa743e5e2f756a98be69ba540f1dcc",
+        "task.toml": "05fb36f2eaf5f25e856196ee664bb961c378129b193b4369a8bbc37b45c4f671",
+        "tests/grader.py": "eac5c59eead1ec23af7ac31130cdde4850d0d149504339b3cd3ff128ded6e69b",
+        "tests/holdout-1.db": "e217df908ef05d163c279273426e9c33fd7af0d6896cb3c9740cba16b4dd5491",
+        "tests/holdout-2.db": "071cb08fd839dbd979b62c4c61be7cf4ad3e042de87567416f8e1dcab1b386da",
+        "tests/holdout-3.db": "c3c721acae461f8193572264193e0831f89e8714927246989a4444903ac75dde",
+        "tests/oracle.py": "efd51bf0b56f6399a4515738ae6a9482699b2227191eba3b25c6d5c2fd242387",
+        "tests/spec.json": "5c484296a911514214f4c07ad746ba9c8a14ff9a296bfe4a0be4536114db82bc",
+        "tests/test.sh": "e0f3cc4d26545d003fab69f829bf91ccd69f4767c43c1ccb6ee8d48e0c380d36"
+      },
+      "fixture_panel": [
+        {
+          "name": "input.db",
+          "row_counts": {
+            "account": 36,
+            "event": 158
+          },
+          "sha256": "2098fae03c248931cd9c66bb35b1e0894e8bccaff16cdfe1de30d783a6edb155"
+        },
+        {
+          "name": "holdout-1.db",
+          "row_counts": {
+            "account": 36,
+            "event": 168
+          },
+          "sha256": "e217df908ef05d163c279273426e9c33fd7af0d6896cb3c9740cba16b4dd5491"
+        },
+        {
+          "name": "holdout-2.db",
+          "row_counts": {
+            "account": 36,
+            "event": 148
+          },
+          "sha256": "071cb08fd839dbd979b62c4c61be7cf4ad3e042de87567416f8e1dcab1b386da"
+        },
+        {
+          "name": "holdout-3.db",
+          "row_counts": {
+            "account": 36,
+            "event": 178
+          },
+          "sha256": "c3c721acae461f8193572264193e0831f89e8714927246989a4444903ac75dde"
+        }
+      ],
+      "id": "sql-cohort-10",
+      "oracle_rows": [
+        12,
+        12,
+        12,
+        14
+      ],
+      "private_seeds": [
+        510509,
+        710509,
+        910509
+      ],
+      "public_seed": 210509,
+      "variant": 10
+    }
+  ]
+}

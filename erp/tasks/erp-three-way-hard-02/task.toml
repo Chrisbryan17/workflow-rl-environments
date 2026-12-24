@@ -1,0 +1,26 @@
+schema_version = "1.4"
+artifacts = ["/app/world.json", "/app/result.json"]
+
+[metadata]
+category = "enterprise-operations"
+family = "three_way"
+difficulty = "hard"
+difficulty_explanation = "High-volume ledger with repeated allocations, cross-record dependencies, multiple rejection priorities, and more complex partials or split journals."
+split = "development"
+synthetic = true
+tags = ["erp", "accounting", "reconciliation", "deterministic"]
+
+[agent]
+timeout_sec = 600.0
+
+[verifier]
+timeout_sec = 30.0
+environment_mode = "separate"
+network_mode = "no-network"
+
+[environment]
+cpus = 1
+memory_mb = 512
+storage_mb = 1024
+workdir = "/app"
+network_mode = "no-network"

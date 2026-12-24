@@ -1,0 +1,549 @@
+{
+  "immutable": {
+    "NOTICE.md": "2948d0d44311e503753a01ffcd55d02aa1148e1b7f05f775159f889fec655ea2",
+    "engine.py": "543aff12f6b097b67ddfbd2bbb17e75f2737e53b0d3306bfd1126ad4d3cac3c7",
+    "world.json": "9abd5638d833ba145c53530b239360c93fd09e57a3bb8de547271e338c3b610e"
+  },
+  "probes": [
+    [
+      {
+        "ids": [
+          "item-035ffd0",
+          "item-31d5db1",
+          "item-0aa2ede",
+          "item-0a3735e",
+          "item-19d030a",
+          "unknown"
+        ],
+        "now": 244
+      },
+      {
+        "actions": {
+          "item-035ffd0": {
+            "action": "skip",
+            "delay": 0
+          },
+          "item-0a3735e": {
+            "action": "skip",
+            "delay": 0
+          },
+          "item-0aa2ede": {
+            "action": "retry",
+            "delay": 0
+          },
+          "item-19d030a": {
+            "action": "skip",
+            "delay": 0
+          },
+          "item-31d5db1": {
+            "action": "start",
+            "delay": 0
+          },
+          "unknown": {
+            "action": "unknown",
+            "delay": 0
+          }
+        },
+        "attempt_total": 6,
+        "checkpoint": 2
+      }
+    ],
+    [
+      {
+        "ids": [
+          "item-0aa2ede",
+          "item-035ffd0",
+          "item-31d5db1",
+          "item-19d030a",
+          "item-2581e18",
+          "unknown"
+        ],
+        "now": 223
+      },
+      {
+        "actions": {
+          "item-035ffd0": {
+            "action": "skip",
+            "delay": 0
+          },
+          "item-0aa2ede": {
+            "action": "retry",
+            "delay": 0
+          },
+          "item-19d030a": {
+            "action": "skip",
+            "delay": 0
+          },
+          "item-2581e18": {
+            "action": "retry",
+            "delay": 0
+          },
+          "item-31d5db1": {
+            "action": "start",
+            "delay": 0
+          },
+          "unknown": {
+            "action": "unknown",
+            "delay": 0
+          }
+        },
+        "attempt_total": 6,
+        "checkpoint": 2
+      }
+    ],
+    [
+      {
+        "ids": [
+          "item-035ffd0",
+          "item-0aa2ede",
+          "item-31d5db1",
+          "item-19d030a",
+          "item-2581e18",
+          "unknown"
+        ],
+        "now": 160
+      },
+      {
+        "actions": {
+          "item-035ffd0": {
+            "action": "skip",
+            "delay": 0
+          },
+          "item-0aa2ede": {
+            "action": "retry",
+            "delay": 0
+          },
+          "item-19d030a": {
+            "action": "skip",
+            "delay": 0
+          },
+          "item-2581e18": {
+            "action": "retry",
+            "delay": 0
+          },
+          "item-31d5db1": {
+            "action": "start",
+            "delay": 0
+          },
+          "unknown": {
+            "action": "unknown",
+            "delay": 0
+          }
+        },
+        "attempt_total": 6,
+        "checkpoint": 2
+      }
+    ],
+    [
+      {
+        "ids": [
+          "item-31d5db1",
+          "item-1a07f61",
+          "item-2c064cc",
+          "item-0aa2ede",
+          "item-2a2a10d",
+          "unknown"
+        ],
+        "now": 196
+      },
+      {
+        "actions": {
+          "item-0aa2ede": {
+            "action": "retry",
+            "delay": 0
+          },
+          "item-1a07f61": {
+            "action": "skip",
+            "delay": 0
+          },
+          "item-2a2a10d": {
+            "action": "dead",
+            "delay": 0
+          },
+          "item-2c064cc": {
+            "action": "skip",
+            "delay": 0
+          },
+          "item-31d5db1": {
+            "action": "start",
+            "delay": 0
+          },
+          "unknown": {
+            "action": "unknown",
+            "delay": 0
+          }
+        },
+        "attempt_total": 4,
+        "checkpoint": 2
+      }
+    ],
+    [
+      {
+        "ids": [
+          "item-31d5db1",
+          "item-34e71d2",
+          "item-19d030a",
+          "item-0aa2ede",
+          "item-035ffd0",
+          "unknown"
+        ],
+        "now": 125
+      },
+      {
+        "actions": {
+          "item-035ffd0": {
+            "action": "skip",
+            "delay": 0
+          },
+          "item-0aa2ede": {
+            "action": "retry",
+            "delay": 0
+          },
+          "item-19d030a": {
+            "action": "skip",
+            "delay": 0
+          },
+          "item-31d5db1": {
+            "action": "start",
+            "delay": 0
+          },
+          "item-34e71d2": {
+            "action": "wait",
+            "delay": 13
+          },
+          "unknown": {
+            "action": "unknown",
+            "delay": 0
+          }
+        },
+        "attempt_total": 5,
+        "checkpoint": 2
+      }
+    ],
+    [
+      {
+        "ids": [
+          "item-2a2a10d",
+          "item-19d030a",
+          "item-035ffd0",
+          "item-0aa2ede",
+          "item-2c064cc",
+          "unknown"
+        ],
+        "now": 253
+      },
+      {
+        "actions": {
+          "item-035ffd0": {
+            "action": "skip",
+            "delay": 0
+          },
+          "item-0aa2ede": {
+            "action": "retry",
+            "delay": 0
+          },
+          "item-19d030a": {
+            "action": "skip",
+            "delay": 0
+          },
+          "item-2a2a10d": {
+            "action": "dead",
+            "delay": 0
+          },
+          "item-2c064cc": {
+            "action": "skip",
+            "delay": 0
+          },
+          "unknown": {
+            "action": "unknown",
+            "delay": 0
+          }
+        },
+        "attempt_total": 6,
+        "checkpoint": 2
+      }
+    ],
+    [
+      {
+        "ids": [
+          "item-0a3735e",
+          "item-2581e18",
+          "item-31d5db1",
+          "item-1a07f61",
+          "item-035ffd0",
+          "unknown"
+        ],
+        "now": 179
+      },
+      {
+        "actions": {
+          "item-035ffd0": {
+            "action": "skip",
+            "delay": 0
+          },
+          "item-0a3735e": {
+            "action": "skip",
+            "delay": 0
+          },
+          "item-1a07f61": {
+            "action": "skip",
+            "delay": 0
+          },
+          "item-2581e18": {
+            "action": "retry",
+            "delay": 0
+          },
+          "item-31d5db1": {
+            "action": "start",
+            "delay": 0
+          },
+          "unknown": {
+            "action": "unknown",
+            "delay": 0
+          }
+        },
+        "attempt_total": 7,
+        "checkpoint": 2
+      }
+    ],
+    [
+      {
+        "ids": [
+          "item-0aa2ede",
+          "item-2a2a10d",
+          "item-19d030a",
+          "item-035ffd0",
+          "item-31d5db1",
+          "unknown"
+        ],
+        "now": 227
+      },
+      {
+        "actions": {
+          "item-035ffd0": {
+            "action": "skip",
+            "delay": 0
+          },
+          "item-0aa2ede": {
+            "action": "retry",
+            "delay": 0
+          },
+          "item-19d030a": {
+            "action": "skip",
+            "delay": 0
+          },
+          "item-2a2a10d": {
+            "action": "dead",
+            "delay": 0
+          },
+          "item-31d5db1": {
+            "action": "start",
+            "delay": 0
+          },
+          "unknown": {
+            "action": "unknown",
+            "delay": 0
+          }
+        },
+        "attempt_total": 5,
+        "checkpoint": 2
+      }
+    ],
+    [
+      {
+        "ids": [
+          "item-2c064cc",
+          "item-19d030a",
+          "item-0aa2ede",
+          "item-0a3735e",
+          "item-31d5db1",
+          "item-2581e18",
+          "item-1a07f61",
+          "item-34e71d2",
+          "item-2a2a10d",
+          "item-035ffd0",
+          "unknown"
+        ],
+        "now": 0
+      },
+      {
+        "actions": {
+          "item-035ffd0": {
+            "action": "skip",
+            "delay": 0
+          },
+          "item-0a3735e": {
+            "action": "skip",
+            "delay": 0
+          },
+          "item-0aa2ede": {
+            "action": "wait",
+            "delay": 117
+          },
+          "item-19d030a": {
+            "action": "skip",
+            "delay": 0
+          },
+          "item-1a07f61": {
+            "action": "skip",
+            "delay": 0
+          },
+          "item-2581e18": {
+            "action": "wait",
+            "delay": 141
+          },
+          "item-2a2a10d": {
+            "action": "dead",
+            "delay": 0
+          },
+          "item-2c064cc": {
+            "action": "skip",
+            "delay": 0
+          },
+          "item-31d5db1": {
+            "action": "start",
+            "delay": 0
+          },
+          "item-34e71d2": {
+            "action": "wait",
+            "delay": 138
+          },
+          "unknown": {
+            "action": "unknown",
+            "delay": 0
+          }
+        },
+        "attempt_total": 12,
+        "checkpoint": 2
+      }
+    ],
+    [
+      {
+        "ids": [
+          "item-2c064cc",
+          "item-19d030a",
+          "item-0aa2ede",
+          "item-0a3735e",
+          "item-31d5db1",
+          "item-2581e18",
+          "item-1a07f61",
+          "item-34e71d2",
+          "item-2a2a10d",
+          "item-035ffd0",
+          "unknown"
+        ],
+        "now": 170
+      },
+      {
+        "actions": {
+          "item-035ffd0": {
+            "action": "skip",
+            "delay": 0
+          },
+          "item-0a3735e": {
+            "action": "skip",
+            "delay": 0
+          },
+          "item-0aa2ede": {
+            "action": "retry",
+            "delay": 0
+          },
+          "item-19d030a": {
+            "action": "skip",
+            "delay": 0
+          },
+          "item-1a07f61": {
+            "action": "skip",
+            "delay": 0
+          },
+          "item-2581e18": {
+            "action": "retry",
+            "delay": 0
+          },
+          "item-2a2a10d": {
+            "action": "dead",
+            "delay": 0
+          },
+          "item-2c064cc": {
+            "action": "skip",
+            "delay": 0
+          },
+          "item-31d5db1": {
+            "action": "start",
+            "delay": 0
+          },
+          "item-34e71d2": {
+            "action": "retry",
+            "delay": 0
+          },
+          "unknown": {
+            "action": "unknown",
+            "delay": 0
+          }
+        },
+        "attempt_total": 12,
+        "checkpoint": 2
+      }
+    ]
+  ],
+  "state": {
+    "checkpoint": 2,
+    "policy": {
+      "base": 8,
+      "cap": 31,
+      "max_attempts": 3
+    },
+    "records": {
+      "item-035ffd0": {
+        "attempts": 2,
+        "last_time": 138,
+        "status": "committed"
+      },
+      "item-0a3735e": {
+        "attempts": 2,
+        "last_time": 120,
+        "status": "committed"
+      },
+      "item-0aa2ede": {
+        "attempts": 1,
+        "last_time": 109,
+        "status": "temporary"
+      },
+      "item-19d030a": {
+        "attempts": 1,
+        "last_time": 105,
+        "status": "committed"
+      },
+      "item-1a07f61": {
+        "attempts": 1,
+        "last_time": 127,
+        "status": "committed"
+      },
+      "item-2581e18": {
+        "attempts": 2,
+        "last_time": 125,
+        "status": "temporary"
+      },
+      "item-2a2a10d": {
+        "attempts": 1,
+        "last_time": 131,
+        "status": "permanent"
+      },
+      "item-2c064cc": {
+        "attempts": 1,
+        "last_time": 103,
+        "status": "committed"
+      },
+      "item-31d5db1": {
+        "attempts": 0,
+        "last_time": 0,
+        "status": "new"
+      },
+      "item-34e71d2": {
+        "attempts": 1,
+        "last_time": 130,
+        "status": "temporary"
+      }
+    }
+  }
+}

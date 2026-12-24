@@ -1,0 +1,195 @@
+{
+  "catalog": [
+    {
+      "id": "q-131f611",
+      "kind": "export"
+    },
+    {
+      "id": "q-ad6e14c",
+      "kind": "export"
+    },
+    {
+      "id": "q-6710e8b",
+      "kind": "billing"
+    },
+    {
+      "id": "q-0341ebe",
+      "kind": "image"
+    },
+    {
+      "id": "q-3bd6e29",
+      "kind": "billing"
+    },
+    {
+      "id": "q-9984a33",
+      "kind": "image"
+    },
+    {
+      "id": "q-703f341",
+      "kind": "billing"
+    },
+    {
+      "id": "q-8943044",
+      "kind": "export"
+    },
+    {
+      "id": "q-78349ff",
+      "kind": "image"
+    },
+    {
+      "id": "q-ac5f2fc",
+      "kind": "billing"
+    }
+  ],
+  "events": [
+    {
+      "event_id": "ev-9-q-ad6e14c",
+      "job": "q-ad6e14c",
+      "op": "retry",
+      "seq": 9
+    },
+    {
+      "event_id": "ev-16-q-9984a33",
+      "job": "q-9984a33",
+      "op": "start",
+      "seq": 16
+    },
+    {
+      "event_id": "ev-2-q-131f611",
+      "job": "q-131f611",
+      "op": "start",
+      "seq": 2
+    },
+    {
+      "event_id": "ev-29-q-8943044",
+      "job": "q-8943044",
+      "op": "retry",
+      "seq": 29
+    },
+    {
+      "event_id": "ev-15-q-0341ebe",
+      "job": "q-0341ebe",
+      "op": "cancel",
+      "seq": 15
+    },
+    {
+      "event_id": "ev-12-q-6710e8b",
+      "job": "q-6710e8b",
+      "op": "start",
+      "seq": 12
+    },
+    {
+      "event_id": "ev-13-q-6710e8b",
+      "job": "q-6710e8b",
+      "op": "fail",
+      "seq": 13
+    },
+    {
+      "event_id": "ev-25-q-703f341",
+      "job": "q-703f341",
+      "op": "complete",
+      "seq": 25
+    },
+    {
+      "event_id": "ev-7-q-ad6e14c",
+      "job": "q-ad6e14c",
+      "op": "start",
+      "seq": 7
+    },
+    {
+      "event_id": "ev-23-q-9984a33",
+      "job": "q-9984a33",
+      "op": "complete",
+      "seq": 23
+    },
+    {
+      "event_id": "ev-7-q-ad6e14c",
+      "job": "q-ad6e14c",
+      "op": "start",
+      "seq": 7
+    },
+    {
+      "event_id": "ev-5-q-131f611",
+      "job": "q-131f611",
+      "op": "complete",
+      "seq": 5
+    },
+    {
+      "event_id": "ev-38-q-ac5f2fc",
+      "job": "q-ac5f2fc",
+      "op": "cancel",
+      "seq": 38
+    },
+    {
+      "event_id": "ev-24-q-703f341",
+      "job": "q-703f341",
+      "op": "start",
+      "seq": 24
+    },
+    {
+      "event_id": "ev-19-q-9984a33",
+      "job": "q-9984a33",
+      "op": "retry",
+      "seq": 19
+    },
+    {
+      "event_id": "ev-5-q-131f611",
+      "job": "q-131f611",
+      "op": "complete",
+      "seq": 5
+    },
+    {
+      "event_id": "ev-20-q-9984a33",
+      "job": "q-9984a33",
+      "op": "start",
+      "seq": 20
+    },
+    {
+      "event_id": "ev-36-q-78349ff",
+      "job": "q-78349ff",
+      "op": "fail",
+      "seq": 36
+    },
+    {
+      "event_id": "ev-11-q-ad6e14c",
+      "job": "q-ad6e14c",
+      "op": "start",
+      "seq": 11
+    },
+    {
+      "event_id": "ev-35-q-78349ff",
+      "job": "q-78349ff",
+      "op": "start",
+      "seq": 35
+    },
+    {
+      "event_id": "ev-32-q-8943044",
+      "job": "q-8943044",
+      "op": "start",
+      "seq": 32
+    },
+    {
+      "event_id": "ev-26-q-8943044",
+      "job": "q-8943044",
+      "op": "start",
+      "seq": 26
+    },
+    {
+      "event_id": "ev-2-q-131f611",
+      "job": "q-131f611",
+      "op": "start",
+      "seq": 2
+    }
+  ],
+  "family": "queue",
+  "sample_probe": {
+    "kinds": [
+      "billing"
+    ],
+    "limit": 1,
+    "statuses": [
+      "pending"
+    ],
+    "through_seq": 36
+  }
+}

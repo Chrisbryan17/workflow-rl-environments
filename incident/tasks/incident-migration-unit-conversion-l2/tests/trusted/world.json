@@ -1,0 +1,131 @@
+{
+  "family": "migration",
+  "sample_probe": {
+    "regions": [
+      "central",
+      "west",
+      "north"
+    ],
+    "statuses": [
+      "active",
+      "closed",
+      "hold"
+    ],
+    "through_date": "2025-06-01"
+  },
+  "source_rows": [
+    {
+      "id": "rec-0ee9df2",
+      "note": null,
+      "region": " WEST ",
+      "stage": "X",
+      "unit": "kg",
+      "weight": 42,
+      "when": "30-07-2025"
+    },
+    {
+      "id": "rec-1f6253a",
+      "note": "  ",
+      "region": "South",
+      "stage": "X",
+      "unit": "kg",
+      "weight": 55,
+      "when": "2025/09/07"
+    },
+    {
+      "id": "rec-4ba36d6",
+      "note": "  checked  ",
+      "region": " NORTH ",
+      "stage": "X",
+      "unit": "g",
+      "weight": 11,
+      "when": "07-02-2025"
+    },
+    {
+      "id": "rec-ed5106f",
+      "note": "pending review",
+      "region": " WEST ",
+      "stage": "X",
+      "unit": "kg",
+      "weight": 38,
+      "when": "2025/07/01"
+    },
+    {
+      "id": "rec-e9756ad",
+      "note": null,
+      "region": "South",
+      "stage": "A",
+      "unit": "kg",
+      "weight": 9,
+      "when": "08-08-2025"
+    },
+    {
+      "id": "rec-05b1d84",
+      "note": "  ",
+      "region": "South",
+      "stage": "H",
+      "unit": "g",
+      "weight": 7,
+      "when": "2025/01/15"
+    },
+    {
+      "id": "rec-698185d",
+      "note": "  checked  ",
+      "region": " NORTH ",
+      "stage": "H",
+      "unit": "kg",
+      "weight": 25,
+      "when": "23-02-2025"
+    },
+    {
+      "id": "rec-4da98be",
+      "note": "pending review",
+      "region": " WEST ",
+      "stage": "X",
+      "unit": "kg",
+      "weight": 88,
+      "when": "2025/04/10"
+    },
+    {
+      "id": "rec-5dc0288",
+      "note": null,
+      "region": " NORTH ",
+      "stage": "H",
+      "unit": "g",
+      "weight": 6,
+      "when": "25-02-2025"
+    },
+    {
+      "id": "rec-b7b382f",
+      "note": "  ",
+      "region": " WEST ",
+      "stage": "A",
+      "unit": "kg",
+      "weight": 17,
+      "when": "2025/06/01"
+    },
+    {
+      "id": "rec-c199f75",
+      "note": "  checked  ",
+      "region": " NORTH ",
+      "stage": "X",
+      "unit": "kg",
+      "weight": 23,
+      "when": "21-02-2025"
+    },
+    {
+      "id": "rec-de1cb70",
+      "note": "pending review",
+      "region": "South",
+      "stage": "H",
+      "unit": "g",
+      "weight": 52,
+      "when": "2025/06/16"
+    }
+  ],
+  "status_map": {
+    "A": "active",
+    "H": "hold",
+    "X": "closed"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "columns": [
+    "segment",
+    "exception_count",
+    "remaining_cents"
+  ],
+  "family": "orders",
+  "files": [
+    {
+      "name": "input.db",
+      "row_counts": {
+        "customer": 15,
+        "order_rev": 112,
+        "payment": 100
+      },
+      "sha256": "95a9c2d20d0363e48cb1b3bece1b64a957160643e33f17c92b314ee893547683"
+    },
+    {
+      "name": "holdout-1.db",
+      "row_counts": {
+        "customer": 15,
+        "order_rev": 136,
+        "payment": 104
+      },
+      "sha256": "bd8dc18290f444464f1c3faa28e627da49c6e5ea102803698ec0e9aa3c905284"
+    },
+    {
+      "name": "holdout-2.db",
+      "row_counts": {
+        "customer": 15,
+        "order_rev": 128,
+        "payment": 129
+      },
+      "sha256": "36dc346d2d2448f50df7a9199f7f2504d412418aa23cfe5717b7eeb906b7bbac"
+    },
+    {
+      "name": "holdout-3.db",
+      "row_counts": {
+        "customer": 15,
+        "order_rev": 126,
+        "payment": 106
+      },
+      "sha256": "8654ec73c83f05fcbf575aeef9f544758bc0afdb479034b941e99ba6e58f9fc1"
+    }
+  ],
+  "level": 2,
+  "params": {
+    "cutoff": 38,
+    "state": "closed",
+    "threshold": 290
+  },
+  "sort_keys": 1
+}

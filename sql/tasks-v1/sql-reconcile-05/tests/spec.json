@@ -1,0 +1,49 @@
+{
+  "columns": [
+    "account",
+    "underpaid_count",
+    "overpaid_count",
+    "net_balance_cents"
+  ],
+  "family": "reconcile",
+  "files": [
+    {
+      "name": "input.db",
+      "row_counts": {
+        "bank": 118,
+        "invoice": 28
+      },
+      "sha256": "488f5d831385c35c8ea62cdee21bd7fc74cd792c1bb8db044d8f93d3dcabbaa0"
+    },
+    {
+      "name": "holdout-1.db",
+      "row_counts": {
+        "bank": 123,
+        "invoice": 28
+      },
+      "sha256": "118611e00349bc384eb93e8cdbbacaf04eb55120547971bf2bb5d2987ea82cd8"
+    },
+    {
+      "name": "holdout-2.db",
+      "row_counts": {
+        "bank": 131,
+        "invoice": 28
+      },
+      "sha256": "86f168f74d8dc76045fe0a937bd09c69df6b63bcedd022f097fdeddbdbf557ae"
+    },
+    {
+      "name": "holdout-3.db",
+      "row_counts": {
+        "bank": 111,
+        "invoice": 28
+      },
+      "sha256": "c0eb74378f76cc0beaae0d4a109300481c0aee2e1fbbc7524092b86c3e38d591"
+    }
+  ],
+  "level": 1,
+  "params": {
+    "cutoff": 32,
+    "threshold": 110
+  },
+  "sort_keys": 1
+}

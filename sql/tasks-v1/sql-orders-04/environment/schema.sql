@@ -1,0 +1,3 @@
+CREATE TABLE customer(id TEXT PRIMARY KEY, segment TEXT NOT NULL, region TEXT NOT NULL, active INTEGER NOT NULL);
+CREATE TABLE order_rev(order_id TEXT NOT NULL, revision_id INTEGER PRIMARY KEY, customer_id TEXT NOT NULL, day INTEGER NOT NULL, state TEXT NOT NULL, gross_cents INTEGER NOT NULL);
+CREATE TABLE payment(payment_id INTEGER PRIMARY KEY, order_id TEXT NOT NULL, day INTEGER NOT NULL, cleared INTEGER NOT NULL, signed_cents INTEGER NOT NULL);

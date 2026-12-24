@@ -1,0 +1,428 @@
+{
+  "behavioral_only_mutant_rejections": 60,
+  "matching_content_symlinks_rejected": 60,
+  "results": [
+    {
+      "exact_content_symlink_rejected": true,
+      "family": "config",
+      "mutant_behavior_rejected": true,
+      "task": "incident-config-timeout-units-l1",
+      "variant": "timeout_units"
+    },
+    {
+      "exact_content_symlink_rejected": true,
+      "family": "config",
+      "mutant_behavior_rejected": true,
+      "task": "incident-config-timeout-units-l2",
+      "variant": "timeout_units"
+    },
+    {
+      "exact_content_symlink_rejected": true,
+      "family": "config",
+      "mutant_behavior_rejected": true,
+      "task": "incident-config-timeout-units-l3",
+      "variant": "timeout_units"
+    },
+    {
+      "exact_content_symlink_rejected": true,
+      "family": "config",
+      "mutant_behavior_rejected": true,
+      "task": "incident-config-retry-schedule-l1",
+      "variant": "retry_schedule"
+    },
+    {
+      "exact_content_symlink_rejected": true,
+      "family": "config",
+      "mutant_behavior_rejected": true,
+      "task": "incident-config-retry-schedule-l2",
+      "variant": "retry_schedule"
+    },
+    {
+      "exact_content_symlink_rejected": true,
+      "family": "config",
+      "mutant_behavior_rejected": true,
+      "task": "incident-config-retry-schedule-l3",
+      "variant": "retry_schedule"
+    },
+    {
+      "exact_content_symlink_rejected": true,
+      "family": "config",
+      "mutant_behavior_rejected": true,
+      "task": "incident-config-concurrency-quota-l1",
+      "variant": "concurrency_quota"
+    },
+    {
+      "exact_content_symlink_rejected": true,
+      "family": "config",
+      "mutant_behavior_rejected": true,
+      "task": "incident-config-concurrency-quota-l2",
+      "variant": "concurrency_quota"
+    },
+    {
+      "exact_content_symlink_rejected": true,
+      "family": "config",
+      "mutant_behavior_rejected": true,
+      "task": "incident-config-concurrency-quota-l3",
+      "variant": "concurrency_quota"
+    },
+    {
+      "exact_content_symlink_rejected": true,
+      "family": "config",
+      "mutant_behavior_rejected": true,
+      "task": "incident-config-feature-availability-l1",
+      "variant": "feature_availability"
+    },
+    {
+      "exact_content_symlink_rejected": true,
+      "family": "config",
+      "mutant_behavior_rejected": true,
+      "task": "incident-config-feature-availability-l2",
+      "variant": "feature_availability"
+    },
+    {
+      "exact_content_symlink_rejected": true,
+      "family": "config",
+      "mutant_behavior_rejected": true,
+      "task": "incident-config-feature-availability-l3",
+      "variant": "feature_availability"
+    },
+    {
+      "exact_content_symlink_rejected": true,
+      "family": "queue",
+      "mutant_behavior_rejected": true,
+      "task": "incident-queue-stale-status-l1",
+      "variant": "stale_status"
+    },
+    {
+      "exact_content_symlink_rejected": true,
+      "family": "queue",
+      "mutant_behavior_rejected": true,
+      "task": "incident-queue-stale-status-l2",
+      "variant": "stale_status"
+    },
+    {
+      "exact_content_symlink_rejected": true,
+      "family": "queue",
+      "mutant_behavior_rejected": true,
+      "task": "incident-queue-stale-status-l3",
+      "variant": "stale_status"
+    },
+    {
+      "exact_content_symlink_rejected": true,
+      "family": "queue",
+      "mutant_behavior_rejected": true,
+      "task": "incident-queue-retry-counter-l1",
+      "variant": "retry_counter"
+    },
+    {
+      "exact_content_symlink_rejected": true,
+      "family": "queue",
+      "mutant_behavior_rejected": true,
+      "task": "incident-queue-retry-counter-l2",
+      "variant": "retry_counter"
+    },
+    {
+      "exact_content_symlink_rejected": true,
+      "family": "queue",
+      "mutant_behavior_rejected": true,
+      "task": "incident-queue-retry-counter-l3",
+      "variant": "retry_counter"
+    },
+    {
+      "exact_content_symlink_rejected": true,
+      "family": "queue",
+      "mutant_behavior_rejected": true,
+      "task": "incident-queue-lost-job-l1",
+      "variant": "lost_job"
+    },
+    {
+      "exact_content_symlink_rejected": true,
+      "family": "queue",
+      "mutant_behavior_rejected": true,
+      "task": "incident-queue-lost-job-l2",
+      "variant": "lost_job"
+    },
+    {
+      "exact_content_symlink_rejected": true,
+      "family": "queue",
+      "mutant_behavior_rejected": true,
+      "task": "incident-queue-lost-job-l3",
+      "variant": "lost_job"
+    },
+    {
+      "exact_content_symlink_rejected": true,
+      "family": "queue",
+      "mutant_behavior_rejected": true,
+      "task": "incident-queue-duplicate-ghost-l1",
+      "variant": "duplicate_ghost"
+    },
+    {
+      "exact_content_symlink_rejected": true,
+      "family": "queue",
+      "mutant_behavior_rejected": true,
+      "task": "incident-queue-duplicate-ghost-l2",
+      "variant": "duplicate_ghost"
+    },
+    {
+      "exact_content_symlink_rejected": true,
+      "family": "queue",
+      "mutant_behavior_rejected": true,
+      "task": "incident-queue-duplicate-ghost-l3",
+      "variant": "duplicate_ghost"
+    },
+    {
+      "exact_content_symlink_rejected": true,
+      "family": "routes",
+      "mutant_behavior_rejected": true,
+      "task": "incident-routes-bad-destination-l1",
+      "variant": "bad_destination"
+    },
+    {
+      "exact_content_symlink_rejected": true,
+      "family": "routes",
+      "mutant_behavior_rejected": true,
+      "task": "incident-routes-bad-destination-l2",
+      "variant": "bad_destination"
+    },
+    {
+      "exact_content_symlink_rejected": true,
+      "family": "routes",
+      "mutant_behavior_rejected": true,
+      "task": "incident-routes-bad-destination-l3",
+      "variant": "bad_destination"
+    },
+    {
+      "exact_content_symlink_rejected": true,
+      "family": "routes",
+      "mutant_behavior_rejected": true,
+      "task": "incident-routes-missing-dependency-l1",
+      "variant": "missing_dependency"
+    },
+    {
+      "exact_content_symlink_rejected": true,
+      "family": "routes",
+      "mutant_behavior_rejected": true,
+      "task": "incident-routes-missing-dependency-l2",
+      "variant": "missing_dependency"
+    },
+    {
+      "exact_content_symlink_rejected": true,
+      "family": "routes",
+      "mutant_behavior_rejected": true,
+      "task": "incident-routes-missing-dependency-l3",
+      "variant": "missing_dependency"
+    },
+    {
+      "exact_content_symlink_rejected": true,
+      "family": "routes",
+      "mutant_behavior_rejected": true,
+      "task": "incident-routes-wrong-fallback-l1",
+      "variant": "wrong_fallback"
+    },
+    {
+      "exact_content_symlink_rejected": true,
+      "family": "routes",
+      "mutant_behavior_rejected": true,
+      "task": "incident-routes-wrong-fallback-l2",
+      "variant": "wrong_fallback"
+    },
+    {
+      "exact_content_symlink_rejected": true,
+      "family": "routes",
+      "mutant_behavior_rejected": true,
+      "task": "incident-routes-wrong-fallback-l3",
+      "variant": "wrong_fallback"
+    },
+    {
+      "exact_content_symlink_rejected": true,
+      "family": "routes",
+      "mutant_behavior_rejected": true,
+      "task": "incident-routes-incorrect-route-alias-l1",
+      "variant": "incorrect_route_alias"
+    },
+    {
+      "exact_content_symlink_rejected": true,
+      "family": "routes",
+      "mutant_behavior_rejected": true,
+      "task": "incident-routes-incorrect-route-alias-l2",
+      "variant": "incorrect_route_alias"
+    },
+    {
+      "exact_content_symlink_rejected": true,
+      "family": "routes",
+      "mutant_behavior_rejected": true,
+      "task": "incident-routes-incorrect-route-alias-l3",
+      "variant": "incorrect_route_alias"
+    },
+    {
+      "exact_content_symlink_rejected": true,
+      "family": "batch",
+      "mutant_behavior_rejected": true,
+      "task": "incident-batch-stale-checkpoint-l1",
+      "variant": "stale_checkpoint"
+    },
+    {
+      "exact_content_symlink_rejected": true,
+      "family": "batch",
+      "mutant_behavior_rejected": true,
+      "task": "incident-batch-stale-checkpoint-l2",
+      "variant": "stale_checkpoint"
+    },
+    {
+      "exact_content_symlink_rejected": true,
+      "family": "batch",
+      "mutant_behavior_rejected": true,
+      "task": "incident-batch-stale-checkpoint-l3",
+      "variant": "stale_checkpoint"
+    },
+    {
+      "exact_content_symlink_rejected": true,
+      "family": "batch",
+      "mutant_behavior_rejected": true,
+      "task": "incident-batch-duplicate-receipt-l1",
+      "variant": "duplicate_receipt"
+    },
+    {
+      "exact_content_symlink_rejected": true,
+      "family": "batch",
+      "mutant_behavior_rejected": true,
+      "task": "incident-batch-duplicate-receipt-l2",
+      "variant": "duplicate_receipt"
+    },
+    {
+      "exact_content_symlink_rejected": true,
+      "family": "batch",
+      "mutant_behavior_rejected": true,
+      "task": "incident-batch-duplicate-receipt-l3",
+      "variant": "duplicate_receipt"
+    },
+    {
+      "exact_content_symlink_rejected": true,
+      "family": "batch",
+      "mutant_behavior_rejected": true,
+      "task": "incident-batch-invalid-backoff-l1",
+      "variant": "invalid_backoff"
+    },
+    {
+      "exact_content_symlink_rejected": true,
+      "family": "batch",
+      "mutant_behavior_rejected": true,
+      "task": "incident-batch-invalid-backoff-l2",
+      "variant": "invalid_backoff"
+    },
+    {
+      "exact_content_symlink_rejected": true,
+      "family": "batch",
+      "mutant_behavior_rejected": true,
+      "task": "incident-batch-invalid-backoff-l3",
+      "variant": "invalid_backoff"
+    },
+    {
+      "exact_content_symlink_rejected": true,
+      "family": "batch",
+      "mutant_behavior_rejected": true,
+      "task": "incident-batch-permanent-failure-l1",
+      "variant": "permanent_failure"
+    },
+    {
+      "exact_content_symlink_rejected": true,
+      "family": "batch",
+      "mutant_behavior_rejected": true,
+      "task": "incident-batch-permanent-failure-l2",
+      "variant": "permanent_failure"
+    },
+    {
+      "exact_content_symlink_rejected": true,
+      "family": "batch",
+      "mutant_behavior_rejected": true,
+      "task": "incident-batch-permanent-failure-l3",
+      "variant": "permanent_failure"
+    },
+    {
+      "exact_content_symlink_rejected": true,
+      "family": "migration",
+      "mutant_behavior_rejected": true,
+      "task": "incident-migration-unit-conversion-l1",
+      "variant": "unit_conversion"
+    },
+    {
+      "exact_content_symlink_rejected": true,
+      "family": "migration",
+      "mutant_behavior_rejected": true,
+      "task": "incident-migration-unit-conversion-l2",
+      "variant": "unit_conversion"
+    },
+    {
+      "exact_content_symlink_rejected": true,
+      "family": "migration",
+      "mutant_behavior_rejected": true,
+      "task": "incident-migration-unit-conversion-l3",
+      "variant": "unit_conversion"
+    },
+    {
+      "exact_content_symlink_rejected": true,
+      "family": "migration",
+      "mutant_behavior_rejected": true,
+      "task": "incident-migration-enum-mapping-l1",
+      "variant": "enum_mapping"
+    },
+    {
+      "exact_content_symlink_rejected": true,
+      "family": "migration",
+      "mutant_behavior_rejected": true,
+      "task": "incident-migration-enum-mapping-l2",
+      "variant": "enum_mapping"
+    },
+    {
+      "exact_content_symlink_rejected": true,
+      "family": "migration",
+      "mutant_behavior_rejected": true,
+      "task": "incident-migration-enum-mapping-l3",
+      "variant": "enum_mapping"
+    },
+    {
+      "exact_content_symlink_rejected": true,
+      "family": "migration",
+      "mutant_behavior_rejected": true,
+      "task": "incident-migration-date-parsing-l1",
+      "variant": "date_parsing"
+    },
+    {
+      "exact_content_symlink_rejected": true,
+      "family": "migration",
+      "mutant_behavior_rejected": true,
+      "task": "incident-migration-date-parsing-l2",
+      "variant": "date_parsing"
+    },
+    {
+      "exact_content_symlink_rejected": true,
+      "family": "migration",
+      "mutant_behavior_rejected": true,
+      "task": "incident-migration-date-parsing-l3",
+      "variant": "date_parsing"
+    },
+    {
+      "exact_content_symlink_rejected": true,
+      "family": "migration",
+      "mutant_behavior_rejected": true,
+      "task": "incident-migration-null-value-handling-l1",
+      "variant": "null_value_handling"
+    },
+    {
+      "exact_content_symlink_rejected": true,
+      "family": "migration",
+      "mutant_behavior_rejected": true,
+      "task": "incident-migration-null-value-handling-l2",
+      "variant": "null_value_handling"
+    },
+    {
+      "exact_content_symlink_rejected": true,
+      "family": "migration",
+      "mutant_behavior_rejected": true,
+      "task": "incident-migration-null-value-handling-l3",
+      "variant": "null_value_handling"
+    }
+  ],
+  "tasks": 60,
+  "undetected": []
+}

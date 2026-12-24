@@ -1,0 +1,12 @@
+# sql-hierarchy-02: easy synthetic business analysis
+
+Teams form an acyclic forest: parent NULL denotes root. Spending is signed amount_cents of posted entries day <= 26. Include zero spend for missing entries and do not count draft. A subtree includes its root and every depth of descendant, exactly once. For each immediate child of team T02, return child id and its total subtree spending.
+
+The SQLite database is /app/input.db. The schema is also in /app/schema.sql:
+
+~~~sql
+CREATE TABLE team(id TEXT PRIMARY KEY, parent TEXT, budget_cents INTEGER NOT NULL);
+CREATE TABLE entry(id INTEGER PRIMARY KEY, team_id TEXT NOT NULL, day INTEGER NOT NULL, status TEXT NOT NULL, amount_cents INTEGER NOT NULL);
+~~~
+
+Create /app/query.sql containing exactly one read-only SQLite SELECT statement (WITH allowed). Your query must be data-driven and run unchanged on other private databases with this exact schema and business rules. It must return these column names in this order: id, spent_cents. Return rows sorted ascending by id. Use exact integer arithmetic; return SQL NULL only where specified, and no other output files are required. SQLite's aggregate and window functions are available. Do not alter the database.

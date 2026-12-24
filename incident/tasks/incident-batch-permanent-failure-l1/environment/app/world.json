@@ -1,0 +1,131 @@
+{
+  "family": "batch",
+  "ordered_ids": [
+    "item-1dbf67a",
+    "item-0a554b7",
+    "item-39cf662",
+    "item-2c39ee4",
+    "item-36249f9",
+    "item-0fcce1a",
+    "item-06ea2b5",
+    "item-28ec287",
+    "item-339905d",
+    "item-3fe2ff1"
+  ],
+  "receipts": [
+    {
+      "item": "item-3fe2ff1",
+      "ordinal": 11,
+      "outcome": "temporary",
+      "receipt_id": "receipt-11",
+      "time": 165
+    },
+    {
+      "item": "item-2c39ee4",
+      "ordinal": 4,
+      "outcome": "temporary",
+      "receipt_id": "receipt-4",
+      "time": 120
+    },
+    {
+      "item": "item-28ec287",
+      "ordinal": 10,
+      "outcome": "committed",
+      "receipt_id": "receipt-10",
+      "time": 160
+    },
+    {
+      "item": "item-39cf662",
+      "ordinal": 3,
+      "outcome": "temporary",
+      "receipt_id": "receipt-3",
+      "time": 113
+    },
+    {
+      "item": "item-1dbf67a",
+      "ordinal": 1,
+      "outcome": "committed",
+      "receipt_id": "receipt-1",
+      "time": 105
+    },
+    {
+      "item": "item-3fe2ff1",
+      "ordinal": 12,
+      "outcome": "temporary",
+      "receipt_id": "receipt-12",
+      "time": 169
+    },
+    {
+      "item": "item-06ea2b5",
+      "ordinal": 8,
+      "outcome": "permanent",
+      "receipt_id": "receipt-8",
+      "time": 144
+    },
+    {
+      "item": "item-0fcce1a",
+      "ordinal": 7,
+      "outcome": "temporary",
+      "receipt_id": "receipt-7",
+      "time": 136
+    },
+    {
+      "item": "item-0a554b7",
+      "ordinal": 2,
+      "outcome": "committed",
+      "receipt_id": "receipt-2",
+      "time": 111
+    },
+    {
+      "item": "item-1dbf67a",
+      "ordinal": 1,
+      "outcome": "committed",
+      "receipt_id": "receipt-1",
+      "time": 105
+    },
+    {
+      "item": "item-28ec287",
+      "ordinal": 9,
+      "outcome": "temporary",
+      "receipt_id": "receipt-9",
+      "time": 152
+    },
+    {
+      "item": "item-2c39ee4",
+      "ordinal": 5,
+      "outcome": "temporary",
+      "receipt_id": "receipt-5",
+      "time": 122
+    },
+    {
+      "item": "item-36249f9",
+      "ordinal": 6,
+      "outcome": "committed",
+      "receipt_id": "receipt-6",
+      "time": 129
+    },
+    {
+      "item": "item-0a554b7",
+      "ordinal": 2,
+      "outcome": "committed",
+      "receipt_id": "receipt-2",
+      "time": 111
+    }
+  ],
+  "sample_probe": {
+    "ids": [
+      "item-39cf662",
+      "item-28ec287",
+      "item-3fe2ff1",
+      "item-36249f9",
+      "item-2c39ee4",
+      "unknown"
+    ],
+    "now": 265
+  },
+  "schedule_policy": {
+    "first_delay": 5,
+    "max_delay": 35,
+    "total_tries": 4
+  }
+}

@@ -1,0 +1,7 @@
+# Synthetic incident recovery: duplicate receipt
+
+Repeated receipts incorrectly incremented attempts.
+
+Rebuild the offline batch retry ledger from ordered_ids, schedule_policy and receipts in world.json. state.json has records, policy, checkpoint. records maps each item id to {"status": outcome_of_last_receipt_or_new,"attempts": deduplicated_receipt_count,"last_time": last_receipt_time_or_0}. Ignore exact duplicate receipt_id; order by ordinal. policy has max_attempts=total_tries, base=first_delay, cap=max_delay. checkpoint counts only the leading contiguous committed items in ordered_ids, not all successes. Keep all ids and preserve valid permanent outcomes; the diagnostic includes the total attempts among requested items as an audit cross-check. Do not initiate any real job.
+
+Evidence and broken state are in /app/world.json and /app/state.json. The local read-only diagnostic is 'python3 /app/engine.py'; it uses the public sample request. For other local diagnostic queries use 'python3 /app/engine.py --stdin' with a JSON request. A correct repair restores the complete structured state contract, not just this example. Hidden checks examine unseen local requests and immutable evidence. Do not modify engine.py, world.json or NOTICE.md, or introduce additional dependencies. Do not access any real system, host, network, secrets, external data or services. Output is the repaired /app/state.json only.

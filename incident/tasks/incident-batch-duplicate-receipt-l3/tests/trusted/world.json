@@ -1,0 +1,193 @@
+{
+  "family": "batch",
+  "ordered_ids": [
+    "item-3d4ce27",
+    "item-276dc37",
+    "item-14d5f56",
+    "item-09d031a",
+    "item-15317b4",
+    "item-1cf0258",
+    "item-0eb63fc",
+    "item-3acf9d7",
+    "item-24c6dcb",
+    "item-24a886b",
+    "item-330a0fd",
+    "item-24c7d29",
+    "item-1ac44d3",
+    "item-31f7254",
+    "item-0621134",
+    "item-31ee1df"
+  ],
+  "receipts": [
+    {
+      "item": "item-09d031a",
+      "ordinal": 4,
+      "outcome": "committed",
+      "receipt_id": "receipt-4",
+      "time": 110
+    },
+    {
+      "item": "item-330a0fd",
+      "ordinal": 12,
+      "outcome": "permanent",
+      "receipt_id": "receipt-12",
+      "time": 143
+    },
+    {
+      "item": "item-3acf9d7",
+      "ordinal": 9,
+      "outcome": "temporary",
+      "receipt_id": "receipt-9",
+      "time": 133
+    },
+    {
+      "item": "item-3acf9d7",
+      "ordinal": 8,
+      "outcome": "temporary",
+      "receipt_id": "receipt-8",
+      "time": 132
+    },
+    {
+      "item": "item-24c7d29",
+      "ordinal": 13,
+      "outcome": "temporary",
+      "receipt_id": "receipt-13",
+      "time": 148
+    },
+    {
+      "item": "item-15317b4",
+      "ordinal": 5,
+      "outcome": "temporary",
+      "receipt_id": "receipt-5",
+      "time": 117
+    },
+    {
+      "item": "item-14d5f56",
+      "ordinal": 3,
+      "outcome": "committed",
+      "receipt_id": "receipt-3",
+      "time": 106
+    },
+    {
+      "item": "item-31f7254",
+      "ordinal": 16,
+      "outcome": "temporary",
+      "receipt_id": "receipt-16",
+      "time": 164
+    },
+    {
+      "item": "item-24a886b",
+      "ordinal": 11,
+      "outcome": "temporary",
+      "receipt_id": "receipt-11",
+      "time": 140
+    },
+    {
+      "item": "item-1cf0258",
+      "ordinal": 6,
+      "outcome": "temporary",
+      "receipt_id": "receipt-6",
+      "time": 120
+    },
+    {
+      "item": "item-31ee1df",
+      "ordinal": 18,
+      "outcome": "temporary",
+      "receipt_id": "receipt-18",
+      "time": 171
+    },
+    {
+      "item": "item-276dc37",
+      "ordinal": 2,
+      "outcome": "committed",
+      "receipt_id": "receipt-2",
+      "time": 104
+    },
+    {
+      "item": "item-1cf0258",
+      "ordinal": 7,
+      "outcome": "committed",
+      "receipt_id": "receipt-7",
+      "time": 128
+    },
+    {
+      "item": "item-14d5f56",
+      "ordinal": 3,
+      "outcome": "committed",
+      "receipt_id": "receipt-3",
+      "time": 106
+    },
+    {
+      "item": "item-24c7d29",
+      "ordinal": 14,
+      "outcome": "committed",
+      "receipt_id": "receipt-14",
+      "time": 154
+    },
+    {
+      "item": "item-09d031a",
+      "ordinal": 4,
+      "outcome": "committed",
+      "receipt_id": "receipt-4",
+      "time": 110
+    },
+    {
+      "item": "item-31f7254",
+      "ordinal": 15,
+      "outcome": "temporary",
+      "receipt_id": "receipt-15",
+      "time": 160
+    },
+    {
+      "item": "item-0621134",
+      "ordinal": 17,
+      "outcome": "committed",
+      "receipt_id": "receipt-17",
+      "time": 166
+    },
+    {
+      "item": "item-3d4ce27",
+      "ordinal": 1,
+      "outcome": "committed",
+      "receipt_id": "receipt-1",
+      "time": 101
+    },
+    {
+      "item": "item-24c6dcb",
+      "ordinal": 10,
+      "outcome": "committed",
+      "receipt_id": "receipt-10",
+      "time": 137
+    },
+    {
+      "item": "item-3d4ce27",
+      "ordinal": 1,
+      "outcome": "committed",
+      "receipt_id": "receipt-1",
+      "time": 101
+    },
+    {
+      "item": "item-276dc37",
+      "ordinal": 2,
+      "outcome": "committed",
+      "receipt_id": "receipt-2",
+      "time": 104
+    }
+  ],
+  "sample_probe": {
+    "ids": [
+      "item-24c7d29",
+      "item-330a0fd",
+      "item-24c6dcb",
+      "item-1cf0258",
+      "item-31f7254",
+      "unknown"
+    ],
+    "now": 114
+  },
+  "schedule_policy": {
+    "first_delay": 8,
+    "max_delay": 43,
+    "total_tries": 3
+  }
+}

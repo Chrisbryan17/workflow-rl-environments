@@ -1,0 +1,40 @@
+{
+  "approved": {
+    "active_regions": [
+      "west",
+      "south",
+      "north"
+    ],
+    "additional_retries": 4,
+    "base_seconds": 2,
+    "buffer_budget": 652,
+    "bytes_per_item": 35,
+    "contract_batch": 26,
+    "cpu_slots": 6,
+    "deadline_seconds": 3,
+    "feature_flags": {
+      "audit": true,
+      "catalog": false,
+      "export": false,
+      "ingest": true,
+      "reconcile": true
+    },
+    "max_seconds": 29,
+    "retryable": [
+      425,
+      503,
+      429
+    ],
+    "worker_cap": 3
+  },
+  "family": "config",
+  "sample_probe": {
+    "attempt": 0,
+    "available": 2,
+    "elapsed_ms": 1,
+    "feature": "ingest",
+    "pending": 37,
+    "region": "north",
+    "status": 404
+  }
+}

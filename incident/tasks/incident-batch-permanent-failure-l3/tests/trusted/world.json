@@ -1,0 +1,200 @@
+{
+  "family": "batch",
+  "ordered_ids": [
+    "item-11ba9aa",
+    "item-396020d",
+    "item-31c4d51",
+    "item-30b163a",
+    "item-09d1b67",
+    "item-18e103b",
+    "item-2bcd162",
+    "item-0a6271c",
+    "item-031ac0a",
+    "item-35fb2df",
+    "item-3c2f5ba",
+    "item-2be8c57",
+    "item-380071c",
+    "item-3298c8e",
+    "item-227abb6",
+    "item-10b8a94"
+  ],
+  "receipts": [
+    {
+      "item": "item-31c4d51",
+      "ordinal": 3,
+      "outcome": "committed",
+      "receipt_id": "receipt-3",
+      "time": 113
+    },
+    {
+      "item": "item-18e103b",
+      "ordinal": 7,
+      "outcome": "temporary",
+      "receipt_id": "receipt-7",
+      "time": 139
+    },
+    {
+      "item": "item-2be8c57",
+      "ordinal": 13,
+      "outcome": "temporary",
+      "receipt_id": "receipt-13",
+      "time": 167
+    },
+    {
+      "item": "item-35fb2df",
+      "ordinal": 11,
+      "outcome": "temporary",
+      "receipt_id": "receipt-11",
+      "time": 156
+    },
+    {
+      "item": "item-3298c8e",
+      "ordinal": 16,
+      "outcome": "temporary",
+      "receipt_id": "receipt-16",
+      "time": 185
+    },
+    {
+      "item": "item-31c4d51",
+      "ordinal": 3,
+      "outcome": "committed",
+      "receipt_id": "receipt-3",
+      "time": 113
+    },
+    {
+      "item": "item-10b8a94",
+      "ordinal": 18,
+      "outcome": "temporary",
+      "receipt_id": "receipt-18",
+      "time": 193
+    },
+    {
+      "item": "item-10b8a94",
+      "ordinal": 19,
+      "outcome": "committed",
+      "receipt_id": "receipt-19",
+      "time": 198
+    },
+    {
+      "item": "item-396020d",
+      "ordinal": 2,
+      "outcome": "committed",
+      "receipt_id": "receipt-2",
+      "time": 107
+    },
+    {
+      "item": "item-380071c",
+      "ordinal": 15,
+      "outcome": "committed",
+      "receipt_id": "receipt-15",
+      "time": 182
+    },
+    {
+      "item": "item-18e103b",
+      "ordinal": 6,
+      "outcome": "temporary",
+      "receipt_id": "receipt-6",
+      "time": 136
+    },
+    {
+      "item": "item-11ba9aa",
+      "ordinal": 1,
+      "outcome": "committed",
+      "receipt_id": "receipt-1",
+      "time": 106
+    },
+    {
+      "item": "item-09d1b67",
+      "ordinal": 5,
+      "outcome": "temporary",
+      "receipt_id": "receipt-5",
+      "time": 128
+    },
+    {
+      "item": "item-11ba9aa",
+      "ordinal": 1,
+      "outcome": "committed",
+      "receipt_id": "receipt-1",
+      "time": 106
+    },
+    {
+      "item": "item-031ac0a",
+      "ordinal": 10,
+      "outcome": "permanent",
+      "receipt_id": "receipt-10",
+      "time": 152
+    },
+    {
+      "item": "item-2bcd162",
+      "ordinal": 8,
+      "outcome": "committed",
+      "receipt_id": "receipt-8",
+      "time": 144
+    },
+    {
+      "item": "item-0a6271c",
+      "ordinal": 9,
+      "outcome": "temporary",
+      "receipt_id": "receipt-9",
+      "time": 148
+    },
+    {
+      "item": "item-2be8c57",
+      "ordinal": 14,
+      "outcome": "temporary",
+      "receipt_id": "receipt-14",
+      "time": 175
+    },
+    {
+      "item": "item-35fb2df",
+      "ordinal": 12,
+      "outcome": "committed",
+      "receipt_id": "receipt-12",
+      "time": 160
+    },
+    {
+      "item": "item-227abb6",
+      "ordinal": 17,
+      "outcome": "permanent",
+      "receipt_id": "receipt-17",
+      "time": 190
+    },
+    {
+      "item": "item-30b163a",
+      "ordinal": 4,
+      "outcome": "committed",
+      "receipt_id": "receipt-4",
+      "time": 121
+    },
+    {
+      "item": "item-396020d",
+      "ordinal": 2,
+      "outcome": "committed",
+      "receipt_id": "receipt-2",
+      "time": 107
+    },
+    {
+      "item": "item-30b163a",
+      "ordinal": 4,
+      "outcome": "committed",
+      "receipt_id": "receipt-4",
+      "time": 121
+    }
+  ],
+  "sample_probe": {
+    "ids": [
+      "item-11ba9aa",
+      "item-35fb2df",
+      "item-380071c",
+      "item-031ac0a",
+      "item-396020d",
+      "unknown"
+    ],
+    "now": 221
+  },
+  "schedule_policy": {
+    "first_delay": 7,
+    "max_delay": 26,
+    "total_tries": 5
+  }
+}

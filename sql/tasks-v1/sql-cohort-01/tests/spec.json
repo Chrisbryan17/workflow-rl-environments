@@ -1,0 +1,47 @@
+{
+  "columns": [
+    "account_id",
+    "first_day"
+  ],
+  "family": "cohort",
+  "files": [
+    {
+      "name": "input.db",
+      "row_counts": {
+        "account": 36,
+        "event": 158
+      },
+      "sha256": "bf7cb2634229c91b705e8973a5ef03bd18e871597f27f445bae8bc3df99e6650"
+    },
+    {
+      "name": "holdout-1.db",
+      "row_counts": {
+        "account": 36,
+        "event": 183
+      },
+      "sha256": "5c059c04058650c3a7eb18ab15f20ff53fbc2c18e790c41b21098bdf0bba8464"
+    },
+    {
+      "name": "holdout-2.db",
+      "row_counts": {
+        "account": 36,
+        "event": 194
+      },
+      "sha256": "72afaef0b81b7438813c2e9d7abf8454c025e87a88d5a6cf16284effb94cd465"
+    },
+    {
+      "name": "holdout-3.db",
+      "row_counts": {
+        "account": 36,
+        "event": 158
+      },
+      "sha256": "2d39c71416c3b1d661c314e9c84f378f56300c4cb4be428f3f6001e93b6201e1"
+    }
+  ],
+  "level": 0,
+  "params": {
+    "cutoff": 24,
+    "window": 4
+  },
+  "sort_keys": 1
+}

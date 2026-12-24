@@ -1,0 +1,124 @@
+{
+  "rows": {
+    "rec-3e19d4f": {
+      "date": "2025-09-12",
+      "grams": 50000,
+      "id": "rec-3e19d4f",
+      "note": null,
+      "region": "central",
+      "status": "closed"
+    },
+    "rec-47b05a4": {
+      "date": "2025-05-13",
+      "grams": 13000,
+      "id": "rec-47b05a4",
+      "note": "pending review",
+      "region": "west",
+      "status": "closed"
+    },
+    "rec-690c361": {
+      "date": "2025-01-28",
+      "grams": 58,
+      "id": "rec-690c361",
+      "note": null,
+      "region": "west",
+      "status": "closed"
+    },
+    "rec-8d0eabd": {
+      "date": "2025-04-05",
+      "grams": 68,
+      "id": "rec-8d0eabd",
+      "note": null,
+      "region": "west",
+      "status": "active"
+    },
+    "rec-9d0eed0": {
+      "date": "2025-10-12",
+      "grams": 56000,
+      "id": "rec-9d0eed0",
+      "note": "checked",
+      "region": "south",
+      "status": "active"
+    },
+    "rec-ad0b9bd": {
+      "date": "2025-09-28",
+      "grams": 52,
+      "id": "rec-ad0b9bd",
+      "note": "pending review",
+      "region": "west",
+      "status": "closed"
+    },
+    "rec-b538431": {
+      "date": "2025-05-23",
+      "grams": 63000,
+      "id": "rec-b538431",
+      "note": null,
+      "region": "central",
+      "status": "closed"
+    },
+    "rec-c241af0": {
+      "date": "2025-03-12",
+      "grams": 47000,
+      "id": "rec-c241af0",
+      "note": "checked",
+      "region": "south",
+      "status": "active"
+    },
+    "rec-d3c77d2": {
+      "date": "2025-11-26",
+      "grams": 72000,
+      "id": "rec-d3c77d2",
+      "note": null,
+      "region": "north",
+      "status": "closed"
+    },
+    "rec-d4eb1b6": {
+      "date": "2025-07-23",
+      "grams": 4000,
+      "id": "rec-d4eb1b6",
+      "note": null,
+      "region": "north",
+      "status": "hold"
+    },
+    "rec-d501ccb": {
+      "date": "2025-07-07",
+      "grams": 82,
+      "id": "rec-d501ccb",
+      "note": "pending review",
+      "region": "south",
+      "status": "hold"
+    },
+    "rec-df18359": {
+      "date": "2025-10-17",
+      "grams": 51,
+      "id": "rec-df18359",
+      "note": null,
+      "region": "north",
+      "status": "closed"
+    },
+    "rec-e19d294": {
+      "date": "2025-01-26",
+      "grams": 64,
+      "id": "rec-e19d294",
+      "note": null,
+      "region": "south",
+      "status": "hold"
+    },
+    "rec-e7297d2": {
+      "date": "2025-03-18",
+      "grams": 2,
+      "id": "rec-e7297d2",
+      "note": "checked",
+      "region": "south",
+      "status": "hold"
+    },
+    "rec-f54c116": {
+      "date": "2025-08-14",
+      "grams": 29,
+      "id": "rec-f54c116",
+      "note": "checked",
+      "region": "south",
+      "status": "hold"
+    }
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "erp": {
+    "difficulty": {
+      "easy": 20,
+      "hard": 20,
+      "medium": 20
+    },
+    "families": {
+      "inventory": 12,
+      "journal": 12,
+      "payments": 12,
+      "returns": 12,
+      "three_way": 12
+    },
+    "independent_sample_checks": [
+      {
+        "id": "erp-inventory-hard-01",
+        "mutation": 0,
+        "no_op": 0,
+        "oracle": 1
+      },
+      {
+        "id": "erp-journal-hard-01",
+        "mutation": 0,
+        "no_op": 0,
+        "oracle": 1
+      },
+      {
+        "id": "erp-payments-hard-01",
+        "mutation": 0,
+        "no_op": 0,
+        "oracle": 1
+      },
+      {
+        "id": "erp-returns-hard-01",
+        "mutation": 0,
+        "no_op": 0,
+        "oracle": 1
+      },
+      {
+        "id": "erp-three-way-hard-01",
+        "mutation": 0,
+        "no_op": 0,
+        "oracle": 1
+      }
+    ],
+    "input_unique": 60,
+    "tasks": 60,
+    "unique_seeds": 60
+  },
+  "sql": {
+    "difficulty": {
+      "easy": 24,
+      "hard": 18,
+      "medium": 18
+    },
+    "families": {
+      "asof": 10,
+      "cohort": 10,
+      "hierarchy": 10,
+      "orders": 10,
+      "reconcile": 10,
+      "weighted": 10
+    },
+    "independent_sample_checks": [
+      {
+        "id": "sql-asof-08",
+        "mutation": 0,
+        "no_op": 0,
+        "oracle": 1
+      },
+      {
+        "id": "sql-cohort-08",
+        "mutation": 0,
+        "no_op": 0,
+        "oracle": 1
+      },
+      {
+        "id": "sql-hierarchy-08",
+        "mutation": 0,
+        "no_op": 0,
+        "oracle": 1
+      },
+      {
+        "id": "sql-orders-08",
+        "mutation": 0,
+        "no_op": 0,
+        "oracle": 1
+      },
+      {
+        "id": "sql-reconcile-08",
+        "mutation": 0,
+        "no_op": 0,
+        "oracle": 1
+      },
+      {
+        "id": "sql-weighted-08",
+        "mutation": 0,
+        "no_op": 0,
+        "oracle": 1
+      }
+    ],
+    "input_unique": 60,
+    "tasks": 60,
+    "unique_seeds": 240
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "columns": [
+    "plan",
+    "cohort_week",
+    "customer_count",
+    "repeat_count",
+    "net_cents"
+  ],
+  "family": "cohort",
+  "files": [
+    {
+      "name": "input.db",
+      "row_counts": {
+        "account": 36,
+        "event": 161
+      },
+      "sha256": "f9025fc5cb0dd810e81faa0f02b0bf62fbb94ed365f809e3f82fd98be685cf42"
+    },
+    {
+      "name": "holdout-1.db",
+      "row_counts": {
+        "account": 36,
+        "event": 186
+      },
+      "sha256": "11b72774e21d60e252a1a010c78b3deb09bb8b27a73c6bc15e344de4759b1141"
+    },
+    {
+      "name": "holdout-2.db",
+      "row_counts": {
+        "account": 36,
+        "event": 159
+      },
+      "sha256": "cbac3255246b848292b453a95ee96280f8cc32c00d52caace6a6e414bdd8ce33"
+    },
+    {
+      "name": "holdout-3.db",
+      "row_counts": {
+        "account": 36,
+        "event": 144
+      },
+      "sha256": "6f442dff670779b300e1516ce93105f444fe8bdd7b905b9c66c45759d14e31ce"
+    }
+  ],
+  "level": 2,
+  "params": {
+    "cutoff": 40,
+    "window": 12
+  },
+  "sort_keys": 2
+}

@@ -1,0 +1,100 @@
+{
+  "rows": {
+    "rec-076226d": {
+      "date": "2025-07-24",
+      "grams": 70000,
+      "id": "rec-076226d",
+      "note": null,
+      "region": "south",
+      "status": "closed"
+    },
+    "rec-2776096": {
+      "date": "2025-10-25",
+      "grams": 30000,
+      "id": "rec-2776096",
+      "note": null,
+      "region": "west",
+      "status": "X"
+    },
+    "rec-3178327": {
+      "date": "2025-09-27",
+      "grams": 76,
+      "id": "rec-3178327",
+      "note": "pending review",
+      "region": "north",
+      "status": "active"
+    },
+    "rec-466ddef": {
+      "date": "2025-11-10",
+      "grams": 1000,
+      "id": "rec-466ddef",
+      "note": "checked",
+      "region": "south",
+      "status": "hold"
+    },
+    "rec-6a2f715": {
+      "date": "2025-06-12",
+      "grams": 90,
+      "id": "rec-6a2f715",
+      "note": "checked",
+      "region": "south",
+      "status": "closed"
+    },
+    "rec-6f4b078": {
+      "date": "2025-08-27",
+      "grams": 11000,
+      "id": "rec-6f4b078",
+      "note": null,
+      "region": "north",
+      "status": "hold"
+    },
+    "rec-9aeca3c": {
+      "date": "2025-05-06",
+      "grams": 85000,
+      "id": "rec-9aeca3c",
+      "note": null,
+      "region": "north",
+      "status": "A"
+    },
+    "rec-9ec51be": {
+      "date": "2025-06-04",
+      "grams": 67000,
+      "id": "rec-9ec51be",
+      "note": "checked",
+      "region": "south",
+      "status": "closed"
+    },
+    "rec-bf0c965": {
+      "date": "2025-02-19",
+      "grams": 35000,
+      "id": "rec-bf0c965",
+      "note": "pending review",
+      "region": "west",
+      "status": "hold"
+    },
+    "rec-d5deca2": {
+      "date": "2025-01-15",
+      "grams": 25,
+      "id": "rec-d5deca2",
+      "note": null,
+      "region": "west",
+      "status": "active"
+    },
+    "rec-e48cc74": {
+      "date": "2025-11-03",
+      "grams": 22000,
+      "id": "rec-e48cc74",
+      "note": "pending review",
+      "region": "south",
+      "status": "closed"
+    },
+    "rec-f165b36": {
+      "date": "2025-04-29",
+      "grams": 74,
+      "id": "rec-f165b36",
+      "note": null,
+      "region": "south",
+      "status": "hold"
+    }
+  }
+}

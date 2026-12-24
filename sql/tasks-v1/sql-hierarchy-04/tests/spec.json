@@ -1,0 +1,48 @@
+{
+  "columns": [
+    "id",
+    "spent_cents"
+  ],
+  "family": "hierarchy",
+  "files": [
+    {
+      "name": "input.db",
+      "row_counts": {
+        "entry": 145,
+        "team": 30
+      },
+      "sha256": "836b48fe60989d191dd83754310ce3fc9f639bf4f8c5c0e4ea71d21f5ef841e3"
+    },
+    {
+      "name": "holdout-1.db",
+      "row_counts": {
+        "entry": 145,
+        "team": 30
+      },
+      "sha256": "8370731017b5ca653071893e63ad6dee1f8b247c8518ec472d7e7e07cde3ef91"
+    },
+    {
+      "name": "holdout-2.db",
+      "row_counts": {
+        "entry": 145,
+        "team": 30
+      },
+      "sha256": "66e6e3508e71f7e78b47b3b176cee3ce68549a4da47115c8689d694ae592d69b"
+    },
+    {
+      "name": "holdout-3.db",
+      "row_counts": {
+        "entry": 145,
+        "team": 30
+      },
+      "sha256": "7e6270850bf036f89d271be44e0cee2fece06a0f9e7cbcb15fe814bafddb8d51"
+    }
+  ],
+  "level": 0,
+  "params": {
+    "cutoff": 30,
+    "root": "T01",
+    "threshold": 130
+  },
+  "sort_keys": 1
+}

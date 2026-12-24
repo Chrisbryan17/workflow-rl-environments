@@ -1,0 +1,17 @@
+{
+  "cached_image_id": "sha256:2333bd330d12de02514770b3585cad313644316047cdee24a7acfdece6de6efb",
+  "cap_drop": "ALL",
+  "cpu_limit": 1,
+  "fresh_verifier_pristine_db": true,
+  "full_harbor_cli_run": false,
+  "memory_mib": 512,
+  "negative_reward": 0,
+  "network": "none",
+  "note": "Exact local base runtime with bind-mounted Dockerfile payload; independent containers, not Harbor CLI or image build.",
+  "pids_limit": 128,
+  "positive_reward": 1,
+  "read_only_root": true,
+  "runtime_direct": true,
+  "solver_private_tests_absent": true,
+  "task": "sql-cohort-10"
+}

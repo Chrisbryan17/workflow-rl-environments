@@ -1,0 +1,64 @@
+{
+  "jobs": {
+    "q-65ff6c9": {
+      "kind": "image",
+      "last_seq": 20,
+      "starts": 1,
+      "status": "done"
+    },
+    "q-6cbe634": {
+      "kind": "billing",
+      "last_seq": 9,
+      "starts": 2,
+      "status": "failed"
+    },
+    "q-6ea207b": {
+      "kind": "billing",
+      "last_seq": 10,
+      "starts": 0,
+      "status": "cancelled"
+    },
+    "q-8c82f5d": {
+      "kind": "image",
+      "last_seq": 26,
+      "starts": 1,
+      "status": "failed"
+    },
+    "q-94fed19": {
+      "kind": "image",
+      "last_seq": 0,
+      "starts": 0,
+      "status": "pending"
+    },
+    "q-a15594e": {
+      "kind": "image",
+      "last_seq": 17,
+      "starts": 2,
+      "status": "done"
+    },
+    "q-b8031fa": {
+      "kind": "billing",
+      "last_seq": 23,
+      "starts": 2,
+      "status": "running"
+    },
+    "q-dbe0e3f": {
+      "kind": "billing",
+      "last_seq": 0,
+      "starts": 0,
+      "status": "pending"
+    },
+    "q-ef96614": {
+      "kind": "billing",
+      "last_seq": 6,
+      "starts": 3,
+      "status": "running"
+    },
+    "q-f52a76b": {
+      "kind": "image",
+      "last_seq": 28,
+      "starts": 0,
+      "status": "cancelled"
+    }
+  }
+}

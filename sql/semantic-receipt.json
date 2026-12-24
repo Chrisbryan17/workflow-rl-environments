@@ -1,0 +1,781 @@
+{
+  "counts": {
+    "primary_panel_differences": 240,
+    "primary_rejected": 60,
+    "secondary_panel_differences": 139,
+    "secondary_rejected": 38,
+    "secondary_tested": 38
+  },
+  "details": [
+    {
+      "primary_changed_panels": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "secondary_changed_panels": [
+        false,
+        true,
+        false,
+        true
+      ],
+      "task": "sql-asof-01"
+    },
+    {
+      "primary_changed_panels": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "secondary_changed_panels": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "task": "sql-asof-02"
+    },
+    {
+      "primary_changed_panels": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "secondary_changed_panels": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "task": "sql-asof-03"
+    },
+    {
+      "primary_changed_panels": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "secondary_changed_panels": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "task": "sql-asof-04"
+    },
+    {
+      "primary_changed_panels": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "secondary_changed_panels": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "task": "sql-asof-05"
+    },
+    {
+      "primary_changed_panels": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "secondary_changed_panels": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "task": "sql-asof-06"
+    },
+    {
+      "primary_changed_panels": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "secondary_changed_panels": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "task": "sql-asof-07"
+    },
+    {
+      "primary_changed_panels": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "secondary_changed_panels": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "task": "sql-asof-08"
+    },
+    {
+      "primary_changed_panels": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "secondary_changed_panels": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "task": "sql-asof-09"
+    },
+    {
+      "primary_changed_panels": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "secondary_changed_panels": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "task": "sql-asof-10"
+    },
+    {
+      "primary_changed_panels": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "task": "sql-cohort-01"
+    },
+    {
+      "primary_changed_panels": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "task": "sql-cohort-02"
+    },
+    {
+      "primary_changed_panels": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "task": "sql-cohort-03"
+    },
+    {
+      "primary_changed_panels": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "task": "sql-cohort-04"
+    },
+    {
+      "primary_changed_panels": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "secondary_changed_panels": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "task": "sql-cohort-05"
+    },
+    {
+      "primary_changed_panels": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "secondary_changed_panels": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "task": "sql-cohort-06"
+    },
+    {
+      "primary_changed_panels": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "secondary_changed_panels": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "task": "sql-cohort-07"
+    },
+    {
+      "primary_changed_panels": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "secondary_changed_panels": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "task": "sql-cohort-08"
+    },
+    {
+      "primary_changed_panels": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "secondary_changed_panels": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "task": "sql-cohort-09"
+    },
+    {
+      "primary_changed_panels": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "secondary_changed_panels": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "task": "sql-cohort-10"
+    },
+    {
+      "primary_changed_panels": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "task": "sql-hierarchy-01"
+    },
+    {
+      "primary_changed_panels": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "task": "sql-hierarchy-02"
+    },
+    {
+      "primary_changed_panels": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "task": "sql-hierarchy-03"
+    },
+    {
+      "primary_changed_panels": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "task": "sql-hierarchy-04"
+    },
+    {
+      "primary_changed_panels": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "secondary_changed_panels": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "task": "sql-hierarchy-05"
+    },
+    {
+      "primary_changed_panels": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "secondary_changed_panels": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "task": "sql-hierarchy-06"
+    },
+    {
+      "primary_changed_panels": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "secondary_changed_panels": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "task": "sql-hierarchy-07"
+    },
+    {
+      "primary_changed_panels": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "secondary_changed_panels": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "task": "sql-hierarchy-08"
+    },
+    {
+      "primary_changed_panels": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "secondary_changed_panels": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "task": "sql-hierarchy-09"
+    },
+    {
+      "primary_changed_panels": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "secondary_changed_panels": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "task": "sql-hierarchy-10"
+    },
+    {
+      "primary_changed_panels": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "secondary_changed_panels": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "task": "sql-orders-01"
+    },
+    {
+      "primary_changed_panels": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "secondary_changed_panels": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "task": "sql-orders-02"
+    },
+    {
+      "primary_changed_panels": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "secondary_changed_panels": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "task": "sql-orders-03"
+    },
+    {
+      "primary_changed_panels": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "secondary_changed_panels": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "task": "sql-orders-04"
+    },
+    {
+      "primary_changed_panels": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "secondary_changed_panels": [
+        false,
+        true,
+        true,
+        true
+      ],
+      "task": "sql-orders-05"
+    },
+    {
+      "primary_changed_panels": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "secondary_changed_panels": [
+        true,
+        false,
+        false,
+        true
+      ],
+      "task": "sql-orders-06"
+    },
+    {
+      "primary_changed_panels": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "secondary_changed_panels": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "task": "sql-orders-07"
+    },
+    {
+      "primary_changed_panels": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "secondary_changed_panels": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "task": "sql-orders-08"
+    },
+    {
+      "primary_changed_panels": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "secondary_changed_panels": [
+        true,
+        false,
+        false,
+        true
+      ],
+      "task": "sql-orders-09"
+    },
+    {
+      "primary_changed_panels": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "secondary_changed_panels": [
+        false,
+        true,
+        false,
+        true
+      ],
+      "task": "sql-orders-10"
+    },
+    {
+      "primary_changed_panels": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "task": "sql-reconcile-01"
+    },
+    {
+      "primary_changed_panels": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "task": "sql-reconcile-02"
+    },
+    {
+      "primary_changed_panels": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "task": "sql-reconcile-03"
+    },
+    {
+      "primary_changed_panels": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "task": "sql-reconcile-04"
+    },
+    {
+      "primary_changed_panels": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "task": "sql-reconcile-05"
+    },
+    {
+      "primary_changed_panels": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "task": "sql-reconcile-06"
+    },
+    {
+      "primary_changed_panels": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "task": "sql-reconcile-07"
+    },
+    {
+      "primary_changed_panels": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "secondary_changed_panels": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "task": "sql-reconcile-08"
+    },
+    {
+      "primary_changed_panels": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "secondary_changed_panels": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "task": "sql-reconcile-09"
+    },
+    {
+      "primary_changed_panels": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "secondary_changed_panels": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "task": "sql-reconcile-10"
+    },
+    {
+      "primary_changed_panels": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "task": "sql-weighted-01"
+    },
+    {
+      "primary_changed_panels": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "task": "sql-weighted-02"
+    },
+    {
+      "primary_changed_panels": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "task": "sql-weighted-03"
+    },
+    {
+      "primary_changed_panels": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "task": "sql-weighted-04"
+    },
+    {
+      "primary_changed_panels": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "task": "sql-weighted-05"
+    },
+    {
+      "primary_changed_panels": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "task": "sql-weighted-06"
+    },
+    {
+      "primary_changed_panels": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "task": "sql-weighted-07"
+    },
+    {
+      "primary_changed_panels": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "secondary_changed_panels": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "task": "sql-weighted-08"
+    },
+    {
+      "primary_changed_panels": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "secondary_changed_panels": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "task": "sql-weighted-09"
+    },
+    {
+      "primary_changed_panels": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "secondary_changed_panels": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "task": "sql-weighted-10"
+    }
+  ],
+  "notes": "Each mutant remains valid SQL and retains output aliases; rejection requires actual result mismatch against independent oracle. Secondary tie or edge mutant may legitimately survive sparse fixtures, and is not claimed as universal.",
+  "ok": true
+}

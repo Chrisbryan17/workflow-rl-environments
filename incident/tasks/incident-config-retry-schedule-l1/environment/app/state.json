@@ -1,0 +1,25 @@
+{
+  "policy": {
+    "attempt_limit": 4,
+    "base_delay_ms": 3000,
+    "batch_limit": 26,
+    "deadline_ms": 9000,
+    "delay_cap_ms": 34000,
+    "features": [
+      "catalog",
+      "ingest",
+      "reconcile"
+    ],
+    "regions": [
+      "central",
+      "north",
+      "south"
+    ],
+    "retry_status": [
+      425,
+      500,
+      504
+    ],
+    "workers": 3
+  }
+}

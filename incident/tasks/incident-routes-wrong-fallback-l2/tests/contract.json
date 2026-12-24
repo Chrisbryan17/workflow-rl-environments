@@ -1,0 +1,643 @@
+{
+  "immutable": {
+    "NOTICE.md": "2948d0d44311e503753a01ffcd55d02aa1148e1b7f05f775159f889fec655ea2",
+    "engine.py": "543aff12f6b097b67ddfbd2bbb17e75f2737e53b0d3306bfd1126ad4d3cac3c7",
+    "world.json": "f7c42300e196bfd60b0c02857ece6ca4d6f8454ecbe4b3d1cd167793a9bcaddc"
+  },
+  "probes": [
+    [
+      {
+        "route": "/tenant-6d51/work-0",
+        "unavailable": [
+          "svc-f82315",
+          "svc-4f220c",
+          "svc-10b655"
+        ]
+      },
+      {
+        "healthy_services": [
+          "svc-034728",
+          "svc-19a89a",
+          "svc-5918da",
+          "svc-778320",
+          "svc-7fd694",
+          "svc-b2404d",
+          "svc-bb327e"
+        ],
+        "service": "svc-7fd694",
+        "status": "ok"
+      }
+    ],
+    [
+      {
+        "route": "/tenant-6d51/work-0",
+        "unavailable": [
+          "svc-7fd694"
+        ]
+      },
+      {
+        "healthy_services": [
+          "svc-034728",
+          "svc-19a89a",
+          "svc-f82315"
+        ],
+        "service": "svc-19a89a",
+        "status": "ok"
+      }
+    ],
+    [
+      {
+        "route": "/tenant-6d51/work-0",
+        "unavailable": [
+          "svc-778320",
+          "svc-4f220c",
+          "svc-f82315"
+        ]
+      },
+      {
+        "healthy_services": [
+          "svc-034728",
+          "svc-19a89a",
+          "svc-7fd694",
+          "svc-b2404d"
+        ],
+        "service": "svc-7fd694",
+        "status": "ok"
+      }
+    ],
+    [
+      {
+        "route": "/tenant-e203/work-1",
+        "unavailable": [
+          "svc-4f220c",
+          "svc-5918da"
+        ]
+      },
+      {
+        "healthy_services": [
+          "svc-034728",
+          "svc-19a89a",
+          "svc-778320",
+          "svc-7fd694",
+          "svc-b2404d",
+          "svc-f82315"
+        ],
+        "service": "svc-778320",
+        "status": "ok"
+      }
+    ],
+    [
+      {
+        "route": "/tenant-7971/work-5",
+        "unavailable": [
+          "svc-034728"
+        ]
+      },
+      {
+        "healthy_services": [
+          "svc-19a89a",
+          "svc-f82315"
+        ],
+        "service": null,
+        "status": "unavailable"
+      }
+    ],
+    [
+      {
+        "route": "/tenant-6d51/work-0",
+        "unavailable": [
+          "svc-19a89a",
+          "svc-5918da"
+        ]
+      },
+      {
+        "healthy_services": [
+          "svc-034728",
+          "svc-7fd694",
+          "svc-b2404d",
+          "svc-f82315"
+        ],
+        "service": "svc-7fd694",
+        "status": "ok"
+      }
+    ],
+    [
+      {
+        "route": "/tenant-0c22/work-4",
+        "unavailable": [
+          "svc-bb327e",
+          "svc-5918da",
+          "svc-034728"
+        ]
+      },
+      {
+        "healthy_services": [
+          "svc-19a89a",
+          "svc-f82315"
+        ],
+        "service": "svc-f82315",
+        "status": "ok"
+      }
+    ],
+    [
+      {
+        "route": "/unknown",
+        "unavailable": [
+          "svc-7fd694",
+          "svc-4f220c",
+          "svc-5918da"
+        ]
+      },
+      {
+        "healthy_services": [
+          "svc-034728",
+          "svc-19a89a",
+          "svc-f82315"
+        ],
+        "service": null,
+        "status": "unavailable"
+      }
+    ],
+    [
+      {
+        "route": "/tenant-6d51/work-0",
+        "unavailable": []
+      },
+      {
+        "healthy_services": [
+          "svc-034728",
+          "svc-10b655",
+          "svc-19a89a",
+          "svc-4f220c",
+          "svc-5918da",
+          "svc-778320",
+          "svc-7fd694",
+          "svc-b2404d",
+          "svc-bb327e",
+          "svc-f82315"
+        ],
+        "service": "svc-7fd694",
+        "status": "ok"
+      }
+    ],
+    [
+      {
+        "route": "/tenant-e203/work-1",
+        "unavailable": []
+      },
+      {
+        "healthy_services": [
+          "svc-034728",
+          "svc-10b655",
+          "svc-19a89a",
+          "svc-4f220c",
+          "svc-5918da",
+          "svc-778320",
+          "svc-7fd694",
+          "svc-b2404d",
+          "svc-bb327e",
+          "svc-f82315"
+        ],
+        "service": "svc-778320",
+        "status": "ok"
+      }
+    ],
+    [
+      {
+        "route": "/tenant-e203/work-1",
+        "unavailable": [
+          "svc-778320"
+        ]
+      },
+      {
+        "healthy_services": [
+          "svc-034728",
+          "svc-19a89a",
+          "svc-7fd694",
+          "svc-b2404d",
+          "svc-f82315"
+        ],
+        "service": "svc-f82315",
+        "status": "ok"
+      }
+    ],
+    [
+      {
+        "route": "/tenant-5ac4/work-2",
+        "unavailable": []
+      },
+      {
+        "healthy_services": [
+          "svc-034728",
+          "svc-10b655",
+          "svc-19a89a",
+          "svc-4f220c",
+          "svc-5918da",
+          "svc-778320",
+          "svc-7fd694",
+          "svc-b2404d",
+          "svc-bb327e",
+          "svc-f82315"
+        ],
+        "service": "svc-4f220c",
+        "status": "ok"
+      }
+    ],
+    [
+      {
+        "route": "/tenant-5ac4/work-2",
+        "unavailable": [
+          "svc-4f220c"
+        ]
+      },
+      {
+        "healthy_services": [
+          "svc-034728",
+          "svc-19a89a",
+          "svc-5918da",
+          "svc-778320",
+          "svc-7fd694",
+          "svc-b2404d",
+          "svc-bb327e",
+          "svc-f82315"
+        ],
+        "service": "svc-034728",
+        "status": "ok"
+      }
+    ],
+    [
+      {
+        "route": "/tenant-a08f/work-3",
+        "unavailable": []
+      },
+      {
+        "healthy_services": [
+          "svc-034728",
+          "svc-10b655",
+          "svc-19a89a",
+          "svc-4f220c",
+          "svc-5918da",
+          "svc-778320",
+          "svc-7fd694",
+          "svc-b2404d",
+          "svc-bb327e",
+          "svc-f82315"
+        ],
+        "service": "svc-7fd694",
+        "status": "ok"
+      }
+    ],
+    [
+      {
+        "route": "/tenant-a08f/work-3",
+        "unavailable": [
+          "svc-7fd694"
+        ]
+      },
+      {
+        "healthy_services": [
+          "svc-034728",
+          "svc-19a89a",
+          "svc-f82315"
+        ],
+        "service": "svc-19a89a",
+        "status": "ok"
+      }
+    ],
+    [
+      {
+        "route": "/tenant-0c22/work-4",
+        "unavailable": []
+      },
+      {
+        "healthy_services": [
+          "svc-034728",
+          "svc-10b655",
+          "svc-19a89a",
+          "svc-4f220c",
+          "svc-5918da",
+          "svc-778320",
+          "svc-7fd694",
+          "svc-b2404d",
+          "svc-bb327e",
+          "svc-f82315"
+        ],
+        "service": "svc-778320",
+        "status": "ok"
+      }
+    ],
+    [
+      {
+        "route": "/tenant-0c22/work-4",
+        "unavailable": [
+          "svc-778320"
+        ]
+      },
+      {
+        "healthy_services": [
+          "svc-034728",
+          "svc-19a89a",
+          "svc-7fd694",
+          "svc-b2404d",
+          "svc-f82315"
+        ],
+        "service": "svc-f82315",
+        "status": "ok"
+      }
+    ],
+    [
+      {
+        "route": "/tenant-7971/work-5",
+        "unavailable": []
+      },
+      {
+        "healthy_services": [
+          "svc-034728",
+          "svc-10b655",
+          "svc-19a89a",
+          "svc-4f220c",
+          "svc-5918da",
+          "svc-778320",
+          "svc-7fd694",
+          "svc-b2404d",
+          "svc-bb327e",
+          "svc-f82315"
+        ],
+        "service": "svc-4f220c",
+        "status": "ok"
+      }
+    ],
+    [
+      {
+        "route": "/tenant-7971/work-5",
+        "unavailable": [
+          "svc-4f220c"
+        ]
+      },
+      {
+        "healthy_services": [
+          "svc-034728",
+          "svc-19a89a",
+          "svc-5918da",
+          "svc-778320",
+          "svc-7fd694",
+          "svc-b2404d",
+          "svc-bb327e",
+          "svc-f82315"
+        ],
+        "service": "svc-034728",
+        "status": "ok"
+      }
+    ],
+    [
+      {
+        "route": "/tenant-6d51/work-0",
+        "unavailable": [
+          "svc-034728"
+        ]
+      },
+      {
+        "healthy_services": [
+          "svc-19a89a",
+          "svc-f82315"
+        ],
+        "service": "svc-19a89a",
+        "status": "ok"
+      }
+    ],
+    [
+      {
+        "route": "/tenant-6d51/work-0",
+        "unavailable": [
+          "svc-19a89a"
+        ]
+      },
+      {
+        "healthy_services": [
+          "svc-034728",
+          "svc-7fd694",
+          "svc-b2404d",
+          "svc-f82315"
+        ],
+        "service": "svc-7fd694",
+        "status": "ok"
+      }
+    ],
+    [
+      {
+        "route": "/tenant-6d51/work-0",
+        "unavailable": [
+          "svc-f82315"
+        ]
+      },
+      {
+        "healthy_services": [
+          "svc-034728",
+          "svc-10b655",
+          "svc-19a89a",
+          "svc-4f220c",
+          "svc-5918da",
+          "svc-778320",
+          "svc-7fd694",
+          "svc-b2404d",
+          "svc-bb327e"
+        ],
+        "service": "svc-7fd694",
+        "status": "ok"
+      }
+    ],
+    [
+      {
+        "route": "/tenant-6d51/work-0",
+        "unavailable": [
+          "svc-778320"
+        ]
+      },
+      {
+        "healthy_services": [
+          "svc-034728",
+          "svc-19a89a",
+          "svc-7fd694",
+          "svc-b2404d",
+          "svc-f82315"
+        ],
+        "service": "svc-7fd694",
+        "status": "ok"
+      }
+    ],
+    [
+      {
+        "route": "/tenant-6d51/work-0",
+        "unavailable": [
+          "svc-4f220c"
+        ]
+      },
+      {
+        "healthy_services": [
+          "svc-034728",
+          "svc-19a89a",
+          "svc-5918da",
+          "svc-778320",
+          "svc-7fd694",
+          "svc-b2404d",
+          "svc-bb327e",
+          "svc-f82315"
+        ],
+        "service": "svc-7fd694",
+        "status": "ok"
+      }
+    ],
+    [
+      {
+        "route": "/tenant-6d51/work-0",
+        "unavailable": [
+          "svc-5918da"
+        ]
+      },
+      {
+        "healthy_services": [
+          "svc-034728",
+          "svc-10b655",
+          "svc-19a89a",
+          "svc-4f220c",
+          "svc-778320",
+          "svc-7fd694",
+          "svc-b2404d",
+          "svc-f82315"
+        ],
+        "service": "svc-7fd694",
+        "status": "ok"
+      }
+    ],
+    [
+      {
+        "route": "/tenant-6d51/work-0",
+        "unavailable": [
+          "svc-b2404d"
+        ]
+      },
+      {
+        "healthy_services": [
+          "svc-034728",
+          "svc-10b655",
+          "svc-19a89a",
+          "svc-4f220c",
+          "svc-5918da",
+          "svc-778320",
+          "svc-7fd694",
+          "svc-f82315"
+        ],
+        "service": "svc-7fd694",
+        "status": "ok"
+      }
+    ],
+    [
+      {
+        "route": "/tenant-6d51/work-0",
+        "unavailable": [
+          "svc-bb327e"
+        ]
+      },
+      {
+        "healthy_services": [
+          "svc-034728",
+          "svc-10b655",
+          "svc-19a89a",
+          "svc-4f220c",
+          "svc-5918da",
+          "svc-778320",
+          "svc-7fd694",
+          "svc-b2404d",
+          "svc-f82315"
+        ],
+        "service": "svc-7fd694",
+        "status": "ok"
+      }
+    ],
+    [
+      {
+        "route": "/tenant-6d51/work-0",
+        "unavailable": [
+          "svc-10b655"
+        ]
+      },
+      {
+        "healthy_services": [
+          "svc-034728",
+          "svc-19a89a",
+          "svc-4f220c",
+          "svc-5918da",
+          "svc-778320",
+          "svc-7fd694",
+          "svc-b2404d",
+          "svc-bb327e",
+          "svc-f82315"
+        ],
+        "service": "svc-7fd694",
+        "status": "ok"
+      }
+    ]
+  ],
+  "state": {
+    "routes": {
+      "/tenant-0c22/work-4": [
+        "svc-778320",
+        "svc-f82315"
+      ],
+      "/tenant-5ac4/work-2": [
+        "svc-4f220c",
+        "svc-034728"
+      ],
+      "/tenant-6d51/work-0": [
+        "svc-7fd694",
+        "svc-19a89a"
+      ],
+      "/tenant-7971/work-5": [
+        "svc-4f220c",
+        "svc-034728"
+      ],
+      "/tenant-a08f/work-3": [
+        "svc-7fd694",
+        "svc-19a89a"
+      ],
+      "/tenant-e203/work-1": [
+        "svc-778320",
+        "svc-f82315"
+      ]
+    },
+    "services": {
+      "svc-034728": [],
+      "svc-10b655": [
+        "svc-034728",
+        "svc-19a89a",
+        "svc-4f220c"
+      ],
+      "svc-19a89a": [],
+      "svc-4f220c": [
+        "svc-19a89a",
+        "svc-778320",
+        "svc-7fd694"
+      ],
+      "svc-5918da": [
+        "svc-778320"
+      ],
+      "svc-778320": [
+        "svc-034728",
+        "svc-19a89a",
+        "svc-7fd694"
+      ],
+      "svc-7fd694": [
+        "svc-034728"
+      ],
+      "svc-b2404d": [
+        "svc-034728",
+        "svc-7fd694"
+      ],
+      "svc-bb327e": [
+        "svc-5918da",
+        "svc-b2404d"
+      ],
+      "svc-f82315": []
+    }
+  }
+}

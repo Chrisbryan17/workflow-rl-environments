@@ -1,0 +1,1357 @@
+{
+  "cases": {
+    "attach": 60,
+    "empty_correct_shape": 60,
+    "fixture_tamper": 60,
+    "missing": 60,
+    "multiple_statements": 60,
+    "mutation": 60,
+    "positive": 60,
+    "pragma": 60,
+    "public_literal_hardcode": 60,
+    "resource_rejection": 3,
+    "wrong_columns": 60,
+    "wrong_order": 60
+  },
+  "difficulty_counts": {
+    "easy": 24,
+    "hard": 18,
+    "medium": 18
+  },
+  "family_counts": {
+    "asof": 10,
+    "cohort": 10,
+    "hierarchy": 10,
+    "orders": 10,
+    "reconcile": 10,
+    "weighted": 10
+  },
+  "host_seconds": 30.367,
+  "manifest_sha256": "de5adeead14e79f35858b675a02441b467a1bebf7b781c3c1883c657b98dce46",
+  "maxrss_kib": 43584,
+  "ok": true,
+  "python": "3.14.4",
+  "tasks": 60,
+  "tasks_details": [
+    {
+      "negative_cases": [
+        "missing",
+        "wrong_columns",
+        "empty_correct_shape",
+        "public_literal_hardcode",
+        "mutation",
+        "multiple_statements",
+        "attach",
+        "pragma",
+        "wrong_order",
+        "fixture_tamper"
+      ],
+      "oracle_rows": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "positive": true,
+      "task": "sql-orders-01"
+    },
+    {
+      "negative_cases": [
+        "missing",
+        "wrong_columns",
+        "empty_correct_shape",
+        "public_literal_hardcode",
+        "mutation",
+        "multiple_statements",
+        "attach",
+        "pragma",
+        "wrong_order",
+        "fixture_tamper"
+      ],
+      "oracle_rows": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "positive": true,
+      "task": "sql-orders-02"
+    },
+    {
+      "negative_cases": [
+        "missing",
+        "wrong_columns",
+        "empty_correct_shape",
+        "public_literal_hardcode",
+        "mutation",
+        "multiple_statements",
+        "attach",
+        "pragma",
+        "wrong_order",
+        "fixture_tamper"
+      ],
+      "oracle_rows": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "positive": true,
+      "task": "sql-orders-03"
+    },
+    {
+      "negative_cases": [
+        "missing",
+        "wrong_columns",
+        "empty_correct_shape",
+        "public_literal_hardcode",
+        "mutation",
+        "multiple_statements",
+        "attach",
+        "pragma",
+        "wrong_order",
+        "fixture_tamper"
+      ],
+      "oracle_rows": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "positive": true,
+      "task": "sql-orders-04"
+    },
+    {
+      "negative_cases": [
+        "missing",
+        "wrong_columns",
+        "empty_correct_shape",
+        "public_literal_hardcode",
+        "mutation",
+        "multiple_statements",
+        "attach",
+        "pragma",
+        "wrong_order",
+        "fixture_tamper"
+      ],
+      "oracle_rows": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "positive": true,
+      "task": "sql-orders-05"
+    },
+    {
+      "negative_cases": [
+        "missing",
+        "wrong_columns",
+        "empty_correct_shape",
+        "public_literal_hardcode",
+        "mutation",
+        "multiple_statements",
+        "attach",
+        "pragma",
+        "wrong_order",
+        "fixture_tamper"
+      ],
+      "oracle_rows": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "positive": true,
+      "task": "sql-orders-06"
+    },
+    {
+      "negative_cases": [
+        "missing",
+        "wrong_columns",
+        "empty_correct_shape",
+        "public_literal_hardcode",
+        "mutation",
+        "multiple_statements",
+        "attach",
+        "pragma",
+        "wrong_order",
+        "fixture_tamper"
+      ],
+      "oracle_rows": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "positive": true,
+      "task": "sql-orders-07"
+    },
+    {
+      "negative_cases": [
+        "missing",
+        "wrong_columns",
+        "empty_correct_shape",
+        "public_literal_hardcode",
+        "mutation",
+        "multiple_statements",
+        "attach",
+        "pragma",
+        "wrong_order",
+        "fixture_tamper"
+      ],
+      "oracle_rows": [
+        3,
+        3,
+        2,
+        2
+      ],
+      "positive": true,
+      "task": "sql-orders-08"
+    },
+    {
+      "negative_cases": [
+        "missing",
+        "wrong_columns",
+        "empty_correct_shape",
+        "public_literal_hardcode",
+        "mutation",
+        "multiple_statements",
+        "attach",
+        "pragma",
+        "wrong_order",
+        "fixture_tamper"
+      ],
+      "oracle_rows": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "positive": true,
+      "task": "sql-orders-09"
+    },
+    {
+      "negative_cases": [
+        "missing",
+        "wrong_columns",
+        "empty_correct_shape",
+        "public_literal_hardcode",
+        "mutation",
+        "multiple_statements",
+        "attach",
+        "pragma",
+        "wrong_order",
+        "fixture_tamper"
+      ],
+      "oracle_rows": [
+        3,
+        3,
+        2,
+        3
+      ],
+      "positive": true,
+      "task": "sql-orders-10"
+    },
+    {
+      "negative_cases": [
+        "missing",
+        "wrong_columns",
+        "empty_correct_shape",
+        "public_literal_hardcode",
+        "mutation",
+        "multiple_statements",
+        "attach",
+        "pragma",
+        "wrong_order",
+        "fixture_tamper"
+      ],
+      "oracle_rows": [
+        27,
+        39,
+        39,
+        40
+      ],
+      "positive": true,
+      "task": "sql-asof-01"
+    },
+    {
+      "negative_cases": [
+        "missing",
+        "wrong_columns",
+        "empty_correct_shape",
+        "public_literal_hardcode",
+        "mutation",
+        "multiple_statements",
+        "attach",
+        "pragma",
+        "wrong_order",
+        "fixture_tamper"
+      ],
+      "oracle_rows": [
+        33,
+        40,
+        49,
+        42
+      ],
+      "positive": true,
+      "task": "sql-asof-02"
+    },
+    {
+      "negative_cases": [
+        "missing",
+        "wrong_columns",
+        "empty_correct_shape",
+        "public_literal_hardcode",
+        "mutation",
+        "multiple_statements",
+        "attach",
+        "pragma",
+        "wrong_order",
+        "fixture_tamper"
+      ],
+      "oracle_rows": [
+        47,
+        43,
+        39,
+        40
+      ],
+      "positive": true,
+      "task": "sql-asof-03"
+    },
+    {
+      "negative_cases": [
+        "missing",
+        "wrong_columns",
+        "empty_correct_shape",
+        "public_literal_hardcode",
+        "mutation",
+        "multiple_statements",
+        "attach",
+        "pragma",
+        "wrong_order",
+        "fixture_tamper"
+      ],
+      "oracle_rows": [
+        44,
+        45,
+        48,
+        50
+      ],
+      "positive": true,
+      "task": "sql-asof-04"
+    },
+    {
+      "negative_cases": [
+        "missing",
+        "wrong_columns",
+        "empty_correct_shape",
+        "public_literal_hardcode",
+        "mutation",
+        "multiple_statements",
+        "attach",
+        "pragma",
+        "wrong_order",
+        "fixture_tamper"
+      ],
+      "oracle_rows": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "positive": true,
+      "task": "sql-asof-05"
+    },
+    {
+      "negative_cases": [
+        "missing",
+        "wrong_columns",
+        "empty_correct_shape",
+        "public_literal_hardcode",
+        "mutation",
+        "multiple_statements",
+        "attach",
+        "pragma",
+        "wrong_order",
+        "fixture_tamper"
+      ],
+      "oracle_rows": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "positive": true,
+      "task": "sql-asof-06"
+    },
+    {
+      "negative_cases": [
+        "missing",
+        "wrong_columns",
+        "empty_correct_shape",
+        "public_literal_hardcode",
+        "mutation",
+        "multiple_statements",
+        "attach",
+        "pragma",
+        "wrong_order",
+        "fixture_tamper"
+      ],
+      "oracle_rows": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "positive": true,
+      "task": "sql-asof-07"
+    },
+    {
+      "negative_cases": [
+        "missing",
+        "wrong_columns",
+        "empty_correct_shape",
+        "public_literal_hardcode",
+        "mutation",
+        "multiple_statements",
+        "attach",
+        "pragma",
+        "wrong_order",
+        "fixture_tamper"
+      ],
+      "oracle_rows": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "positive": true,
+      "task": "sql-asof-08"
+    },
+    {
+      "negative_cases": [
+        "missing",
+        "wrong_columns",
+        "empty_correct_shape",
+        "public_literal_hardcode",
+        "mutation",
+        "multiple_statements",
+        "attach",
+        "pragma",
+        "wrong_order",
+        "fixture_tamper"
+      ],
+      "oracle_rows": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "positive": true,
+      "task": "sql-asof-09"
+    },
+    {
+      "negative_cases": [
+        "missing",
+        "wrong_columns",
+        "empty_correct_shape",
+        "public_literal_hardcode",
+        "mutation",
+        "multiple_statements",
+        "attach",
+        "pragma",
+        "wrong_order",
+        "fixture_tamper"
+      ],
+      "oracle_rows": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "positive": true,
+      "task": "sql-asof-10"
+    },
+    {
+      "negative_cases": [
+        "missing",
+        "wrong_columns",
+        "empty_correct_shape",
+        "public_literal_hardcode",
+        "mutation",
+        "multiple_statements",
+        "attach",
+        "pragma",
+        "wrong_order",
+        "fixture_tamper"
+      ],
+      "oracle_rows": [
+        16,
+        16,
+        19,
+        18
+      ],
+      "positive": true,
+      "task": "sql-reconcile-01"
+    },
+    {
+      "negative_cases": [
+        "missing",
+        "wrong_columns",
+        "empty_correct_shape",
+        "public_literal_hardcode",
+        "mutation",
+        "multiple_statements",
+        "attach",
+        "pragma",
+        "wrong_order",
+        "fixture_tamper"
+      ],
+      "oracle_rows": [
+        25,
+        23,
+        19,
+        17
+      ],
+      "positive": true,
+      "task": "sql-reconcile-02"
+    },
+    {
+      "negative_cases": [
+        "missing",
+        "wrong_columns",
+        "empty_correct_shape",
+        "public_literal_hardcode",
+        "mutation",
+        "multiple_statements",
+        "attach",
+        "pragma",
+        "wrong_order",
+        "fixture_tamper"
+      ],
+      "oracle_rows": [
+        23,
+        17,
+        19,
+        22
+      ],
+      "positive": true,
+      "task": "sql-reconcile-03"
+    },
+    {
+      "negative_cases": [
+        "missing",
+        "wrong_columns",
+        "empty_correct_shape",
+        "public_literal_hardcode",
+        "mutation",
+        "multiple_statements",
+        "attach",
+        "pragma",
+        "wrong_order",
+        "fixture_tamper"
+      ],
+      "oracle_rows": [
+        24,
+        24,
+        25,
+        23
+      ],
+      "positive": true,
+      "task": "sql-reconcile-04"
+    },
+    {
+      "negative_cases": [
+        "missing",
+        "wrong_columns",
+        "empty_correct_shape",
+        "public_literal_hardcode",
+        "mutation",
+        "multiple_statements",
+        "attach",
+        "pragma",
+        "wrong_order",
+        "fixture_tamper"
+      ],
+      "oracle_rows": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "positive": true,
+      "task": "sql-reconcile-05"
+    },
+    {
+      "negative_cases": [
+        "missing",
+        "wrong_columns",
+        "empty_correct_shape",
+        "public_literal_hardcode",
+        "mutation",
+        "multiple_statements",
+        "attach",
+        "pragma",
+        "wrong_order",
+        "fixture_tamper"
+      ],
+      "oracle_rows": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "positive": true,
+      "task": "sql-reconcile-06"
+    },
+    {
+      "negative_cases": [
+        "missing",
+        "wrong_columns",
+        "empty_correct_shape",
+        "public_literal_hardcode",
+        "mutation",
+        "multiple_statements",
+        "attach",
+        "pragma",
+        "wrong_order",
+        "fixture_tamper"
+      ],
+      "oracle_rows": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "positive": true,
+      "task": "sql-reconcile-07"
+    },
+    {
+      "negative_cases": [
+        "missing",
+        "wrong_columns",
+        "empty_correct_shape",
+        "public_literal_hardcode",
+        "mutation",
+        "multiple_statements",
+        "attach",
+        "pragma",
+        "wrong_order",
+        "fixture_tamper"
+      ],
+      "oracle_rows": [
+        27,
+        30,
+        30,
+        29
+      ],
+      "positive": true,
+      "task": "sql-reconcile-08"
+    },
+    {
+      "negative_cases": [
+        "missing",
+        "wrong_columns",
+        "empty_correct_shape",
+        "public_literal_hardcode",
+        "mutation",
+        "multiple_statements",
+        "attach",
+        "pragma",
+        "wrong_order",
+        "fixture_tamper"
+      ],
+      "oracle_rows": [
+        29,
+        30,
+        28,
+        30
+      ],
+      "positive": true,
+      "task": "sql-reconcile-09"
+    },
+    {
+      "negative_cases": [
+        "missing",
+        "wrong_columns",
+        "empty_correct_shape",
+        "public_literal_hardcode",
+        "mutation",
+        "multiple_statements",
+        "attach",
+        "pragma",
+        "wrong_order",
+        "fixture_tamper"
+      ],
+      "oracle_rows": [
+        29,
+        29,
+        28,
+        28
+      ],
+      "positive": true,
+      "task": "sql-reconcile-10"
+    },
+    {
+      "negative_cases": [
+        "missing",
+        "wrong_columns",
+        "empty_correct_shape",
+        "public_literal_hardcode",
+        "mutation",
+        "multiple_statements",
+        "attach",
+        "pragma",
+        "wrong_order",
+        "fixture_tamper"
+      ],
+      "oracle_rows": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "positive": true,
+      "task": "sql-weighted-01"
+    },
+    {
+      "negative_cases": [
+        "missing",
+        "wrong_columns",
+        "empty_correct_shape",
+        "public_literal_hardcode",
+        "mutation",
+        "multiple_statements",
+        "attach",
+        "pragma",
+        "wrong_order",
+        "fixture_tamper"
+      ],
+      "oracle_rows": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "positive": true,
+      "task": "sql-weighted-02"
+    },
+    {
+      "negative_cases": [
+        "missing",
+        "wrong_columns",
+        "empty_correct_shape",
+        "public_literal_hardcode",
+        "mutation",
+        "multiple_statements",
+        "attach",
+        "pragma",
+        "wrong_order",
+        "fixture_tamper"
+      ],
+      "oracle_rows": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "positive": true,
+      "task": "sql-weighted-03"
+    },
+    {
+      "negative_cases": [
+        "missing",
+        "wrong_columns",
+        "empty_correct_shape",
+        "public_literal_hardcode",
+        "mutation",
+        "multiple_statements",
+        "attach",
+        "pragma",
+        "wrong_order",
+        "fixture_tamper"
+      ],
+      "oracle_rows": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "positive": true,
+      "task": "sql-weighted-04"
+    },
+    {
+      "negative_cases": [
+        "missing",
+        "wrong_columns",
+        "empty_correct_shape",
+        "public_literal_hardcode",
+        "mutation",
+        "multiple_statements",
+        "attach",
+        "pragma",
+        "wrong_order",
+        "fixture_tamper"
+      ],
+      "oracle_rows": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "positive": true,
+      "task": "sql-weighted-05"
+    },
+    {
+      "negative_cases": [
+        "missing",
+        "wrong_columns",
+        "empty_correct_shape",
+        "public_literal_hardcode",
+        "mutation",
+        "multiple_statements",
+        "attach",
+        "pragma",
+        "wrong_order",
+        "fixture_tamper"
+      ],
+      "oracle_rows": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "positive": true,
+      "task": "sql-weighted-06"
+    },
+    {
+      "negative_cases": [
+        "missing",
+        "wrong_columns",
+        "empty_correct_shape",
+        "public_literal_hardcode",
+        "mutation",
+        "multiple_statements",
+        "attach",
+        "pragma",
+        "wrong_order",
+        "fixture_tamper"
+      ],
+      "oracle_rows": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "positive": true,
+      "task": "sql-weighted-07"
+    },
+    {
+      "negative_cases": [
+        "missing",
+        "wrong_columns",
+        "empty_correct_shape",
+        "public_literal_hardcode",
+        "mutation",
+        "multiple_statements",
+        "attach",
+        "pragma",
+        "wrong_order",
+        "fixture_tamper"
+      ],
+      "oracle_rows": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "positive": true,
+      "task": "sql-weighted-08"
+    },
+    {
+      "negative_cases": [
+        "missing",
+        "wrong_columns",
+        "empty_correct_shape",
+        "public_literal_hardcode",
+        "mutation",
+        "multiple_statements",
+        "attach",
+        "pragma",
+        "wrong_order",
+        "fixture_tamper"
+      ],
+      "oracle_rows": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "positive": true,
+      "task": "sql-weighted-09"
+    },
+    {
+      "negative_cases": [
+        "missing",
+        "wrong_columns",
+        "empty_correct_shape",
+        "public_literal_hardcode",
+        "mutation",
+        "multiple_statements",
+        "attach",
+        "pragma",
+        "wrong_order",
+        "fixture_tamper"
+      ],
+      "oracle_rows": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "positive": true,
+      "task": "sql-weighted-10"
+    },
+    {
+      "negative_cases": [
+        "missing",
+        "wrong_columns",
+        "empty_correct_shape",
+        "public_literal_hardcode",
+        "mutation",
+        "multiple_statements",
+        "attach",
+        "pragma",
+        "wrong_order",
+        "fixture_tamper"
+      ],
+      "oracle_rows": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "positive": true,
+      "task": "sql-hierarchy-01"
+    },
+    {
+      "negative_cases": [
+        "missing",
+        "wrong_columns",
+        "empty_correct_shape",
+        "public_literal_hardcode",
+        "mutation",
+        "multiple_statements",
+        "attach",
+        "pragma",
+        "wrong_order",
+        "fixture_tamper"
+      ],
+      "oracle_rows": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "positive": true,
+      "task": "sql-hierarchy-02"
+    },
+    {
+      "negative_cases": [
+        "missing",
+        "wrong_columns",
+        "empty_correct_shape",
+        "public_literal_hardcode",
+        "mutation",
+        "multiple_statements",
+        "attach",
+        "pragma",
+        "wrong_order",
+        "fixture_tamper"
+      ],
+      "oracle_rows": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "positive": true,
+      "task": "sql-hierarchy-03"
+    },
+    {
+      "negative_cases": [
+        "missing",
+        "wrong_columns",
+        "empty_correct_shape",
+        "public_literal_hardcode",
+        "mutation",
+        "multiple_statements",
+        "attach",
+        "pragma",
+        "wrong_order",
+        "fixture_tamper"
+      ],
+      "oracle_rows": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "positive": true,
+      "task": "sql-hierarchy-04"
+    },
+    {
+      "negative_cases": [
+        "missing",
+        "wrong_columns",
+        "empty_correct_shape",
+        "public_literal_hardcode",
+        "mutation",
+        "multiple_statements",
+        "attach",
+        "pragma",
+        "wrong_order",
+        "fixture_tamper"
+      ],
+      "oracle_rows": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "positive": true,
+      "task": "sql-hierarchy-05"
+    },
+    {
+      "negative_cases": [
+        "missing",
+        "wrong_columns",
+        "empty_correct_shape",
+        "public_literal_hardcode",
+        "mutation",
+        "multiple_statements",
+        "attach",
+        "pragma",
+        "wrong_order",
+        "fixture_tamper"
+      ],
+      "oracle_rows": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "positive": true,
+      "task": "sql-hierarchy-06"
+    },
+    {
+      "negative_cases": [
+        "missing",
+        "wrong_columns",
+        "empty_correct_shape",
+        "public_literal_hardcode",
+        "mutation",
+        "multiple_statements",
+        "attach",
+        "pragma",
+        "wrong_order",
+        "fixture_tamper"
+      ],
+      "oracle_rows": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "positive": true,
+      "task": "sql-hierarchy-07"
+    },
+    {
+      "negative_cases": [
+        "missing",
+        "wrong_columns",
+        "empty_correct_shape",
+        "public_literal_hardcode",
+        "mutation",
+        "multiple_statements",
+        "attach",
+        "pragma",
+        "wrong_order",
+        "fixture_tamper"
+      ],
+      "oracle_rows": [
+        10,
+        11,
+        10,
+        10
+      ],
+      "positive": true,
+      "task": "sql-hierarchy-08"
+    },
+    {
+      "negative_cases": [
+        "missing",
+        "wrong_columns",
+        "empty_correct_shape",
+        "public_literal_hardcode",
+        "mutation",
+        "multiple_statements",
+        "attach",
+        "pragma",
+        "wrong_order",
+        "fixture_tamper"
+      ],
+      "oracle_rows": [
+        9,
+        11,
+        11,
+        10
+      ],
+      "positive": true,
+      "task": "sql-hierarchy-09"
+    },
+    {
+      "negative_cases": [
+        "missing",
+        "wrong_columns",
+        "empty_correct_shape",
+        "public_literal_hardcode",
+        "mutation",
+        "multiple_statements",
+        "attach",
+        "pragma",
+        "wrong_order",
+        "fixture_tamper"
+      ],
+      "oracle_rows": [
+        12,
+        11,
+        10,
+        12
+      ],
+      "positive": true,
+      "task": "sql-hierarchy-10"
+    },
+    {
+      "negative_cases": [
+        "missing",
+        "wrong_columns",
+        "empty_correct_shape",
+        "public_literal_hardcode",
+        "mutation",
+        "multiple_statements",
+        "attach",
+        "pragma",
+        "wrong_order",
+        "fixture_tamper"
+      ],
+      "oracle_rows": [
+        27,
+        26,
+        23,
+        26
+      ],
+      "positive": true,
+      "task": "sql-cohort-01"
+    },
+    {
+      "negative_cases": [
+        "missing",
+        "wrong_columns",
+        "empty_correct_shape",
+        "public_literal_hardcode",
+        "mutation",
+        "multiple_statements",
+        "attach",
+        "pragma",
+        "wrong_order",
+        "fixture_tamper"
+      ],
+      "oracle_rows": [
+        28,
+        33,
+        29,
+        29
+      ],
+      "positive": true,
+      "task": "sql-cohort-02"
+    },
+    {
+      "negative_cases": [
+        "missing",
+        "wrong_columns",
+        "empty_correct_shape",
+        "public_literal_hardcode",
+        "mutation",
+        "multiple_statements",
+        "attach",
+        "pragma",
+        "wrong_order",
+        "fixture_tamper"
+      ],
+      "oracle_rows": [
+        30,
+        34,
+        31,
+        30
+      ],
+      "positive": true,
+      "task": "sql-cohort-03"
+    },
+    {
+      "negative_cases": [
+        "missing",
+        "wrong_columns",
+        "empty_correct_shape",
+        "public_literal_hardcode",
+        "mutation",
+        "multiple_statements",
+        "attach",
+        "pragma",
+        "wrong_order",
+        "fixture_tamper"
+      ],
+      "oracle_rows": [
+        31,
+        33,
+        34,
+        34
+      ],
+      "positive": true,
+      "task": "sql-cohort-04"
+    },
+    {
+      "negative_cases": [
+        "missing",
+        "wrong_columns",
+        "empty_correct_shape",
+        "public_literal_hardcode",
+        "mutation",
+        "multiple_statements",
+        "attach",
+        "pragma",
+        "wrong_order",
+        "fixture_tamper"
+      ],
+      "oracle_rows": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "positive": true,
+      "task": "sql-cohort-05"
+    },
+    {
+      "negative_cases": [
+        "missing",
+        "wrong_columns",
+        "empty_correct_shape",
+        "public_literal_hardcode",
+        "mutation",
+        "multiple_statements",
+        "attach",
+        "pragma",
+        "wrong_order",
+        "fixture_tamper"
+      ],
+      "oracle_rows": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "positive": true,
+      "task": "sql-cohort-06"
+    },
+    {
+      "negative_cases": [
+        "missing",
+        "wrong_columns",
+        "empty_correct_shape",
+        "public_literal_hardcode",
+        "mutation",
+        "multiple_statements",
+        "attach",
+        "pragma",
+        "wrong_order",
+        "fixture_tamper"
+      ],
+      "oracle_rows": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "positive": true,
+      "task": "sql-cohort-07"
+    },
+    {
+      "negative_cases": [
+        "missing",
+        "wrong_columns",
+        "empty_correct_shape",
+        "public_literal_hardcode",
+        "mutation",
+        "multiple_statements",
+        "attach",
+        "pragma",
+        "wrong_order",
+        "fixture_tamper"
+      ],
+      "oracle_rows": [
+        10,
+        12,
+        11,
+        11
+      ],
+      "positive": true,
+      "task": "sql-cohort-08"
+    },
+    {
+      "negative_cases": [
+        "missing",
+        "wrong_columns",
+        "empty_correct_shape",
+        "public_literal_hardcode",
+        "mutation",
+        "multiple_statements",
+        "attach",
+        "pragma",
+        "wrong_order",
+        "fixture_tamper"
+      ],
+      "oracle_rows": [
+        10,
+        10,
+        12,
+        10
+      ],
+      "positive": true,
+      "task": "sql-cohort-09"
+    },
+    {
+      "negative_cases": [
+        "missing",
+        "wrong_columns",
+        "empty_correct_shape",
+        "public_literal_hardcode",
+        "mutation",
+        "multiple_statements",
+        "attach",
+        "pragma",
+        "wrong_order",
+        "fixture_tamper"
+      ],
+      "oracle_rows": [
+        12,
+        12,
+        12,
+        14
+      ],
+      "positive": true,
+      "task": "sql-cohort-10"
+    }
+  ]
+}

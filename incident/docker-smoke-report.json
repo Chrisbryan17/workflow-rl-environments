@@ -1,0 +1,28 @@
+{
+  "agent_and_verifier_containers_distinct": true,
+  "agent_executable_executed_in_verifier": false,
+  "artifact_sha256": {
+    "baseline": "6e321c44819df9ad4ebe4286f25f5341933f95e2eef6e86e22b28ab45b2d826b",
+    "correct": "f94e86d2a3cfbd2cd5a1e0a3bb5e76634ded2ad43f08e7be840e49c8c82b0dc9",
+    "missing": "98b62e9d387366be8e1c77d223768a5324cd3f1a05bb6fe3a92fa18def45f733",
+    "tampered": "f94e86d2a3cfbd2cd5a1e0a3bb5e76634ded2ad43f08e7be840e49c8c82b0dc9"
+  },
+  "artifact_transfer": "local tar emulation of official original-source path transfer with data extraction filter; four explicit artifacts, fresh verifier directory per case; no agent filesystem shared",
+  "cpus": 1,
+  "dedicated_verifier_image_built": false,
+  "harbor_full_cli": false,
+  "image_id": "sha256:2333bd330d12de02514770b3585cad313644316047cdee24a7acfdece6de6efb",
+  "memory_mib": 512,
+  "network": "none",
+  "pids_limit": 128,
+  "rewards": {
+    "baseline": 0,
+    "correct": 1,
+    "missing": 0,
+    "tampered": 0
+  },
+  "runtime": "cached Docker image, actual solve.sh and test.sh entrypoints; no image pull/build",
+  "status": "PASS",
+  "task": "incident-batch-duplicate-receipt-l3",
+  "trust": "verifier tests and trusted engine/world/notice mounted read-only to simulate dedicated image; artifact code only hash checked"
+}

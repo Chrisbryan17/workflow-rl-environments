@@ -1,0 +1,154 @@
+{
+  "family": "migration",
+  "sample_probe": {
+    "regions": [
+      "west"
+    ],
+    "statuses": [
+      "closed"
+    ],
+    "through_date": "2025-07-19"
+  },
+  "source_rows": [
+    {
+      "id": "rec-64d5673",
+      "note": null,
+      "region": " NORTH ",
+      "stage": "A",
+      "unit": "kg",
+      "weight": 25,
+      "when": "08-01-2025"
+    },
+    {
+      "id": "rec-e18f28a",
+      "note": "  ",
+      "region": " WEST ",
+      "stage": "X",
+      "unit": "kg",
+      "weight": 64,
+      "when": "2025/09/20"
+    },
+    {
+      "id": "rec-35149d8",
+      "note": "  checked  ",
+      "region": " NORTH ",
+      "stage": "H",
+      "unit": "g",
+      "weight": 51,
+      "when": "28-01-2025"
+    },
+    {
+      "id": "rec-25a68e6",
+      "note": "pending review",
+      "region": " NORTH ",
+      "stage": "X",
+      "unit": "kg",
+      "weight": 62,
+      "when": "2025/09/13"
+    },
+    {
+      "id": "rec-cfb1f33",
+      "note": null,
+      "region": "Central ",
+      "stage": "A",
+      "unit": "kg",
+      "weight": 43,
+      "when": "10-05-2025"
+    },
+    {
+      "id": "rec-182df21",
+      "note": "  ",
+      "region": " WEST ",
+      "stage": "X",
+      "unit": "g",
+      "weight": 2,
+      "when": "2025/11/07"
+    },
+    {
+      "id": "rec-524103b",
+      "note": "  checked  ",
+      "region": "South",
+      "stage": "A",
+      "unit": "kg",
+      "weight": 74,
+      "when": "31-10-2025"
+    },
+    {
+      "id": "rec-91e7951",
+      "note": "pending review",
+      "region": " WEST ",
+      "stage": "A",
+      "unit": "kg",
+      "weight": 6,
+      "when": "2025/11/20"
+    },
+    {
+      "id": "rec-7477300",
+      "note": null,
+      "region": "South",
+      "stage": "A",
+      "unit": "g",
+      "weight": 66,
+      "when": "05-07-2025"
+    },
+    {
+      "id": "rec-93fab00",
+      "note": "  ",
+      "region": " NORTH ",
+      "stage": "H",
+      "unit": "kg",
+      "weight": 15,
+      "when": "2025/03/20"
+    },
+    {
+      "id": "rec-2af1866",
+      "note": "  checked  ",
+      "region": " NORTH ",
+      "stage": "A",
+      "unit": "kg",
+      "weight": 21,
+      "when": "04-01-2025"
+    },
+    {
+      "id": "rec-ba777aa",
+      "note": "pending review",
+      "region": "Central ",
+      "stage": "A",
+      "unit": "g",
+      "weight": 84,
+      "when": "2025/08/31"
+    },
+    {
+      "id": "rec-4495210",
+      "note": null,
+      "region": " NORTH ",
+      "stage": "A",
+      "unit": "kg",
+      "weight": 66,
+      "when": "19-07-2025"
+    },
+    {
+      "id": "rec-285b420",
+      "note": "  ",
+      "region": "South",
+      "stage": "H",
+      "unit": "kg",
+      "weight": 31,
+      "when": "2025/04/28"
+    },
+    {
+      "id": "rec-fc4b6e0",
+      "note": "  checked  ",
+      "region": " NORTH ",
+      "stage": "H",
+      "unit": "g",
+      "weight": 41,
+      "when": "30-01-2025"
+    }
+  ],
+  "status_map": {
+    "A": "active",
+    "H": "hold",
+    "X": "closed"
+  }
+}

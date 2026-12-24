@@ -1,0 +1,90 @@
+{
+  "checkpoint": 4,
+  "policy": {
+    "base": 8,
+    "cap": 43,
+    "max_attempts": 3
+  },
+  "records": {
+    "item-0621134": {
+      "attempts": 1,
+      "last_time": 166,
+      "status": "committed"
+    },
+    "item-09d031a": {
+      "attempts": 1,
+      "last_time": 110,
+      "status": "committed"
+    },
+    "item-0eb63fc": {
+      "attempts": 0,
+      "last_time": 0,
+      "status": "new"
+    },
+    "item-14d5f56": {
+      "attempts": 2,
+      "last_time": 106,
+      "status": "committed"
+    },
+    "item-15317b4": {
+      "attempts": 1,
+      "last_time": 117,
+      "status": "temporary"
+    },
+    "item-1ac44d3": {
+      "attempts": 0,
+      "last_time": 0,
+      "status": "new"
+    },
+    "item-1cf0258": {
+      "attempts": 2,
+      "last_time": 128,
+      "status": "committed"
+    },
+    "item-24a886b": {
+      "attempts": 1,
+      "last_time": 140,
+      "status": "temporary"
+    },
+    "item-24c6dcb": {
+      "attempts": 1,
+      "last_time": 137,
+      "status": "committed"
+    },
+    "item-24c7d29": {
+      "attempts": 2,
+      "last_time": 154,
+      "status": "committed"
+    },
+    "item-276dc37": {
+      "attempts": 2,
+      "last_time": 104,
+      "status": "committed"
+    },
+    "item-31ee1df": {
+      "attempts": 1,
+      "last_time": 171,
+      "status": "temporary"
+    },
+    "item-31f7254": {
+      "attempts": 2,
+      "last_time": 164,
+      "status": "temporary"
+    },
+    "item-330a0fd": {
+      "attempts": 1,
+      "last_time": 143,
+      "status": "permanent"
+    },
+    "item-3acf9d7": {
+      "attempts": 2,
+      "last_time": 133,
+      "status": "temporary"
+    },
+    "item-3d4ce27": {
+      "attempts": 2,
+      "last_time": 101,
+      "status": "committed"
+    }
+  }
+}

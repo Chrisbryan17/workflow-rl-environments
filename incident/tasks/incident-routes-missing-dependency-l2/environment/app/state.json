@@ -1,0 +1,56 @@
+{
+  "routes": {
+    "/tenant-038d/work-0": [
+      "svc-527be2",
+      "svc-57d0d7"
+    ],
+    "/tenant-1c18/work-5": [
+      "svc-11d927",
+      "svc-f3ca42"
+    ],
+    "/tenant-31c9/work-3": [
+      "svc-527be2",
+      "svc-57d0d7"
+    ],
+    "/tenant-521c/work-4": [
+      "svc-a8230c",
+      "svc-8c3455"
+    ],
+    "/tenant-8edc/work-1": [
+      "svc-a8230c",
+      "svc-8c3455"
+    ],
+    "/tenant-fb28/work-2": [
+      "svc-11d927",
+      "svc-f3ca42"
+    ]
+  },
+  "services": {
+    "svc-11d927": [
+      "svc-527be2",
+      "svc-8c3455",
+      "svc-f3ca42"
+    ],
+    "svc-16fa5e": [
+      "svc-527be2",
+      "svc-a8230c"
+    ],
+    "svc-451340": [
+      "svc-6bc2fa",
+      "svc-713182",
+      "svc-f3ca42"
+    ],
+    "svc-527be2": [],
+    "svc-57d0d7": [],
+    "svc-6bc2fa": [
+      "svc-11d927",
+      "svc-527be2"
+    ],
+    "svc-713182": [
+      "svc-f3ca42"
+    ],
+    "svc-8c3455": [],
+    "svc-a8230c": [],
+    "svc-f3ca42": []
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "columns": [
+    "vendor",
+    "units",
+    "pass_bp"
+  ],
+  "family": "weighted",
+  "files": [
+    {
+      "name": "input.db",
+      "row_counts": {
+        "shipment": 110
+      },
+      "sha256": "d331fe78fcf702d55df1f8826b304913122c7c950cee8cbd2aa43228c21fa207"
+    },
+    {
+      "name": "holdout-1.db",
+      "row_counts": {
+        "shipment": 110
+      },
+      "sha256": "1b4a56faa0ca27d5d4a6e82675d5490d654056ec8c3ef1c5452a19654ab0a0a8"
+    },
+    {
+      "name": "holdout-2.db",
+      "row_counts": {
+        "shipment": 110
+      },
+      "sha256": "980a9a85eedf57a89c06024975c17b535ce1951dd8c25ac34cf35f22a89d106a"
+    },
+    {
+      "name": "holdout-3.db",
+      "row_counts": {
+        "shipment": 110
+      },
+      "sha256": "140228c27799a67e6ddd101b806271dae49b4fc3d03bd00ab55e1069c0179510"
+    }
+  ],
+  "level": 1,
+  "params": {
+    "cutoff": 34,
+    "min_qty": 37,
+    "top_n": 1
+  },
+  "sort_keys": 1
+}

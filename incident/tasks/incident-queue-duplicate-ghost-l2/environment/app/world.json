@@ -1,0 +1,193 @@
+{
+  "catalog": [
+    {
+      "id": "q-f926c72",
+      "kind": "export"
+    },
+    {
+      "id": "q-556f1a5",
+      "kind": "image"
+    },
+    {
+      "id": "q-d5ec9aa",
+      "kind": "image"
+    },
+    {
+      "id": "q-1d71a78",
+      "kind": "export"
+    },
+    {
+      "id": "q-2d7b2b0",
+      "kind": "export"
+    },
+    {
+      "id": "q-7ec7ceb",
+      "kind": "billing"
+    },
+    {
+      "id": "q-1173e51",
+      "kind": "export"
+    },
+    {
+      "id": "q-e64cfdc",
+      "kind": "image"
+    },
+    {
+      "id": "q-af4c512",
+      "kind": "billing"
+    },
+    {
+      "id": "q-2da3965",
+      "kind": "export"
+    }
+  ],
+  "events": [
+    {
+      "event_id": "ev-16-q-2d7b2b0",
+      "job": "q-2d7b2b0",
+      "op": "start",
+      "seq": 16
+    },
+    {
+      "event_id": "ev-42-q-2da3965",
+      "job": "q-2da3965",
+      "op": "complete",
+      "seq": 42
+    },
+    {
+      "event_id": "ev-10-q-d5ec9aa",
+      "job": "q-d5ec9aa",
+      "op": "complete",
+      "seq": 10
+    },
+    {
+      "event_id": "ev-29-q-af4c512",
+      "job": "q-af4c512",
+      "op": "start",
+      "seq": 29
+    },
+    {
+      "event_id": "ev-38-q-af4c512",
+      "job": "q-af4c512",
+      "op": "complete",
+      "seq": 38
+    },
+    {
+      "event_id": "ev-1-q-f926c72",
+      "job": "q-f926c72",
+      "op": "cancel",
+      "seq": 1
+    },
+    {
+      "event_id": "ev-14-q-1d71a78",
+      "job": "q-1d71a78",
+      "op": "complete",
+      "seq": 14
+    },
+    {
+      "event_id": "ev-7-q-d5ec9aa",
+      "job": "q-d5ec9aa",
+      "op": "retry",
+      "seq": 7
+    },
+    {
+      "event_id": "ev-7-q-d5ec9aa",
+      "job": "q-d5ec9aa",
+      "op": "retry",
+      "seq": 7
+    },
+    {
+      "event_id": "ev-35-q-af4c512",
+      "job": "q-af4c512",
+      "op": "start",
+      "seq": 35
+    },
+    {
+      "event_id": "ev-20-q-2d7b2b0",
+      "job": "q-2d7b2b0",
+      "op": "start",
+      "seq": 20
+    },
+    {
+      "event_id": "ev-9-q-d5ec9aa",
+      "job": "q-d5ec9aa",
+      "op": "start",
+      "seq": 9
+    },
+    {
+      "event_id": "ev-23-q-7ec7ceb",
+      "job": "q-7ec7ceb",
+      "op": "start",
+      "seq": 23
+    },
+    {
+      "event_id": "ev-4-q-d5ec9aa",
+      "job": "q-d5ec9aa",
+      "op": "start",
+      "seq": 4
+    },
+    {
+      "event_id": "ev-26-q-7ec7ceb",
+      "job": "q-7ec7ceb",
+      "op": "fail",
+      "seq": 26
+    },
+    {
+      "event_id": "ev-41-q-2da3965",
+      "job": "q-2da3965",
+      "op": "start",
+      "seq": 41
+    },
+    {
+      "event_id": "ev-28-q-1173e51",
+      "job": "q-1173e51",
+      "op": "cancel",
+      "seq": 28
+    },
+    {
+      "event_id": "ev-32-q-af4c512",
+      "job": "q-af4c512",
+      "op": "retry",
+      "seq": 32
+    },
+    {
+      "event_id": "ev-4-q-d5ec9aa",
+      "job": "q-d5ec9aa",
+      "op": "start",
+      "seq": 4
+    },
+    {
+      "event_id": "ev-1-q-f926c72",
+      "job": "q-f926c72",
+      "op": "cancel",
+      "seq": 1
+    },
+    {
+      "event_id": "ev-11-q-1d71a78",
+      "job": "q-1d71a78",
+      "op": "start",
+      "seq": 11
+    },
+    {
+      "event_id": "ev-17-q-2d7b2b0",
+      "job": "q-2d7b2b0",
+      "op": "retry",
+      "seq": 17
+    }
+  ],
+  "family": "queue",
+  "sample_probe": {
+    "kinds": [
+      "export",
+      "billing",
+      "image"
+    ],
+    "limit": 3,
+    "statuses": [
+      "pending",
+      "cancelled",
+      "done"
+    ],
+    "through_seq": 38
+  }
+}

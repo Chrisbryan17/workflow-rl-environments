@@ -1,0 +1,352 @@
+{
+  "immutable": {
+    "NOTICE.md": "2948d0d44311e503753a01ffcd55d02aa1148e1b7f05f775159f889fec655ea2",
+    "engine.py": "543aff12f6b097b67ddfbd2bbb17e75f2737e53b0d3306bfd1126ad4d3cac3c7",
+    "world.json": "6cf9f7c6ca48b5bea17bdefbf01182db6b8f1a4fdc598ccaeec1a15a47c52ffa"
+  },
+  "probes": [
+    [
+      {
+        "kinds": [
+          "export"
+        ],
+        "limit": 9,
+        "statuses": [
+          "cancelled",
+          "pending"
+        ],
+        "through_seq": 7
+      },
+      {
+        "attempt_total": 0,
+        "jobs": []
+      }
+    ],
+    [
+      {
+        "kinds": [
+          "image",
+          "billing",
+          "export"
+        ],
+        "limit": 4,
+        "statuses": [
+          "cancelled",
+          "done"
+        ],
+        "through_seq": 18
+      },
+      {
+        "attempt_total": 3,
+        "jobs": [
+          "q-06e8064",
+          "q-7bcf09b",
+          "q-8f4ab86"
+        ]
+      }
+    ],
+    [
+      {
+        "kinds": [
+          "image",
+          "export"
+        ],
+        "limit": 10,
+        "statuses": [
+          "pending",
+          "running",
+          "cancelled",
+          "failed",
+          "done"
+        ],
+        "through_seq": 16
+      },
+      {
+        "attempt_total": 3,
+        "jobs": [
+          "q-6636d85",
+          "q-c70fd25",
+          "q-7bcf09b"
+        ]
+      }
+    ],
+    [
+      {
+        "kinds": [
+          "export",
+          "image",
+          "billing"
+        ],
+        "limit": 6,
+        "statuses": [
+          "pending"
+        ],
+        "through_seq": 24
+      },
+      {
+        "attempt_total": 0,
+        "jobs": [
+          "q-6636d85"
+        ]
+      }
+    ],
+    [
+      {
+        "kinds": [
+          "billing",
+          "image"
+        ],
+        "limit": 8,
+        "statuses": [
+          "failed",
+          "pending"
+        ],
+        "through_seq": 24
+      },
+      {
+        "attempt_total": 0,
+        "jobs": [
+          "q-6636d85"
+        ]
+      }
+    ],
+    [
+      {
+        "kinds": [
+          "billing"
+        ],
+        "limit": 6,
+        "statuses": [
+          "pending"
+        ],
+        "through_seq": 18
+      },
+      {
+        "attempt_total": 0,
+        "jobs": []
+      }
+    ],
+    [
+      {
+        "kinds": [
+          "image",
+          "billing",
+          "export"
+        ],
+        "limit": 2,
+        "statuses": [
+          "done",
+          "running",
+          "cancelled"
+        ],
+        "through_seq": 7
+      },
+      {
+        "attempt_total": 2,
+        "jobs": [
+          "q-591ad96"
+        ]
+      }
+    ],
+    [
+      {
+        "kinds": [
+          "export"
+        ],
+        "limit": 3,
+        "statuses": [
+          "failed",
+          "cancelled",
+          "done",
+          "pending"
+        ],
+        "through_seq": 23
+      },
+      {
+        "attempt_total": 3,
+        "jobs": [
+          "q-c70fd25",
+          "q-7bcf09b"
+        ]
+      }
+    ],
+    [
+      {
+        "kinds": [
+          "image",
+          "billing",
+          "export"
+        ],
+        "limit": 12,
+        "statuses": [
+          "running"
+        ],
+        "through_seq": 33
+      },
+      {
+        "attempt_total": 4,
+        "jobs": [
+          "q-591ad96",
+          "q-a346377"
+        ]
+      }
+    ],
+    [
+      {
+        "kinds": [
+          "image",
+          "billing",
+          "export"
+        ],
+        "limit": 12,
+        "statuses": [
+          "pending"
+        ],
+        "through_seq": 33
+      },
+      {
+        "attempt_total": 0,
+        "jobs": [
+          "q-6636d85"
+        ]
+      }
+    ],
+    [
+      {
+        "kinds": [
+          "image",
+          "billing",
+          "export"
+        ],
+        "limit": 12,
+        "statuses": [
+          "done"
+        ],
+        "through_seq": 33
+      },
+      {
+        "attempt_total": 3,
+        "jobs": [
+          "q-7bcf09b",
+          "q-8f4ab86"
+        ]
+      }
+    ],
+    [
+      {
+        "kinds": [
+          "image",
+          "billing",
+          "export"
+        ],
+        "limit": 12,
+        "statuses": [
+          "failed"
+        ],
+        "through_seq": 33
+      },
+      {
+        "attempt_total": 1,
+        "jobs": [
+          "q-c70fd25"
+        ]
+      }
+    ],
+    [
+      {
+        "kinds": [
+          "image",
+          "billing",
+          "export"
+        ],
+        "limit": 12,
+        "statuses": [
+          "cancelled"
+        ],
+        "through_seq": 33
+      },
+      {
+        "attempt_total": 0,
+        "jobs": [
+          "q-06e8064"
+        ]
+      }
+    ],
+    [
+      {
+        "kinds": [
+          "image",
+          "billing",
+          "export"
+        ],
+        "limit": 12,
+        "statuses": [
+          "running",
+          "pending",
+          "done",
+          "failed",
+          "cancelled"
+        ],
+        "through_seq": 33
+      },
+      {
+        "attempt_total": 8,
+        "jobs": [
+          "q-6636d85",
+          "q-591ad96",
+          "q-c70fd25",
+          "q-06e8064",
+          "q-7bcf09b",
+          "q-8f4ab86",
+          "q-a346377"
+        ]
+      }
+    ]
+  ],
+  "state": {
+    "jobs": {
+      "q-06e8064": {
+        "kind": "billing",
+        "last_seq": 8,
+        "starts": 0,
+        "status": "cancelled"
+      },
+      "q-591ad96": {
+        "kind": "billing",
+        "last_seq": 4,
+        "starts": 2,
+        "status": "running"
+      },
+      "q-6636d85": {
+        "kind": "image",
+        "last_seq": 0,
+        "starts": 0,
+        "status": "pending"
+      },
+      "q-7bcf09b": {
+        "kind": "export",
+        "last_seq": 16,
+        "starts": 2,
+        "status": "done"
+      },
+      "q-8f4ab86": {
+        "kind": "billing",
+        "last_seq": 18,
+        "starts": 1,
+        "status": "done"
+      },
+      "q-a346377": {
+        "kind": "export",
+        "last_seq": 23,
+        "starts": 2,
+        "status": "running"
+      },
+      "q-c70fd25": {
+        "kind": "export",
+        "last_seq": 7,
+        "starts": 1,
+        "status": "failed"
+      }
+    }
+  }
+}

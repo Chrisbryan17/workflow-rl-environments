@@ -1,0 +1,51 @@
+{
+  "columns": [
+    "region",
+    "sale_count",
+    "repricing_delta_cents"
+  ],
+  "family": "asof",
+  "files": [
+    {
+      "name": "input.db",
+      "row_counts": {
+        "item": 13,
+        "price_rev": 36,
+        "sale": 65
+      },
+      "sha256": "deaefe5547049117b18e9f7cce4dae2efce2b9692be4a6c7f48a556b5806b800"
+    },
+    {
+      "name": "holdout-1.db",
+      "row_counts": {
+        "item": 13,
+        "price_rev": 37,
+        "sale": 65
+      },
+      "sha256": "3348844ab0a13b258b70d12b0b63f935e8390d4779e9149b16e05fd2bf375b53"
+    },
+    {
+      "name": "holdout-2.db",
+      "row_counts": {
+        "item": 13,
+        "price_rev": 45,
+        "sale": 65
+      },
+      "sha256": "ac697a5718093c442f8c2e23849681774101688f436ce935bd55d93c407bc14a"
+    },
+    {
+      "name": "holdout-3.db",
+      "row_counts": {
+        "item": 13,
+        "price_rev": 38,
+        "sale": 65
+      },
+      "sha256": "332f648eb6b3b88af9a764a9665e2ab41bcaba21793a00a8b12a33fdc20905fd"
+    }
+  ],
+  "level": 2,
+  "params": {
+    "cutoff": 42
+  },
+  "sort_keys": 1
+}

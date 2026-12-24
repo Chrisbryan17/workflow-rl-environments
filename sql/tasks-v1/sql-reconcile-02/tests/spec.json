@@ -1,0 +1,47 @@
+{
+  "columns": [
+    "id",
+    "balance_cents"
+  ],
+  "family": "reconcile",
+  "files": [
+    {
+      "name": "input.db",
+      "row_counts": {
+        "bank": 134,
+        "invoice": 28
+      },
+      "sha256": "0e09c7be40ff30fa0a64a39ef28511cc7a219d8b442b3aa4c5f96aaff6f17ba2"
+    },
+    {
+      "name": "holdout-1.db",
+      "row_counts": {
+        "bank": 118,
+        "invoice": 28
+      },
+      "sha256": "9012d8ca7828b2c89ed5a15147bed61fe45b2b26aa82ec9c017a3ed122cd1842"
+    },
+    {
+      "name": "holdout-2.db",
+      "row_counts": {
+        "bank": 135,
+        "invoice": 28
+      },
+      "sha256": "c356a5e74a278ee9d0f3aaafa3f58e73182531faf52fbcc1f45870f2f53d54c6"
+    },
+    {
+      "name": "holdout-3.db",
+      "row_counts": {
+        "bank": 133,
+        "invoice": 28
+      },
+      "sha256": "7e85eacc4e2c010e43000b947ff4d1144c9bafaed33e904515f457023e84d598"
+    }
+  ],
+  "level": 0,
+  "params": {
+    "cutoff": 26,
+    "threshold": 50
+  },
+  "sort_keys": 1
+}

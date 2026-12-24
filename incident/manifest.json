@@ -1,0 +1,1742 @@
+[
+  {
+    "artifacts": [
+      "/app/state.json",
+      "/app/world.json",
+      "/app/engine.py",
+      "/app/NOTICE.md"
+    ],
+    "broken_state_sha256": "b27bb1e717baa97e2f20d4b3899291cc61ccd0ba19eade8cb9f6bf73ca09ca2d",
+    "contract_sha256": "4188ba8a6c84eb9bc36eaaaceac9ce1df6c449c72bcf5579b6384fd9ee28cb38",
+    "difficulty": "easy",
+    "expected_state_semantic_sha256": "3fda6d3b5bc5155c84481f93329740707ab343a4391ba20079856ebcf6bfded5",
+    "family": "config",
+    "fixture_seed": 620001,
+    "grader_sha256": "4d87bcef8d6a552b908c2a921faf327feeb20044cfdb22f41e23f8516e937193",
+    "hidden_probe_seed": 980001,
+    "hidden_probes": 12,
+    "split": "development",
+    "task": "incident-config-timeout-units-l1",
+    "task_toml_sha256": "ab54b88033d90d5c08c36dafc621c2a7a51188efc5de8a769aced8fbb2112804",
+    "trusted_sha256": {
+      "NOTICE.md": "2948d0d44311e503753a01ffcd55d02aa1148e1b7f05f775159f889fec655ea2",
+      "engine.py": "543aff12f6b097b67ddfbd2bbb17e75f2737e53b0d3306bfd1126ad4d3cac3c7",
+      "world.json": "fd04bc7017171fcf0cf8038f358766bf45d3f48bece497c9e48679fc39a82dfc"
+    },
+    "variant": "timeout_units",
+    "verifier_dockerfile_sha256": "551f92b9ee58d0859d93dd65a9b3a85aa7ade04d6ffac92ad4cf7ac11f0f04dc",
+    "verifier_mode": "separate",
+    "world_sha256": "fd04bc7017171fcf0cf8038f358766bf45d3f48bece497c9e48679fc39a82dfc"
+  },
+  {
+    "artifacts": [
+      "/app/state.json",
+      "/app/world.json",
+      "/app/engine.py",
+      "/app/NOTICE.md"
+    ],
+    "broken_state_sha256": "c45da52cbf2e0d2d1be61f4e469e0b0483543ebd047c365a3bc0ae06c7c084c5",
+    "contract_sha256": "a1c852cd2a8e3cb09bc29d8d59b6037a997fc5c20d173af3b14c4f58e5f48d94",
+    "difficulty": "medium",
+    "expected_state_semantic_sha256": "d4c32400b93e51d73495d962103d9fe0fecca120d53808621c021a9ed82bfb58",
+    "family": "config",
+    "fixture_seed": 620002,
+    "grader_sha256": "4d87bcef8d6a552b908c2a921faf327feeb20044cfdb22f41e23f8516e937193",
+    "hidden_probe_seed": 980002,
+    "hidden_probes": 12,
+    "split": "development",
+    "task": "incident-config-timeout-units-l2",
+    "task_toml_sha256": "34c7c0199926963621ee44212880800b4577bf0f62442d720ef03f9b5f33f42a",
+    "trusted_sha256": {
+      "NOTICE.md": "2948d0d44311e503753a01ffcd55d02aa1148e1b7f05f775159f889fec655ea2",
+      "engine.py": "543aff12f6b097b67ddfbd2bbb17e75f2737e53b0d3306bfd1126ad4d3cac3c7",
+      "world.json": "a3dfed140713088a399c7d6cfc2cfba59208f641d74953e57920e8e6230c1d06"
+    },
+    "variant": "timeout_units",
+    "verifier_dockerfile_sha256": "551f92b9ee58d0859d93dd65a9b3a85aa7ade04d6ffac92ad4cf7ac11f0f04dc",
+    "verifier_mode": "separate",
+    "world_sha256": "a3dfed140713088a399c7d6cfc2cfba59208f641d74953e57920e8e6230c1d06"
+  },
+  {
+    "artifacts": [
+      "/app/state.json",
+      "/app/world.json",
+      "/app/engine.py",
+      "/app/NOTICE.md"
+    ],
+    "broken_state_sha256": "13130560a2dc2e96a6e5f5912a19473072858c1eb1218d0ddac7a2a8b4b134b5",
+    "contract_sha256": "c99efff94b752253ee68bc867ce74da4260f5d8cb3f5cab848876d6109f3376b",
+    "difficulty": "hard",
+    "expected_state_semantic_sha256": "a9610084fd34019b0d3d3d915771d70fc055b600ccba409d66300af7e7a0b62a",
+    "family": "config",
+    "fixture_seed": 620003,
+    "grader_sha256": "4d87bcef8d6a552b908c2a921faf327feeb20044cfdb22f41e23f8516e937193",
+    "hidden_probe_seed": 980003,
+    "hidden_probes": 12,
+    "split": "development",
+    "task": "incident-config-timeout-units-l3",
+    "task_toml_sha256": "78e3fa581c5b98e844cd126e65b46e2b2337a6bd860000880e7afc0f74033305",
+    "trusted_sha256": {
+      "NOTICE.md": "2948d0d44311e503753a01ffcd55d02aa1148e1b7f05f775159f889fec655ea2",
+      "engine.py": "543aff12f6b097b67ddfbd2bbb17e75f2737e53b0d3306bfd1126ad4d3cac3c7",
+      "world.json": "c6b9d655ab11c087ff4101ddf0ce1503371f29afa4e483d4edafd42ececcfc44"
+    },
+    "variant": "timeout_units",
+    "verifier_dockerfile_sha256": "551f92b9ee58d0859d93dd65a9b3a85aa7ade04d6ffac92ad4cf7ac11f0f04dc",
+    "verifier_mode": "separate",
+    "world_sha256": "c6b9d655ab11c087ff4101ddf0ce1503371f29afa4e483d4edafd42ececcfc44"
+  },
+  {
+    "artifacts": [
+      "/app/state.json",
+      "/app/world.json",
+      "/app/engine.py",
+      "/app/NOTICE.md"
+    ],
+    "broken_state_sha256": "bdf9306579bbcc71074a773d47b8a467e4c264d480cfb5ed6fbec9eb094af69b",
+    "contract_sha256": "60122f72e54ed2c10851c244990e42debdb0982030bf234ca3a49f6d8928abcf",
+    "difficulty": "easy",
+    "expected_state_semantic_sha256": "3702e02da2c4b52a9af0dafd0d87d50b0b5bec91524b005c9b9e54fdadeeaa1d",
+    "family": "config",
+    "fixture_seed": 630011,
+    "grader_sha256": "4d87bcef8d6a552b908c2a921faf327feeb20044cfdb22f41e23f8516e937193",
+    "hidden_probe_seed": 980011,
+    "hidden_probes": 12,
+    "split": "heldout",
+    "task": "incident-config-retry-schedule-l1",
+    "task_toml_sha256": "58c476e54d8846b31b592991ab5ccb58bd750388f83e42bcfc38515e2fda66f8",
+    "trusted_sha256": {
+      "NOTICE.md": "2948d0d44311e503753a01ffcd55d02aa1148e1b7f05f775159f889fec655ea2",
+      "engine.py": "543aff12f6b097b67ddfbd2bbb17e75f2737e53b0d3306bfd1126ad4d3cac3c7",
+      "world.json": "8e7568519493a8cd7cbbc8b4886377b84b81cc353bdbbcf76f2e05f5ff4c5615"
+    },
+    "variant": "retry_schedule",
+    "verifier_dockerfile_sha256": "551f92b9ee58d0859d93dd65a9b3a85aa7ade04d6ffac92ad4cf7ac11f0f04dc",
+    "verifier_mode": "separate",
+    "world_sha256": "8e7568519493a8cd7cbbc8b4886377b84b81cc353bdbbcf76f2e05f5ff4c5615"
+  },
+  {
+    "artifacts": [
+      "/app/state.json",
+      "/app/world.json",
+      "/app/engine.py",
+      "/app/NOTICE.md"
+    ],
+    "broken_state_sha256": "37dd9051c76d461d8fa90f1e2d7511ffde66b91b58c6af0303dbc48316da9bbd",
+    "contract_sha256": "080c1708029d478a027ed456133f1e9f75e1aeb291ee8a1b1e2b8c7a981628cb",
+    "difficulty": "medium",
+    "expected_state_semantic_sha256": "434fce7eaf0447ad4a4279b8b93d09f990ba0620160d584d7e1ec2b7b0038029",
+    "family": "config",
+    "fixture_seed": 620012,
+    "grader_sha256": "4d87bcef8d6a552b908c2a921faf327feeb20044cfdb22f41e23f8516e937193",
+    "hidden_probe_seed": 980012,
+    "hidden_probes": 12,
+    "split": "development",
+    "task": "incident-config-retry-schedule-l2",
+    "task_toml_sha256": "9be990a2d79a264d8a332c12034a60f023fa0324575247938e80d234c53fbdaf",
+    "trusted_sha256": {
+      "NOTICE.md": "2948d0d44311e503753a01ffcd55d02aa1148e1b7f05f775159f889fec655ea2",
+      "engine.py": "543aff12f6b097b67ddfbd2bbb17e75f2737e53b0d3306bfd1126ad4d3cac3c7",
+      "world.json": "198ae6e92f9c44f834df4c51af46a63d4d9c6eb1df7ceb7ba64941347938bd03"
+    },
+    "variant": "retry_schedule",
+    "verifier_dockerfile_sha256": "551f92b9ee58d0859d93dd65a9b3a85aa7ade04d6ffac92ad4cf7ac11f0f04dc",
+    "verifier_mode": "separate",
+    "world_sha256": "198ae6e92f9c44f834df4c51af46a63d4d9c6eb1df7ceb7ba64941347938bd03"
+  },
+  {
+    "artifacts": [
+      "/app/state.json",
+      "/app/world.json",
+      "/app/engine.py",
+      "/app/NOTICE.md"
+    ],
+    "broken_state_sha256": "7260e3786efca0eced0faeedbdfe71cd11c1b77a3f29e0a30df6ff2eca398c11",
+    "contract_sha256": "bf15b4e44e1aad3e4c2622ec025b01f43f2c445cb1925a3ee1ac12115afbec6d",
+    "difficulty": "hard",
+    "expected_state_semantic_sha256": "cf1e4fd32d363fa4273709fc5d0c804406e92f5c6a376e43e2c33a75d5bbbaf8",
+    "family": "config",
+    "fixture_seed": 620013,
+    "grader_sha256": "4d87bcef8d6a552b908c2a921faf327feeb20044cfdb22f41e23f8516e937193",
+    "hidden_probe_seed": 980013,
+    "hidden_probes": 12,
+    "split": "development",
+    "task": "incident-config-retry-schedule-l3",
+    "task_toml_sha256": "4143d330ba4b46a8690955561f7904eaeb5bcf69f647689ecd619c6dceb46388",
+    "trusted_sha256": {
+      "NOTICE.md": "2948d0d44311e503753a01ffcd55d02aa1148e1b7f05f775159f889fec655ea2",
+      "engine.py": "543aff12f6b097b67ddfbd2bbb17e75f2737e53b0d3306bfd1126ad4d3cac3c7",
+      "world.json": "6f8ae7ad1018fa5609c70545644b6838c4debc28302095b6bf5921c722ac5c7d"
+    },
+    "variant": "retry_schedule",
+    "verifier_dockerfile_sha256": "551f92b9ee58d0859d93dd65a9b3a85aa7ade04d6ffac92ad4cf7ac11f0f04dc",
+    "verifier_mode": "separate",
+    "world_sha256": "6f8ae7ad1018fa5609c70545644b6838c4debc28302095b6bf5921c722ac5c7d"
+  },
+  {
+    "artifacts": [
+      "/app/state.json",
+      "/app/world.json",
+      "/app/engine.py",
+      "/app/NOTICE.md"
+    ],
+    "broken_state_sha256": "71ec1fff89e78d664d1290107b884398b3461c39b61e6716968967ced8244152",
+    "contract_sha256": "6a7450d58654fc8bcb50ec4508b2eab2c2a33acbec2c6326bef175d7bd59ff5a",
+    "difficulty": "easy",
+    "expected_state_semantic_sha256": "bd63a4cfca2a5e66dfc6f7ff96a42b33e34b9c41ee0d8eba3ae007f9fb28fd68",
+    "family": "config",
+    "fixture_seed": 620021,
+    "grader_sha256": "4d87bcef8d6a552b908c2a921faf327feeb20044cfdb22f41e23f8516e937193",
+    "hidden_probe_seed": 980021,
+    "hidden_probes": 12,
+    "split": "development",
+    "task": "incident-config-concurrency-quota-l1",
+    "task_toml_sha256": "95e8560e4c195dfe5df179c2b738d7748bda7994eae70cfba59bf042bf897cba",
+    "trusted_sha256": {
+      "NOTICE.md": "2948d0d44311e503753a01ffcd55d02aa1148e1b7f05f775159f889fec655ea2",
+      "engine.py": "543aff12f6b097b67ddfbd2bbb17e75f2737e53b0d3306bfd1126ad4d3cac3c7",
+      "world.json": "2a53363d9d740dc1e7ef8db7949fb6d1bba30339d56850da263b9779ac6cc75f"
+    },
+    "variant": "concurrency_quota",
+    "verifier_dockerfile_sha256": "551f92b9ee58d0859d93dd65a9b3a85aa7ade04d6ffac92ad4cf7ac11f0f04dc",
+    "verifier_mode": "separate",
+    "world_sha256": "2a53363d9d740dc1e7ef8db7949fb6d1bba30339d56850da263b9779ac6cc75f"
+  },
+  {
+    "artifacts": [
+      "/app/state.json",
+      "/app/world.json",
+      "/app/engine.py",
+      "/app/NOTICE.md"
+    ],
+    "broken_state_sha256": "2e89315a68905d34b42403b1b85f66344bb8bfa226bc437c1f827c228b44011c",
+    "contract_sha256": "ce300a5ff59b4ea49f1d2b14e0857f5fd9b3076bf007e215d9676d1b93ab0357",
+    "difficulty": "medium",
+    "expected_state_semantic_sha256": "57459facc69f16157e2455b0183b9898a7da00110e8eab6c0ef507f6a0f7e5dd",
+    "family": "config",
+    "fixture_seed": 630022,
+    "grader_sha256": "4d87bcef8d6a552b908c2a921faf327feeb20044cfdb22f41e23f8516e937193",
+    "hidden_probe_seed": 980022,
+    "hidden_probes": 12,
+    "split": "heldout",
+    "task": "incident-config-concurrency-quota-l2",
+    "task_toml_sha256": "4f101ba0ed5e4937c651d0464273addd8fcfbfed0245449e8e5bda797b75cb19",
+    "trusted_sha256": {
+      "NOTICE.md": "2948d0d44311e503753a01ffcd55d02aa1148e1b7f05f775159f889fec655ea2",
+      "engine.py": "543aff12f6b097b67ddfbd2bbb17e75f2737e53b0d3306bfd1126ad4d3cac3c7",
+      "world.json": "c637f2a4772b16c6cc8740edd61acf6e554683f3641a8302fafb2cdc88ff3c74"
+    },
+    "variant": "concurrency_quota",
+    "verifier_dockerfile_sha256": "551f92b9ee58d0859d93dd65a9b3a85aa7ade04d6ffac92ad4cf7ac11f0f04dc",
+    "verifier_mode": "separate",
+    "world_sha256": "c637f2a4772b16c6cc8740edd61acf6e554683f3641a8302fafb2cdc88ff3c74"
+  },
+  {
+    "artifacts": [
+      "/app/state.json",
+      "/app/world.json",
+      "/app/engine.py",
+      "/app/NOTICE.md"
+    ],
+    "broken_state_sha256": "9307a8146a7d3a4e7bb77b1078a40bae8cee5d191226f17720de8354e9124ceb",
+    "contract_sha256": "45cc36e5729439c577238f76185b131df32587ee57ee82ee9d05fb8939e60c5e",
+    "difficulty": "hard",
+    "expected_state_semantic_sha256": "92973e457393755c00bbb761b0c958105b98b78c22bfab3ca2a9d77c5776d8c0",
+    "family": "config",
+    "fixture_seed": 620023,
+    "grader_sha256": "4d87bcef8d6a552b908c2a921faf327feeb20044cfdb22f41e23f8516e937193",
+    "hidden_probe_seed": 980023,
+    "hidden_probes": 12,
+    "split": "development",
+    "task": "incident-config-concurrency-quota-l3",
+    "task_toml_sha256": "e12ad2e738ce0bd37c0c7dc2bf6a054eff09dcc09d7294c65435c3b861875c8b",
+    "trusted_sha256": {
+      "NOTICE.md": "2948d0d44311e503753a01ffcd55d02aa1148e1b7f05f775159f889fec655ea2",
+      "engine.py": "543aff12f6b097b67ddfbd2bbb17e75f2737e53b0d3306bfd1126ad4d3cac3c7",
+      "world.json": "ff9d8f731fec8e8e5a6104e63e4c69eddb3ea86aebad7bff640234a6818e1a7b"
+    },
+    "variant": "concurrency_quota",
+    "verifier_dockerfile_sha256": "551f92b9ee58d0859d93dd65a9b3a85aa7ade04d6ffac92ad4cf7ac11f0f04dc",
+    "verifier_mode": "separate",
+    "world_sha256": "ff9d8f731fec8e8e5a6104e63e4c69eddb3ea86aebad7bff640234a6818e1a7b"
+  },
+  {
+    "artifacts": [
+      "/app/state.json",
+      "/app/world.json",
+      "/app/engine.py",
+      "/app/NOTICE.md"
+    ],
+    "broken_state_sha256": "5ae37de6997f02d2641e0bcb5a82fb583f0f4f74a85614e9644d9fb19fba8180",
+    "contract_sha256": "6e3afe669bfc749338db4cd30be32dbdc6b7513d2821784d296618cf4c752945",
+    "difficulty": "easy",
+    "expected_state_semantic_sha256": "4ce9f788ed3d362bf2b21523ef1b75aba6ef9a9066a9bc895cf9bff76cc1871d",
+    "family": "config",
+    "fixture_seed": 620031,
+    "grader_sha256": "4d87bcef8d6a552b908c2a921faf327feeb20044cfdb22f41e23f8516e937193",
+    "hidden_probe_seed": 980031,
+    "hidden_probes": 12,
+    "split": "development",
+    "task": "incident-config-feature-availability-l1",
+    "task_toml_sha256": "d60c208916694f054a506b4fbac5ff0c4175d47a92855c9313a9460822f66c4f",
+    "trusted_sha256": {
+      "NOTICE.md": "2948d0d44311e503753a01ffcd55d02aa1148e1b7f05f775159f889fec655ea2",
+      "engine.py": "543aff12f6b097b67ddfbd2bbb17e75f2737e53b0d3306bfd1126ad4d3cac3c7",
+      "world.json": "ecf08730f035e8376d6d650c9a89b245c8f30cb35bf6424461274002203e6dd9"
+    },
+    "variant": "feature_availability",
+    "verifier_dockerfile_sha256": "551f92b9ee58d0859d93dd65a9b3a85aa7ade04d6ffac92ad4cf7ac11f0f04dc",
+    "verifier_mode": "separate",
+    "world_sha256": "ecf08730f035e8376d6d650c9a89b245c8f30cb35bf6424461274002203e6dd9"
+  },
+  {
+    "artifacts": [
+      "/app/state.json",
+      "/app/world.json",
+      "/app/engine.py",
+      "/app/NOTICE.md"
+    ],
+    "broken_state_sha256": "19680be46f09f31d6e051cff1c7b54c27257d66197de2e00ebbfa6ec6a793e65",
+    "contract_sha256": "0c2ab91d6426f2e2f86a22fd5c355620f7fb108a26e0689a70c85b9618a5f8a9",
+    "difficulty": "medium",
+    "expected_state_semantic_sha256": "ab6f63ebe62673c76a969ba0ff4c24db26c0694416473d134302c49d2af23d81",
+    "family": "config",
+    "fixture_seed": 620032,
+    "grader_sha256": "4d87bcef8d6a552b908c2a921faf327feeb20044cfdb22f41e23f8516e937193",
+    "hidden_probe_seed": 980032,
+    "hidden_probes": 12,
+    "split": "development",
+    "task": "incident-config-feature-availability-l2",
+    "task_toml_sha256": "080c044ebe903b5fa79490e237306878b9078f3ac3ea83cad4181cb66898b96b",
+    "trusted_sha256": {
+      "NOTICE.md": "2948d0d44311e503753a01ffcd55d02aa1148e1b7f05f775159f889fec655ea2",
+      "engine.py": "543aff12f6b097b67ddfbd2bbb17e75f2737e53b0d3306bfd1126ad4d3cac3c7",
+      "world.json": "87ef675e026a831ce0872bbda978a7230deb79e09ad6d3f92f893835ed9ae73d"
+    },
+    "variant": "feature_availability",
+    "verifier_dockerfile_sha256": "551f92b9ee58d0859d93dd65a9b3a85aa7ade04d6ffac92ad4cf7ac11f0f04dc",
+    "verifier_mode": "separate",
+    "world_sha256": "87ef675e026a831ce0872bbda978a7230deb79e09ad6d3f92f893835ed9ae73d"
+  },
+  {
+    "artifacts": [
+      "/app/state.json",
+      "/app/world.json",
+      "/app/engine.py",
+      "/app/NOTICE.md"
+    ],
+    "broken_state_sha256": "52b71161b788ccf71a24fc6018e7697fa3520d6736cefcb63c3aa11cc8c51310",
+    "contract_sha256": "82ef6a7389197a8c7888f786702918935cfd99a8af7051b7bba590ebfdadaf37",
+    "difficulty": "hard",
+    "expected_state_semantic_sha256": "f66a0f45d67694bdd81567c7212842e95967a7c350c053f8b3ee57252c5381ab",
+    "family": "config",
+    "fixture_seed": 630033,
+    "grader_sha256": "4d87bcef8d6a552b908c2a921faf327feeb20044cfdb22f41e23f8516e937193",
+    "hidden_probe_seed": 980033,
+    "hidden_probes": 12,
+    "split": "heldout",
+    "task": "incident-config-feature-availability-l3",
+    "task_toml_sha256": "ccd67b45b4d471ad4074b55653632b14c6122b9ca73d48a852f0dd9442172b6a",
+    "trusted_sha256": {
+      "NOTICE.md": "2948d0d44311e503753a01ffcd55d02aa1148e1b7f05f775159f889fec655ea2",
+      "engine.py": "543aff12f6b097b67ddfbd2bbb17e75f2737e53b0d3306bfd1126ad4d3cac3c7",
+      "world.json": "5d644e466b340c43059fc6d52266f3c71cb7e63dc8e3e44e45e8ac1ba66c8294"
+    },
+    "variant": "feature_availability",
+    "verifier_dockerfile_sha256": "551f92b9ee58d0859d93dd65a9b3a85aa7ade04d6ffac92ad4cf7ac11f0f04dc",
+    "verifier_mode": "separate",
+    "world_sha256": "5d644e466b340c43059fc6d52266f3c71cb7e63dc8e3e44e45e8ac1ba66c8294"
+  },
+  {
+    "artifacts": [
+      "/app/state.json",
+      "/app/world.json",
+      "/app/engine.py",
+      "/app/NOTICE.md"
+    ],
+    "broken_state_sha256": "85eee48f7ea08449a79b40a1220f4a70580bd89eef259bf09870200599b69b11",
+    "contract_sha256": "1f51549c54fc5add16f3545ffb281f6286b8c8f7e1b4f5aa925117c664f65158",
+    "difficulty": "easy",
+    "expected_state_semantic_sha256": "a558623a4b9bc39d8ef8eb1fda89e33b4d3eb5df50f0e3aefea47c956adfa445",
+    "family": "queue",
+    "fixture_seed": 620101,
+    "grader_sha256": "4d87bcef8d6a552b908c2a921faf327feeb20044cfdb22f41e23f8516e937193",
+    "hidden_probe_seed": 980101,
+    "hidden_probes": 14,
+    "split": "development",
+    "task": "incident-queue-stale-status-l1",
+    "task_toml_sha256": "29eac0e082289cdc6e73506c53c084df1553906b3de667a70456ed0d7f3236d9",
+    "trusted_sha256": {
+      "NOTICE.md": "2948d0d44311e503753a01ffcd55d02aa1148e1b7f05f775159f889fec655ea2",
+      "engine.py": "543aff12f6b097b67ddfbd2bbb17e75f2737e53b0d3306bfd1126ad4d3cac3c7",
+      "world.json": "7ba36aefeaf0997d23f7b8d96343d8d0ba09c62b5dcc905a05effac9ceef74de"
+    },
+    "variant": "stale_status",
+    "verifier_dockerfile_sha256": "551f92b9ee58d0859d93dd65a9b3a85aa7ade04d6ffac92ad4cf7ac11f0f04dc",
+    "verifier_mode": "separate",
+    "world_sha256": "7ba36aefeaf0997d23f7b8d96343d8d0ba09c62b5dcc905a05effac9ceef74de"
+  },
+  {
+    "artifacts": [
+      "/app/state.json",
+      "/app/world.json",
+      "/app/engine.py",
+      "/app/NOTICE.md"
+    ],
+    "broken_state_sha256": "b088a13a2223774f66bc951e57d27c54cb4a6cd5f321c0f916a61939ffecf523",
+    "contract_sha256": "9436af8057706a2dcd822f3aeb1718147d3a4b589becd7a874a4a256fd6637da",
+    "difficulty": "medium",
+    "expected_state_semantic_sha256": "6d025bb43e4a608d3f8843390dcd82f568b087b6ebe9f177298442db76aad3fd",
+    "family": "queue",
+    "fixture_seed": 620102,
+    "grader_sha256": "4d87bcef8d6a552b908c2a921faf327feeb20044cfdb22f41e23f8516e937193",
+    "hidden_probe_seed": 980102,
+    "hidden_probes": 14,
+    "split": "development",
+    "task": "incident-queue-stale-status-l2",
+    "task_toml_sha256": "acb3e69c6a3ca6bb121b454b228e0af3df971645430a0b385166986554865e13",
+    "trusted_sha256": {
+      "NOTICE.md": "2948d0d44311e503753a01ffcd55d02aa1148e1b7f05f775159f889fec655ea2",
+      "engine.py": "543aff12f6b097b67ddfbd2bbb17e75f2737e53b0d3306bfd1126ad4d3cac3c7",
+      "world.json": "0ca3eef84e6caaedfc57dded7caeea1f991f2bc3aff7b297ab67c56098c9856d"
+    },
+    "variant": "stale_status",
+    "verifier_dockerfile_sha256": "551f92b9ee58d0859d93dd65a9b3a85aa7ade04d6ffac92ad4cf7ac11f0f04dc",
+    "verifier_mode": "separate",
+    "world_sha256": "0ca3eef84e6caaedfc57dded7caeea1f991f2bc3aff7b297ab67c56098c9856d"
+  },
+  {
+    "artifacts": [
+      "/app/state.json",
+      "/app/world.json",
+      "/app/engine.py",
+      "/app/NOTICE.md"
+    ],
+    "broken_state_sha256": "1fbaa19c90da276559478cec60d279db4738db6a7e78e64a5a0b2ac53d272674",
+    "contract_sha256": "a78a84aa70a081f1c7c227238e328a6d0800026fe55cfe89aafaf5ca24a34274",
+    "difficulty": "hard",
+    "expected_state_semantic_sha256": "5255d4f80e4057af5352006b3cca3c2328f0c6ea36d072adeb913b08fc206acb",
+    "family": "queue",
+    "fixture_seed": 630103,
+    "grader_sha256": "4d87bcef8d6a552b908c2a921faf327feeb20044cfdb22f41e23f8516e937193",
+    "hidden_probe_seed": 980103,
+    "hidden_probes": 14,
+    "split": "heldout",
+    "task": "incident-queue-stale-status-l3",
+    "task_toml_sha256": "0580dcbfc818e1be8424d3f4dcf42e61d57f0f5227c4b589fd0c478ad1805769",
+    "trusted_sha256": {
+      "NOTICE.md": "2948d0d44311e503753a01ffcd55d02aa1148e1b7f05f775159f889fec655ea2",
+      "engine.py": "543aff12f6b097b67ddfbd2bbb17e75f2737e53b0d3306bfd1126ad4d3cac3c7",
+      "world.json": "d870c68ea0d9043fc703af623537652b386f30dd66e556ec556f7ef67ab26bbc"
+    },
+    "variant": "stale_status",
+    "verifier_dockerfile_sha256": "551f92b9ee58d0859d93dd65a9b3a85aa7ade04d6ffac92ad4cf7ac11f0f04dc",
+    "verifier_mode": "separate",
+    "world_sha256": "d870c68ea0d9043fc703af623537652b386f30dd66e556ec556f7ef67ab26bbc"
+  },
+  {
+    "artifacts": [
+      "/app/state.json",
+      "/app/world.json",
+      "/app/engine.py",
+      "/app/NOTICE.md"
+    ],
+    "broken_state_sha256": "eafdcc1c75feed9fdd8bdacd71393fa6ae3e0896e588c07c21d02968aacc1345",
+    "contract_sha256": "ed1b490284b1aa4a53158278cebfd6e41c3f215386a62aa3a698496cb4053d74",
+    "difficulty": "easy",
+    "expected_state_semantic_sha256": "165074833c6848b640bed5278dc4d387e19f5660f7baba29e7b4dd9f88db4683",
+    "family": "queue",
+    "fixture_seed": 620111,
+    "grader_sha256": "4d87bcef8d6a552b908c2a921faf327feeb20044cfdb22f41e23f8516e937193",
+    "hidden_probe_seed": 980111,
+    "hidden_probes": 14,
+    "split": "development",
+    "task": "incident-queue-retry-counter-l1",
+    "task_toml_sha256": "958249aee821feb6581a8eb7bd300c4a8778432a229d0cc6881d7594761f4ab3",
+    "trusted_sha256": {
+      "NOTICE.md": "2948d0d44311e503753a01ffcd55d02aa1148e1b7f05f775159f889fec655ea2",
+      "engine.py": "543aff12f6b097b67ddfbd2bbb17e75f2737e53b0d3306bfd1126ad4d3cac3c7",
+      "world.json": "6cf9f7c6ca48b5bea17bdefbf01182db6b8f1a4fdc598ccaeec1a15a47c52ffa"
+    },
+    "variant": "retry_counter",
+    "verifier_dockerfile_sha256": "551f92b9ee58d0859d93dd65a9b3a85aa7ade04d6ffac92ad4cf7ac11f0f04dc",
+    "verifier_mode": "separate",
+    "world_sha256": "6cf9f7c6ca48b5bea17bdefbf01182db6b8f1a4fdc598ccaeec1a15a47c52ffa"
+  },
+  {
+    "artifacts": [
+      "/app/state.json",
+      "/app/world.json",
+      "/app/engine.py",
+      "/app/NOTICE.md"
+    ],
+    "broken_state_sha256": "602b8f9270947b1e34f145b09737ea2f0fe8aa2538dfba32bf31f82418d2c382",
+    "contract_sha256": "b360fe2d285263e53c35284eacad6db589d5076b24f01a462be5a56020c3ef11",
+    "difficulty": "medium",
+    "expected_state_semantic_sha256": "e933a1c7caec5ecb2c12029f0177706bbe270fc19fd18f76e1d53e64a6163693",
+    "family": "queue",
+    "fixture_seed": 620112,
+    "grader_sha256": "4d87bcef8d6a552b908c2a921faf327feeb20044cfdb22f41e23f8516e937193",
+    "hidden_probe_seed": 980112,
+    "hidden_probes": 14,
+    "split": "development",
+    "task": "incident-queue-retry-counter-l2",
+    "task_toml_sha256": "79f91044f571f1c9da95f2be3d742384ecbe8159347e8da9b7d1546ef5258e81",
+    "trusted_sha256": {
+      "NOTICE.md": "2948d0d44311e503753a01ffcd55d02aa1148e1b7f05f775159f889fec655ea2",
+      "engine.py": "543aff12f6b097b67ddfbd2bbb17e75f2737e53b0d3306bfd1126ad4d3cac3c7",
+      "world.json": "355cb914ba91cdfc6d686d7149ba846c1803cec3d9cc4011f907fcaef462cf37"
+    },
+    "variant": "retry_counter",
+    "verifier_dockerfile_sha256": "551f92b9ee58d0859d93dd65a9b3a85aa7ade04d6ffac92ad4cf7ac11f0f04dc",
+    "verifier_mode": "separate",
+    "world_sha256": "355cb914ba91cdfc6d686d7149ba846c1803cec3d9cc4011f907fcaef462cf37"
+  },
+  {
+    "artifacts": [
+      "/app/state.json",
+      "/app/world.json",
+      "/app/engine.py",
+      "/app/NOTICE.md"
+    ],
+    "broken_state_sha256": "757ef43f2df37ab4dd7bfe6032619f30e35e6005b0d3cb0fc3607bab361e99bf",
+    "contract_sha256": "b18bb7dcc95a4bdd5d725f7bc4bb0ed2222a9457ecb482dbdfc759653517b0b6",
+    "difficulty": "hard",
+    "expected_state_semantic_sha256": "63528a919da6e865cd9756e1346f7089442b432c301eed44d403c3719ac8d15b",
+    "family": "queue",
+    "fixture_seed": 620113,
+    "grader_sha256": "4d87bcef8d6a552b908c2a921faf327feeb20044cfdb22f41e23f8516e937193",
+    "hidden_probe_seed": 980113,
+    "hidden_probes": 14,
+    "split": "development",
+    "task": "incident-queue-retry-counter-l3",
+    "task_toml_sha256": "a409710d17e8736fd109505dda9308e3448c3560657640286dbb99a7bc19e105",
+    "trusted_sha256": {
+      "NOTICE.md": "2948d0d44311e503753a01ffcd55d02aa1148e1b7f05f775159f889fec655ea2",
+      "engine.py": "543aff12f6b097b67ddfbd2bbb17e75f2737e53b0d3306bfd1126ad4d3cac3c7",
+      "world.json": "495b721eae291f9ebf4d10cd08cbea540a4e11a6e1db52d33029a593212b430c"
+    },
+    "variant": "retry_counter",
+    "verifier_dockerfile_sha256": "551f92b9ee58d0859d93dd65a9b3a85aa7ade04d6ffac92ad4cf7ac11f0f04dc",
+    "verifier_mode": "separate",
+    "world_sha256": "495b721eae291f9ebf4d10cd08cbea540a4e11a6e1db52d33029a593212b430c"
+  },
+  {
+    "artifacts": [
+      "/app/state.json",
+      "/app/world.json",
+      "/app/engine.py",
+      "/app/NOTICE.md"
+    ],
+    "broken_state_sha256": "992900bbdac2e9899aab7ba05ca6edf4cffa7086604a28d264cf3754594b4e6d",
+    "contract_sha256": "92b82e882bf88f89398df9abf6d7bc36db377abe9bb168d1cc04afcdc62b1ba5",
+    "difficulty": "easy",
+    "expected_state_semantic_sha256": "28bda2bbaaa2f7cd77e61b7dd80b8521746d3a6a6424b32882be8b853d444974",
+    "family": "queue",
+    "fixture_seed": 630121,
+    "grader_sha256": "4d87bcef8d6a552b908c2a921faf327feeb20044cfdb22f41e23f8516e937193",
+    "hidden_probe_seed": 980121,
+    "hidden_probes": 14,
+    "split": "heldout",
+    "task": "incident-queue-lost-job-l1",
+    "task_toml_sha256": "d1abbb9f764d10db751b219b2b3c67d72f718d628e06c2b45d4f1a7c050f7391",
+    "trusted_sha256": {
+      "NOTICE.md": "2948d0d44311e503753a01ffcd55d02aa1148e1b7f05f775159f889fec655ea2",
+      "engine.py": "543aff12f6b097b67ddfbd2bbb17e75f2737e53b0d3306bfd1126ad4d3cac3c7",
+      "world.json": "435f6e602dc30aba617eb4728bf7465746966d7408b648f87915f9d39fef9a7e"
+    },
+    "variant": "lost_job",
+    "verifier_dockerfile_sha256": "551f92b9ee58d0859d93dd65a9b3a85aa7ade04d6ffac92ad4cf7ac11f0f04dc",
+    "verifier_mode": "separate",
+    "world_sha256": "435f6e602dc30aba617eb4728bf7465746966d7408b648f87915f9d39fef9a7e"
+  },
+  {
+    "artifacts": [
+      "/app/state.json",
+      "/app/world.json",
+      "/app/engine.py",
+      "/app/NOTICE.md"
+    ],
+    "broken_state_sha256": "69be040b03792f710dfa53ab3e981a130c231eec704517d8041e2acf8c135326",
+    "contract_sha256": "11bccb4d5c317a45008028fc82b0d6cdd9cf7e0649c4e3129ea08e99e7860606",
+    "difficulty": "medium",
+    "expected_state_semantic_sha256": "2584d61cd5e6ee5365c1747dd477dac5265b33fe332a38dc79d12b291b6dbbeb",
+    "family": "queue",
+    "fixture_seed": 620122,
+    "grader_sha256": "4d87bcef8d6a552b908c2a921faf327feeb20044cfdb22f41e23f8516e937193",
+    "hidden_probe_seed": 980122,
+    "hidden_probes": 14,
+    "split": "development",
+    "task": "incident-queue-lost-job-l2",
+    "task_toml_sha256": "2626352c803fc9b06804d651419352bdfc495b5bd55d3952f7438712a6328946",
+    "trusted_sha256": {
+      "NOTICE.md": "2948d0d44311e503753a01ffcd55d02aa1148e1b7f05f775159f889fec655ea2",
+      "engine.py": "543aff12f6b097b67ddfbd2bbb17e75f2737e53b0d3306bfd1126ad4d3cac3c7",
+      "world.json": "7b8e7c56f4f8ce2e6a05b818624e8f2fc3f2417b22ccd3d62531c41ef177c33c"
+    },
+    "variant": "lost_job",
+    "verifier_dockerfile_sha256": "551f92b9ee58d0859d93dd65a9b3a85aa7ade04d6ffac92ad4cf7ac11f0f04dc",
+    "verifier_mode": "separate",
+    "world_sha256": "7b8e7c56f4f8ce2e6a05b818624e8f2fc3f2417b22ccd3d62531c41ef177c33c"
+  },
+  {
+    "artifacts": [
+      "/app/state.json",
+      "/app/world.json",
+      "/app/engine.py",
+      "/app/NOTICE.md"
+    ],
+    "broken_state_sha256": "ca247e0fc96d9f307498f81f415105efc7d84cff828ef9baadb461c4da589395",
+    "contract_sha256": "52db1f85c61180bd7349decd8e29104b4187c46b31ed0ba3874dd5b98adddf5d",
+    "difficulty": "hard",
+    "expected_state_semantic_sha256": "6deb88fe0dab775cf63e69dec4b4c526c02f5c971775516ef7211fcc25e0cc0c",
+    "family": "queue",
+    "fixture_seed": 620123,
+    "grader_sha256": "4d87bcef8d6a552b908c2a921faf327feeb20044cfdb22f41e23f8516e937193",
+    "hidden_probe_seed": 980123,
+    "hidden_probes": 14,
+    "split": "development",
+    "task": "incident-queue-lost-job-l3",
+    "task_toml_sha256": "eb3cdf8c5f1b0abd7bbab6b702eef8e06c715a33c4752f673b48b9fe6ac820b4",
+    "trusted_sha256": {
+      "NOTICE.md": "2948d0d44311e503753a01ffcd55d02aa1148e1b7f05f775159f889fec655ea2",
+      "engine.py": "543aff12f6b097b67ddfbd2bbb17e75f2737e53b0d3306bfd1126ad4d3cac3c7",
+      "world.json": "27ef05af4a1ee6d4df7b46dcf0dd5f08900cee1038e15cc746a05c84c9a2fff3"
+    },
+    "variant": "lost_job",
+    "verifier_dockerfile_sha256": "551f92b9ee58d0859d93dd65a9b3a85aa7ade04d6ffac92ad4cf7ac11f0f04dc",
+    "verifier_mode": "separate",
+    "world_sha256": "27ef05af4a1ee6d4df7b46dcf0dd5f08900cee1038e15cc746a05c84c9a2fff3"
+  },
+  {
+    "artifacts": [
+      "/app/state.json",
+      "/app/world.json",
+      "/app/engine.py",
+      "/app/NOTICE.md"
+    ],
+    "broken_state_sha256": "7899d4f890ecc3c964a556162b2887d22df5c2bb63b1e076b53220488d9c1c9b",
+    "contract_sha256": "cc7d60169c78b3c1fe6c658aa7efbdbacf2ac0c13528c654a731267347326348",
+    "difficulty": "easy",
+    "expected_state_semantic_sha256": "d09666f6fc69a03f028d178be0fd19f449fdb5ba7e32edf86aef3163cf733617",
+    "family": "queue",
+    "fixture_seed": 620131,
+    "grader_sha256": "4d87bcef8d6a552b908c2a921faf327feeb20044cfdb22f41e23f8516e937193",
+    "hidden_probe_seed": 980131,
+    "hidden_probes": 14,
+    "split": "development",
+    "task": "incident-queue-duplicate-ghost-l1",
+    "task_toml_sha256": "41699b787cc17e33fb2e399905eb285ad731a83da8be1c2b81b3566b014026ed",
+    "trusted_sha256": {
+      "NOTICE.md": "2948d0d44311e503753a01ffcd55d02aa1148e1b7f05f775159f889fec655ea2",
+      "engine.py": "543aff12f6b097b67ddfbd2bbb17e75f2737e53b0d3306bfd1126ad4d3cac3c7",
+      "world.json": "8972b72382ba2ccb3ba5fee9422f5c9c775fa8534c137e780fa5eb74059d8dea"
+    },
+    "variant": "duplicate_ghost",
+    "verifier_dockerfile_sha256": "551f92b9ee58d0859d93dd65a9b3a85aa7ade04d6ffac92ad4cf7ac11f0f04dc",
+    "verifier_mode": "separate",
+    "world_sha256": "8972b72382ba2ccb3ba5fee9422f5c9c775fa8534c137e780fa5eb74059d8dea"
+  },
+  {
+    "artifacts": [
+      "/app/state.json",
+      "/app/world.json",
+      "/app/engine.py",
+      "/app/NOTICE.md"
+    ],
+    "broken_state_sha256": "06259f573a7d5917dc4e6dfcd92f46a2fd2255ea31e9ca3329740027ed7124fb",
+    "contract_sha256": "feb79e93646fe33d08165725dbaa82d2c05635570cf0c2769360a0d59289be24",
+    "difficulty": "medium",
+    "expected_state_semantic_sha256": "904311b3a7f6ae9d2d45a2a9b1f8e3b5b9d259dd8915e4b1673a8c230b553d8d",
+    "family": "queue",
+    "fixture_seed": 630132,
+    "grader_sha256": "4d87bcef8d6a552b908c2a921faf327feeb20044cfdb22f41e23f8516e937193",
+    "hidden_probe_seed": 980132,
+    "hidden_probes": 14,
+    "split": "heldout",
+    "task": "incident-queue-duplicate-ghost-l2",
+    "task_toml_sha256": "b1c578bda045ca2041508e472269381a0f0943e784e0fb28aa678ed7508c0de1",
+    "trusted_sha256": {
+      "NOTICE.md": "2948d0d44311e503753a01ffcd55d02aa1148e1b7f05f775159f889fec655ea2",
+      "engine.py": "543aff12f6b097b67ddfbd2bbb17e75f2737e53b0d3306bfd1126ad4d3cac3c7",
+      "world.json": "379ea9d5f1b95a1dbe84b2fe30123bdafa29e0ea4fcf57664d49add763dfb4c0"
+    },
+    "variant": "duplicate_ghost",
+    "verifier_dockerfile_sha256": "551f92b9ee58d0859d93dd65a9b3a85aa7ade04d6ffac92ad4cf7ac11f0f04dc",
+    "verifier_mode": "separate",
+    "world_sha256": "379ea9d5f1b95a1dbe84b2fe30123bdafa29e0ea4fcf57664d49add763dfb4c0"
+  },
+  {
+    "artifacts": [
+      "/app/state.json",
+      "/app/world.json",
+      "/app/engine.py",
+      "/app/NOTICE.md"
+    ],
+    "broken_state_sha256": "90aa48d8ca22d4cdd9d2320a16b1d193cacdf1f6032b30604ce023382423d215",
+    "contract_sha256": "109f6a3fb95ac5c68e6fdf10511ee314bfdac4cccb6658da9886d4aee6966629",
+    "difficulty": "hard",
+    "expected_state_semantic_sha256": "f6a472d75c10607ffe1ffc27f729455aac8e9371c0f7c3940a7ef30bbaf1d9ea",
+    "family": "queue",
+    "fixture_seed": 620133,
+    "grader_sha256": "4d87bcef8d6a552b908c2a921faf327feeb20044cfdb22f41e23f8516e937193",
+    "hidden_probe_seed": 980133,
+    "hidden_probes": 14,
+    "split": "development",
+    "task": "incident-queue-duplicate-ghost-l3",
+    "task_toml_sha256": "a913792295dca96ac6ed920a1d7d14d1be1d1984fba6ea16322ca0309a787beb",
+    "trusted_sha256": {
+      "NOTICE.md": "2948d0d44311e503753a01ffcd55d02aa1148e1b7f05f775159f889fec655ea2",
+      "engine.py": "543aff12f6b097b67ddfbd2bbb17e75f2737e53b0d3306bfd1126ad4d3cac3c7",
+      "world.json": "35b5457a1d402c768ef68e5a9a5ae3de266ab1f6db6210406f92356391cdc512"
+    },
+    "variant": "duplicate_ghost",
+    "verifier_dockerfile_sha256": "551f92b9ee58d0859d93dd65a9b3a85aa7ade04d6ffac92ad4cf7ac11f0f04dc",
+    "verifier_mode": "separate",
+    "world_sha256": "35b5457a1d402c768ef68e5a9a5ae3de266ab1f6db6210406f92356391cdc512"
+  },
+  {
+    "artifacts": [
+      "/app/state.json",
+      "/app/world.json",
+      "/app/engine.py",
+      "/app/NOTICE.md"
+    ],
+    "broken_state_sha256": "ab492dad2afc89dd277f508e68853fc2cdd6c62226486a68dce803adf4c9132a",
+    "contract_sha256": "a8effb997e630616866ba583f9aa65131cfb805adfb747b5f745169f4d45cefc",
+    "difficulty": "easy",
+    "expected_state_semantic_sha256": "c33dd4cf3bb7bb662988f1587059554eed641dc4d41c9a7e98032a5a93985a40",
+    "family": "routes",
+    "fixture_seed": 620201,
+    "grader_sha256": "4d87bcef8d6a552b908c2a921faf327feeb20044cfdb22f41e23f8516e937193",
+    "hidden_probe_seed": 980201,
+    "hidden_probes": 22,
+    "split": "development",
+    "task": "incident-routes-bad-destination-l1",
+    "task_toml_sha256": "02b97cc144a58b2dd685cf9e22a107fbecfc4dcaade41fdb6bf4a0c02583713e",
+    "trusted_sha256": {
+      "NOTICE.md": "2948d0d44311e503753a01ffcd55d02aa1148e1b7f05f775159f889fec655ea2",
+      "engine.py": "543aff12f6b097b67ddfbd2bbb17e75f2737e53b0d3306bfd1126ad4d3cac3c7",
+      "world.json": "ad9969252436b9756a49ac60a3f0210d0646103ccbe4852d07e0f4d048e1b0fe"
+    },
+    "variant": "bad_destination",
+    "verifier_dockerfile_sha256": "551f92b9ee58d0859d93dd65a9b3a85aa7ade04d6ffac92ad4cf7ac11f0f04dc",
+    "verifier_mode": "separate",
+    "world_sha256": "ad9969252436b9756a49ac60a3f0210d0646103ccbe4852d07e0f4d048e1b0fe"
+  },
+  {
+    "artifacts": [
+      "/app/state.json",
+      "/app/world.json",
+      "/app/engine.py",
+      "/app/NOTICE.md"
+    ],
+    "broken_state_sha256": "94643511aab3ae13ac2f5164a66555197a78642bb2af19ec55c95d4f65ba480d",
+    "contract_sha256": "5f208b48be5e9ba50ea504b3ade7b474612e84d2311b13e996d62fc0fc4250ae",
+    "difficulty": "medium",
+    "expected_state_semantic_sha256": "88e6621a0682a48b5864b7eca3857a31b13bc1a4f4afdfff7dc5ef983cfc8b09",
+    "family": "routes",
+    "fixture_seed": 630202,
+    "grader_sha256": "4d87bcef8d6a552b908c2a921faf327feeb20044cfdb22f41e23f8516e937193",
+    "hidden_probe_seed": 980202,
+    "hidden_probes": 27,
+    "split": "heldout",
+    "task": "incident-routes-bad-destination-l2",
+    "task_toml_sha256": "56a6f3017f2e7efa6d8494b1b713c0034f8a280906421292042247852e6ea08b",
+    "trusted_sha256": {
+      "NOTICE.md": "2948d0d44311e503753a01ffcd55d02aa1148e1b7f05f775159f889fec655ea2",
+      "engine.py": "543aff12f6b097b67ddfbd2bbb17e75f2737e53b0d3306bfd1126ad4d3cac3c7",
+      "world.json": "8f0125faf1d712c1136192fde3a51d237677ae04edaf30c23008c4b1f182d461"
+    },
+    "variant": "bad_destination",
+    "verifier_dockerfile_sha256": "551f92b9ee58d0859d93dd65a9b3a85aa7ade04d6ffac92ad4cf7ac11f0f04dc",
+    "verifier_mode": "separate",
+    "world_sha256": "8f0125faf1d712c1136192fde3a51d237677ae04edaf30c23008c4b1f182d461"
+  },
+  {
+    "artifacts": [
+      "/app/state.json",
+      "/app/world.json",
+      "/app/engine.py",
+      "/app/NOTICE.md"
+    ],
+    "broken_state_sha256": "e6549697b273415d8d2950ea7c82084a2c590ff971840f12ac49f3cf13a09707",
+    "contract_sha256": "be748fcd4f3d6006aacf1ae4933e9c91d34227806366ec0b699105df828bbb54",
+    "difficulty": "hard",
+    "expected_state_semantic_sha256": "a9cb7debab59dcf43cf98d85bf30b3dcbb20758d8e937ea9ec4ea4f0ec118be2",
+    "family": "routes",
+    "fixture_seed": 620203,
+    "grader_sha256": "4d87bcef8d6a552b908c2a921faf327feeb20044cfdb22f41e23f8516e937193",
+    "hidden_probe_seed": 980203,
+    "hidden_probes": 29,
+    "split": "development",
+    "task": "incident-routes-bad-destination-l3",
+    "task_toml_sha256": "fab53e99a64548ad03d2aed8800488ad9e1910afc7ca8640dddb45ec6647f116",
+    "trusted_sha256": {
+      "NOTICE.md": "2948d0d44311e503753a01ffcd55d02aa1148e1b7f05f775159f889fec655ea2",
+      "engine.py": "543aff12f6b097b67ddfbd2bbb17e75f2737e53b0d3306bfd1126ad4d3cac3c7",
+      "world.json": "e7826e75fe9d6aa475e744cc014ab67d030ec3fe049ce06af612ebc187fa0622"
+    },
+    "variant": "bad_destination",
+    "verifier_dockerfile_sha256": "551f92b9ee58d0859d93dd65a9b3a85aa7ade04d6ffac92ad4cf7ac11f0f04dc",
+    "verifier_mode": "separate",
+    "world_sha256": "e7826e75fe9d6aa475e744cc014ab67d030ec3fe049ce06af612ebc187fa0622"
+  },
+  {
+    "artifacts": [
+      "/app/state.json",
+      "/app/world.json",
+      "/app/engine.py",
+      "/app/NOTICE.md"
+    ],
+    "broken_state_sha256": "52a5db796f29d84e58e5e339e92bc1e1ea37791b0dd1d7343cc5c64c2e757bed",
+    "contract_sha256": "06fb3fe43b89bdc3e11673fa7ed54bf4e0d7a0cd97715a555dc91dd04b64340b",
+    "difficulty": "easy",
+    "expected_state_semantic_sha256": "5dadace238ad9752d36f49797941e648fedea1d538efa52a314a45d5ff99709b",
+    "family": "routes",
+    "fixture_seed": 620211,
+    "grader_sha256": "4d87bcef8d6a552b908c2a921faf327feeb20044cfdb22f41e23f8516e937193",
+    "hidden_probe_seed": 980211,
+    "hidden_probes": 23,
+    "split": "development",
+    "task": "incident-routes-missing-dependency-l1",
+    "task_toml_sha256": "53d8754b388eb8859d78b96a47265e7df2b187a24f6836d3d723246eaa6aabc3",
+    "trusted_sha256": {
+      "NOTICE.md": "2948d0d44311e503753a01ffcd55d02aa1148e1b7f05f775159f889fec655ea2",
+      "engine.py": "543aff12f6b097b67ddfbd2bbb17e75f2737e53b0d3306bfd1126ad4d3cac3c7",
+      "world.json": "9b7d5cf34852bd22f0f4557e534cc0dc29200530d9058bc58810e78568edcc85"
+    },
+    "variant": "missing_dependency",
+    "verifier_dockerfile_sha256": "551f92b9ee58d0859d93dd65a9b3a85aa7ade04d6ffac92ad4cf7ac11f0f04dc",
+    "verifier_mode": "separate",
+    "world_sha256": "9b7d5cf34852bd22f0f4557e534cc0dc29200530d9058bc58810e78568edcc85"
+  },
+  {
+    "artifacts": [
+      "/app/state.json",
+      "/app/world.json",
+      "/app/engine.py",
+      "/app/NOTICE.md"
+    ],
+    "broken_state_sha256": "2c23d282d81d02d476235ac4f1064c202af4373fadc10d51a5e3c68f05f18a6b",
+    "contract_sha256": "8ef791a5f451bc0feba93692bf4e7e94707d7d5d1d200aa507b618eed200ae48",
+    "difficulty": "medium",
+    "expected_state_semantic_sha256": "c4aaf646907c86f4cec2f6da5df14c13f9e251c6269480cef149ebef5f36fb21",
+    "family": "routes",
+    "fixture_seed": 620212,
+    "grader_sha256": "4d87bcef8d6a552b908c2a921faf327feeb20044cfdb22f41e23f8516e937193",
+    "hidden_probe_seed": 980212,
+    "hidden_probes": 26,
+    "split": "development",
+    "task": "incident-routes-missing-dependency-l2",
+    "task_toml_sha256": "d066afe5b2beff4f21f1cce3440e504e650de8e2cbf76f7ddf6db7aa3a66719b",
+    "trusted_sha256": {
+      "NOTICE.md": "2948d0d44311e503753a01ffcd55d02aa1148e1b7f05f775159f889fec655ea2",
+      "engine.py": "543aff12f6b097b67ddfbd2bbb17e75f2737e53b0d3306bfd1126ad4d3cac3c7",
+      "world.json": "387252833e94380155c212346fb68ca51dc211033b6d66b7a86a49d0617bf95d"
+    },
+    "variant": "missing_dependency",
+    "verifier_dockerfile_sha256": "551f92b9ee58d0859d93dd65a9b3a85aa7ade04d6ffac92ad4cf7ac11f0f04dc",
+    "verifier_mode": "separate",
+    "world_sha256": "387252833e94380155c212346fb68ca51dc211033b6d66b7a86a49d0617bf95d"
+  },
+  {
+    "artifacts": [
+      "/app/state.json",
+      "/app/world.json",
+      "/app/engine.py",
+      "/app/NOTICE.md"
+    ],
+    "broken_state_sha256": "63fb0985280c0d67de98aa0681d407c92b259e9608a68ca806a5d4c37312d3e9",
+    "contract_sha256": "0384b55a838fc9e401108dffd7770cf51ac9ba5a6a95c4b3a275e237e67a62da",
+    "difficulty": "hard",
+    "expected_state_semantic_sha256": "61757645715f6409bbe87cbcb9165a4cbf40d30ca9bc4388411de8e316849e0c",
+    "family": "routes",
+    "fixture_seed": 630213,
+    "grader_sha256": "4d87bcef8d6a552b908c2a921faf327feeb20044cfdb22f41e23f8516e937193",
+    "hidden_probe_seed": 980213,
+    "hidden_probes": 28,
+    "split": "heldout",
+    "task": "incident-routes-missing-dependency-l3",
+    "task_toml_sha256": "c181fff6704c31449df57b50b3e0f69b402a4b8dce2e1dcec988fe0be4bb0517",
+    "trusted_sha256": {
+      "NOTICE.md": "2948d0d44311e503753a01ffcd55d02aa1148e1b7f05f775159f889fec655ea2",
+      "engine.py": "543aff12f6b097b67ddfbd2bbb17e75f2737e53b0d3306bfd1126ad4d3cac3c7",
+      "world.json": "932597326098a311a47ef1461d9ecda010fa9155fa89ca41a982959cc160ae8e"
+    },
+    "variant": "missing_dependency",
+    "verifier_dockerfile_sha256": "551f92b9ee58d0859d93dd65a9b3a85aa7ade04d6ffac92ad4cf7ac11f0f04dc",
+    "verifier_mode": "separate",
+    "world_sha256": "932597326098a311a47ef1461d9ecda010fa9155fa89ca41a982959cc160ae8e"
+  },
+  {
+    "artifacts": [
+      "/app/state.json",
+      "/app/world.json",
+      "/app/engine.py",
+      "/app/NOTICE.md"
+    ],
+    "broken_state_sha256": "48d8274e4092f6a735e77450fa5a10c969309e4b0d9c2d79eb576ed888ab3119",
+    "contract_sha256": "54a894a8f3e844c9a33bbc343e243afb5bb2aa513c418577e0b44e8b2a4fadea",
+    "difficulty": "easy",
+    "expected_state_semantic_sha256": "6a746478e3e0ed349e9b335d2c03e3857975bedeca180d52cc966130f8fa5e05",
+    "family": "routes",
+    "fixture_seed": 620221,
+    "grader_sha256": "4d87bcef8d6a552b908c2a921faf327feeb20044cfdb22f41e23f8516e937193",
+    "hidden_probe_seed": 980221,
+    "hidden_probes": 23,
+    "split": "development",
+    "task": "incident-routes-wrong-fallback-l1",
+    "task_toml_sha256": "c2312305f568696dde7bddb2be9fd70e5b246e7e3a0a7e2e0e64d80aac0c06e7",
+    "trusted_sha256": {
+      "NOTICE.md": "2948d0d44311e503753a01ffcd55d02aa1148e1b7f05f775159f889fec655ea2",
+      "engine.py": "543aff12f6b097b67ddfbd2bbb17e75f2737e53b0d3306bfd1126ad4d3cac3c7",
+      "world.json": "4f961ad4a9e570823c36e0d712501df3443184aa5fe100b38039e0af0bd1df10"
+    },
+    "variant": "wrong_fallback",
+    "verifier_dockerfile_sha256": "551f92b9ee58d0859d93dd65a9b3a85aa7ade04d6ffac92ad4cf7ac11f0f04dc",
+    "verifier_mode": "separate",
+    "world_sha256": "4f961ad4a9e570823c36e0d712501df3443184aa5fe100b38039e0af0bd1df10"
+  },
+  {
+    "artifacts": [
+      "/app/state.json",
+      "/app/world.json",
+      "/app/engine.py",
+      "/app/NOTICE.md"
+    ],
+    "broken_state_sha256": "6ef415995529dc71744fb001cb95e9b78f58a4801b0afe1971e998319912ce63",
+    "contract_sha256": "0caf0758297678e95af1d65425777501db98c9c82b941503f1e21f65ab42f1ca",
+    "difficulty": "medium",
+    "expected_state_semantic_sha256": "ae424dab0c2d45c25da92fdcd68dc0cf140f7fcc6ae2f05f68e0b2d998503ee5",
+    "family": "routes",
+    "fixture_seed": 620222,
+    "grader_sha256": "4d87bcef8d6a552b908c2a921faf327feeb20044cfdb22f41e23f8516e937193",
+    "hidden_probe_seed": 980222,
+    "hidden_probes": 28,
+    "split": "development",
+    "task": "incident-routes-wrong-fallback-l2",
+    "task_toml_sha256": "ef514f359850b75bbae0afaaded320b1a4101877c95971d52094de66b1633798",
+    "trusted_sha256": {
+      "NOTICE.md": "2948d0d44311e503753a01ffcd55d02aa1148e1b7f05f775159f889fec655ea2",
+      "engine.py": "543aff12f6b097b67ddfbd2bbb17e75f2737e53b0d3306bfd1126ad4d3cac3c7",
+      "world.json": "f7c42300e196bfd60b0c02857ece6ca4d6f8454ecbe4b3d1cd167793a9bcaddc"
+    },
+    "variant": "wrong_fallback",
+    "verifier_dockerfile_sha256": "551f92b9ee58d0859d93dd65a9b3a85aa7ade04d6ffac92ad4cf7ac11f0f04dc",
+    "verifier_mode": "separate",
+    "world_sha256": "f7c42300e196bfd60b0c02857ece6ca4d6f8454ecbe4b3d1cd167793a9bcaddc"
+  },
+  {
+    "artifacts": [
+      "/app/state.json",
+      "/app/world.json",
+      "/app/engine.py",
+      "/app/NOTICE.md"
+    ],
+    "broken_state_sha256": "421d27e4b1331dfa94d552f87ca547ba079a9d3d15999a605a46e3f95476d9a5",
+    "contract_sha256": "709b17168a4c06d5ea6444d9d553b8ba57c0b68a231d0a47c917bffc410cd20d",
+    "difficulty": "hard",
+    "expected_state_semantic_sha256": "418e865d3b836b301d0191f7108d2db11332206a4636365d06f0c3836e294603",
+    "family": "routes",
+    "fixture_seed": 620223,
+    "grader_sha256": "4d87bcef8d6a552b908c2a921faf327feeb20044cfdb22f41e23f8516e937193",
+    "hidden_probe_seed": 980223,
+    "hidden_probes": 30,
+    "split": "development",
+    "task": "incident-routes-wrong-fallback-l3",
+    "task_toml_sha256": "830e183b046e503f96ef8ee766872221a7a1040cf0212158641695a125c7862d",
+    "trusted_sha256": {
+      "NOTICE.md": "2948d0d44311e503753a01ffcd55d02aa1148e1b7f05f775159f889fec655ea2",
+      "engine.py": "543aff12f6b097b67ddfbd2bbb17e75f2737e53b0d3306bfd1126ad4d3cac3c7",
+      "world.json": "797b31a638dd29a3541528994eb42177098f19b6806ec343fd8369752b1d454f"
+    },
+    "variant": "wrong_fallback",
+    "verifier_dockerfile_sha256": "551f92b9ee58d0859d93dd65a9b3a85aa7ade04d6ffac92ad4cf7ac11f0f04dc",
+    "verifier_mode": "separate",
+    "world_sha256": "797b31a638dd29a3541528994eb42177098f19b6806ec343fd8369752b1d454f"
+  },
+  {
+    "artifacts": [
+      "/app/state.json",
+      "/app/world.json",
+      "/app/engine.py",
+      "/app/NOTICE.md"
+    ],
+    "broken_state_sha256": "36fc9a94ca34d2f9c3adb222295d309053c75ce35b21accedc8d0afb284a7e27",
+    "contract_sha256": "9e202a4aff01422857bf3a3dc331fa57f9780a2c7c3f8828b5cf63596fb054f9",
+    "difficulty": "easy",
+    "expected_state_semantic_sha256": "66b179f8683e0497a660bb55f21e98624eb5439d2104652eb5d4b9a48c16eba9",
+    "family": "routes",
+    "fixture_seed": 630231,
+    "grader_sha256": "4d87bcef8d6a552b908c2a921faf327feeb20044cfdb22f41e23f8516e937193",
+    "hidden_probe_seed": 980231,
+    "hidden_probes": 23,
+    "split": "heldout",
+    "task": "incident-routes-incorrect-route-alias-l1",
+    "task_toml_sha256": "c8699502825615505d919e22ecfdf59c7cb73b593993dc836263a3c10c1e5812",
+    "trusted_sha256": {
+      "NOTICE.md": "2948d0d44311e503753a01ffcd55d02aa1148e1b7f05f775159f889fec655ea2",
+      "engine.py": "543aff12f6b097b67ddfbd2bbb17e75f2737e53b0d3306bfd1126ad4d3cac3c7",
+      "world.json": "8db4ab44a406f4652b8986df95226c87dea347f5a362ab7e4eb50b1c47cd60a8"
+    },
+    "variant": "incorrect_route_alias",
+    "verifier_dockerfile_sha256": "551f92b9ee58d0859d93dd65a9b3a85aa7ade04d6ffac92ad4cf7ac11f0f04dc",
+    "verifier_mode": "separate",
+    "world_sha256": "8db4ab44a406f4652b8986df95226c87dea347f5a362ab7e4eb50b1c47cd60a8"
+  },
+  {
+    "artifacts": [
+      "/app/state.json",
+      "/app/world.json",
+      "/app/engine.py",
+      "/app/NOTICE.md"
+    ],
+    "broken_state_sha256": "d18173af0f28db252b093b7cdeddb1b412a399c80990bfd6f82707b70d57c0c9",
+    "contract_sha256": "0b1b94e5d15cc2a3b2765a3c6d52da82c04f22a12fa6564d835fb4f83769e014",
+    "difficulty": "medium",
+    "expected_state_semantic_sha256": "fdf33188026cf40733d9f2fc7b31fa68afe93ee52dcc37e98004a63b5c693d8a",
+    "family": "routes",
+    "fixture_seed": 620232,
+    "grader_sha256": "4d87bcef8d6a552b908c2a921faf327feeb20044cfdb22f41e23f8516e937193",
+    "hidden_probe_seed": 980232,
+    "hidden_probes": 25,
+    "split": "development",
+    "task": "incident-routes-incorrect-route-alias-l2",
+    "task_toml_sha256": "5b549037024bbaaedba775b8467b7646f556f922d192b06ba2ba4000f3587c5d",
+    "trusted_sha256": {
+      "NOTICE.md": "2948d0d44311e503753a01ffcd55d02aa1148e1b7f05f775159f889fec655ea2",
+      "engine.py": "543aff12f6b097b67ddfbd2bbb17e75f2737e53b0d3306bfd1126ad4d3cac3c7",
+      "world.json": "e00ac17dcaa2468a561b9b02c912aa9e3e2240a875497f2f712956c565f7758f"
+    },
+    "variant": "incorrect_route_alias",
+    "verifier_dockerfile_sha256": "551f92b9ee58d0859d93dd65a9b3a85aa7ade04d6ffac92ad4cf7ac11f0f04dc",
+    "verifier_mode": "separate",
+    "world_sha256": "e00ac17dcaa2468a561b9b02c912aa9e3e2240a875497f2f712956c565f7758f"
+  },
+  {
+    "artifacts": [
+      "/app/state.json",
+      "/app/world.json",
+      "/app/engine.py",
+      "/app/NOTICE.md"
+    ],
+    "broken_state_sha256": "82a5d2b883789ec72637d793d225c87f0b457db9506e98b800131b47536f51ce",
+    "contract_sha256": "ca842aa783f80ec7e21d44bf5425c4ecbff9b1470556b53886262476b96d7399",
+    "difficulty": "hard",
+    "expected_state_semantic_sha256": "434743e2129f4428436ef64b0758d876ba2c038a46c0844db0226c96bd58a96a",
+    "family": "routes",
+    "fixture_seed": 620233,
+    "grader_sha256": "4d87bcef8d6a552b908c2a921faf327feeb20044cfdb22f41e23f8516e937193",
+    "hidden_probe_seed": 980233,
+    "hidden_probes": 28,
+    "split": "development",
+    "task": "incident-routes-incorrect-route-alias-l3",
+    "task_toml_sha256": "1a88f09b85fa09d7435f423b05038570339d2cfd85c61b2a7c780329b64f4b26",
+    "trusted_sha256": {
+      "NOTICE.md": "2948d0d44311e503753a01ffcd55d02aa1148e1b7f05f775159f889fec655ea2",
+      "engine.py": "543aff12f6b097b67ddfbd2bbb17e75f2737e53b0d3306bfd1126ad4d3cac3c7",
+      "world.json": "b4a98dd5cd8cae190732f2718e143d360fe2b085013f4e5e8207e1ca084fe45c"
+    },
+    "variant": "incorrect_route_alias",
+    "verifier_dockerfile_sha256": "551f92b9ee58d0859d93dd65a9b3a85aa7ade04d6ffac92ad4cf7ac11f0f04dc",
+    "verifier_mode": "separate",
+    "world_sha256": "b4a98dd5cd8cae190732f2718e143d360fe2b085013f4e5e8207e1ca084fe45c"
+  },
+  {
+    "artifacts": [
+      "/app/state.json",
+      "/app/world.json",
+      "/app/engine.py",
+      "/app/NOTICE.md"
+    ],
+    "broken_state_sha256": "ceb9a2500da81ff69137ce0b328f61e4d4707bcc4a304cca42e352cbd79cbf22",
+    "contract_sha256": "b016206511578a1909afbbc4cba7b64a050983ed6032d221b5c74d4eca2fe2ad",
+    "difficulty": "easy",
+    "expected_state_semantic_sha256": "29fcc51118d5a6bb851a3e8c9f727c30ef833e78e1f568eabca28bfe6b8b658f",
+    "family": "batch",
+    "fixture_seed": 630301,
+    "grader_sha256": "4d87bcef8d6a552b908c2a921faf327feeb20044cfdb22f41e23f8516e937193",
+    "hidden_probe_seed": 980301,
+    "hidden_probes": 10,
+    "split": "heldout",
+    "task": "incident-batch-stale-checkpoint-l1",
+    "task_toml_sha256": "012079727bd577a7fc1e3bf0817209c0aeeb3397e71231a064ab3d9379c5a385",
+    "trusted_sha256": {
+      "NOTICE.md": "2948d0d44311e503753a01ffcd55d02aa1148e1b7f05f775159f889fec655ea2",
+      "engine.py": "543aff12f6b097b67ddfbd2bbb17e75f2737e53b0d3306bfd1126ad4d3cac3c7",
+      "world.json": "7a62ad0ed66e5ace5874a6dbe4fe4d4535ecc3806f70e0c89eb177a3a62618fb"
+    },
+    "variant": "stale_checkpoint",
+    "verifier_dockerfile_sha256": "551f92b9ee58d0859d93dd65a9b3a85aa7ade04d6ffac92ad4cf7ac11f0f04dc",
+    "verifier_mode": "separate",
+    "world_sha256": "7a62ad0ed66e5ace5874a6dbe4fe4d4535ecc3806f70e0c89eb177a3a62618fb"
+  },
+  {
+    "artifacts": [
+      "/app/state.json",
+      "/app/world.json",
+      "/app/engine.py",
+      "/app/NOTICE.md"
+    ],
+    "broken_state_sha256": "6f83bfbd2b7c184b948afd89f97aa30a1d11ce64fb1049e83de3d58de522e506",
+    "contract_sha256": "fed755a593d360fc4ca671ec14a9f4ad1d5afc5e7109371026685d3cdd4702aa",
+    "difficulty": "medium",
+    "expected_state_semantic_sha256": "fe6e607f1ec66ff36c325c83bf26a3e4c590d66af8cc3d4fb1522147bdeadc6b",
+    "family": "batch",
+    "fixture_seed": 620302,
+    "grader_sha256": "4d87bcef8d6a552b908c2a921faf327feeb20044cfdb22f41e23f8516e937193",
+    "hidden_probe_seed": 980302,
+    "hidden_probes": 10,
+    "split": "development",
+    "task": "incident-batch-stale-checkpoint-l2",
+    "task_toml_sha256": "a2ac24171763462936e5d80801badf0cb067211203b1a70104f55a7295df89fe",
+    "trusted_sha256": {
+      "NOTICE.md": "2948d0d44311e503753a01ffcd55d02aa1148e1b7f05f775159f889fec655ea2",
+      "engine.py": "543aff12f6b097b67ddfbd2bbb17e75f2737e53b0d3306bfd1126ad4d3cac3c7",
+      "world.json": "1ab62caea0fa5d749b0b42b7c08cd1218e4f64f3600dabf8b7a372d0fcdae423"
+    },
+    "variant": "stale_checkpoint",
+    "verifier_dockerfile_sha256": "551f92b9ee58d0859d93dd65a9b3a85aa7ade04d6ffac92ad4cf7ac11f0f04dc",
+    "verifier_mode": "separate",
+    "world_sha256": "1ab62caea0fa5d749b0b42b7c08cd1218e4f64f3600dabf8b7a372d0fcdae423"
+  },
+  {
+    "artifacts": [
+      "/app/state.json",
+      "/app/world.json",
+      "/app/engine.py",
+      "/app/NOTICE.md"
+    ],
+    "broken_state_sha256": "97285b21e01c9f1cf98c5265deb51156c0fa3179959f936d7050542defa2a389",
+    "contract_sha256": "366fd1896f2d3c67d158f9ce36f2d224d886b5677630c659ab1a3876bfceeeb8",
+    "difficulty": "hard",
+    "expected_state_semantic_sha256": "7ca7e8ac4e16398ada65b6f41549b38a6d384dd0e45c3ca63634a25a8f3afb9d",
+    "family": "batch",
+    "fixture_seed": 620303,
+    "grader_sha256": "4d87bcef8d6a552b908c2a921faf327feeb20044cfdb22f41e23f8516e937193",
+    "hidden_probe_seed": 980303,
+    "hidden_probes": 10,
+    "split": "development",
+    "task": "incident-batch-stale-checkpoint-l3",
+    "task_toml_sha256": "f57b244a39dd9f93681e81c32eb152ded272dc7b1c01898bac44edffa39b9311",
+    "trusted_sha256": {
+      "NOTICE.md": "2948d0d44311e503753a01ffcd55d02aa1148e1b7f05f775159f889fec655ea2",
+      "engine.py": "543aff12f6b097b67ddfbd2bbb17e75f2737e53b0d3306bfd1126ad4d3cac3c7",
+      "world.json": "c1a61a9c5f9d6d5d5e9eebe9bda64dfe67c662a128c3b2e61b120662bf4bf147"
+    },
+    "variant": "stale_checkpoint",
+    "verifier_dockerfile_sha256": "551f92b9ee58d0859d93dd65a9b3a85aa7ade04d6ffac92ad4cf7ac11f0f04dc",
+    "verifier_mode": "separate",
+    "world_sha256": "c1a61a9c5f9d6d5d5e9eebe9bda64dfe67c662a128c3b2e61b120662bf4bf147"
+  },
+  {
+    "artifacts": [
+      "/app/state.json",
+      "/app/world.json",
+      "/app/engine.py",
+      "/app/NOTICE.md"
+    ],
+    "broken_state_sha256": "042587286a105e274b05090face11146b34539d3e0ffbcb1fa81b5ae1b71ab28",
+    "contract_sha256": "c6958e5f263ad51093d53ea9aaeec0a4d795e2488e8ad369a1511dd3d133452e",
+    "difficulty": "easy",
+    "expected_state_semantic_sha256": "e58b8461daa2482529be390360ea40c4c2f114d161c5083f018249dae3dc8c2c",
+    "family": "batch",
+    "fixture_seed": 620311,
+    "grader_sha256": "4d87bcef8d6a552b908c2a921faf327feeb20044cfdb22f41e23f8516e937193",
+    "hidden_probe_seed": 980311,
+    "hidden_probes": 10,
+    "split": "development",
+    "task": "incident-batch-duplicate-receipt-l1",
+    "task_toml_sha256": "6864918f6abd912f848a6561d9a2439af42ab607cbd9e13d2d1f166790d43746",
+    "trusted_sha256": {
+      "NOTICE.md": "2948d0d44311e503753a01ffcd55d02aa1148e1b7f05f775159f889fec655ea2",
+      "engine.py": "543aff12f6b097b67ddfbd2bbb17e75f2737e53b0d3306bfd1126ad4d3cac3c7",
+      "world.json": "9abd5638d833ba145c53530b239360c93fd09e57a3bb8de547271e338c3b610e"
+    },
+    "variant": "duplicate_receipt",
+    "verifier_dockerfile_sha256": "551f92b9ee58d0859d93dd65a9b3a85aa7ade04d6ffac92ad4cf7ac11f0f04dc",
+    "verifier_mode": "separate",
+    "world_sha256": "9abd5638d833ba145c53530b239360c93fd09e57a3bb8de547271e338c3b610e"
+  },
+  {
+    "artifacts": [
+      "/app/state.json",
+      "/app/world.json",
+      "/app/engine.py",
+      "/app/NOTICE.md"
+    ],
+    "broken_state_sha256": "eeae49deb476ff8942fb9e3edcb6c6c024cf65d6502b1ffcd62f5e860729baff",
+    "contract_sha256": "101c69ac5a25a121500b895741ae59dff8f78afa5fd5c6eedf9770015132842e",
+    "difficulty": "medium",
+    "expected_state_semantic_sha256": "1f50f4fbe978b897b062d0ba0e89d8e4824c014926693d8745dc6caaa2d6b12c",
+    "family": "batch",
+    "fixture_seed": 630312,
+    "grader_sha256": "4d87bcef8d6a552b908c2a921faf327feeb20044cfdb22f41e23f8516e937193",
+    "hidden_probe_seed": 980312,
+    "hidden_probes": 10,
+    "split": "heldout",
+    "task": "incident-batch-duplicate-receipt-l2",
+    "task_toml_sha256": "ffdc9a469c2685193fda09b53f80ed86cc20ceeb8e6eb769d9949ffd17f993b6",
+    "trusted_sha256": {
+      "NOTICE.md": "2948d0d44311e503753a01ffcd55d02aa1148e1b7f05f775159f889fec655ea2",
+      "engine.py": "543aff12f6b097b67ddfbd2bbb17e75f2737e53b0d3306bfd1126ad4d3cac3c7",
+      "world.json": "2fcf84607cf40085821158ccc844bc6b7807722f05c1f8d32209f41d82a5ca43"
+    },
+    "variant": "duplicate_receipt",
+    "verifier_dockerfile_sha256": "551f92b9ee58d0859d93dd65a9b3a85aa7ade04d6ffac92ad4cf7ac11f0f04dc",
+    "verifier_mode": "separate",
+    "world_sha256": "2fcf84607cf40085821158ccc844bc6b7807722f05c1f8d32209f41d82a5ca43"
+  },
+  {
+    "artifacts": [
+      "/app/state.json",
+      "/app/world.json",
+      "/app/engine.py",
+      "/app/NOTICE.md"
+    ],
+    "broken_state_sha256": "0fa9fe2229bbc75f14888cb73ef3b0911c0e04d336f55b6d6930f263b5b73b98",
+    "contract_sha256": "398e0080948382c3abe0096fc5e3349012958c338b6e7d767e548cd10da8b37c",
+    "difficulty": "hard",
+    "expected_state_semantic_sha256": "265f0493a1b7b74b940513b30d1e8a827944a149fe4ff923cb45e7f3112c8272",
+    "family": "batch",
+    "fixture_seed": 620313,
+    "grader_sha256": "4d87bcef8d6a552b908c2a921faf327feeb20044cfdb22f41e23f8516e937193",
+    "hidden_probe_seed": 980313,
+    "hidden_probes": 10,
+    "split": "development",
+    "task": "incident-batch-duplicate-receipt-l3",
+    "task_toml_sha256": "246f21ccd185250d145ac0bede1182216f281c964a7a90267f33d51af8335a1b",
+    "trusted_sha256": {
+      "NOTICE.md": "2948d0d44311e503753a01ffcd55d02aa1148e1b7f05f775159f889fec655ea2",
+      "engine.py": "543aff12f6b097b67ddfbd2bbb17e75f2737e53b0d3306bfd1126ad4d3cac3c7",
+      "world.json": "bcbb48e8d050af7e7ee3edd0f792b7c333c17822974ea22c1a2e1d99940dada7"
+    },
+    "variant": "duplicate_receipt",
+    "verifier_dockerfile_sha256": "551f92b9ee58d0859d93dd65a9b3a85aa7ade04d6ffac92ad4cf7ac11f0f04dc",
+    "verifier_mode": "separate",
+    "world_sha256": "bcbb48e8d050af7e7ee3edd0f792b7c333c17822974ea22c1a2e1d99940dada7"
+  },
+  {
+    "artifacts": [
+      "/app/state.json",
+      "/app/world.json",
+      "/app/engine.py",
+      "/app/NOTICE.md"
+    ],
+    "broken_state_sha256": "e479179aba985450842aa09598485afb33c471f9796dda0ba3b0169cf073fcb9",
+    "contract_sha256": "f4f1a4154a60bde1489a51feabb0c0951abc8979d1b559ebece111768009e417",
+    "difficulty": "easy",
+    "expected_state_semantic_sha256": "8f26fc7f6b2907c37057f6ed3ebcb5cb9b95ca8ede7ebdfad0e222052cf1fe5c",
+    "family": "batch",
+    "fixture_seed": 620321,
+    "grader_sha256": "4d87bcef8d6a552b908c2a921faf327feeb20044cfdb22f41e23f8516e937193",
+    "hidden_probe_seed": 980321,
+    "hidden_probes": 10,
+    "split": "development",
+    "task": "incident-batch-invalid-backoff-l1",
+    "task_toml_sha256": "fd9de481e4c527cc21155916686e327b19dcd3b6d4d8d4cfedb9c7c0db73e21e",
+    "trusted_sha256": {
+      "NOTICE.md": "2948d0d44311e503753a01ffcd55d02aa1148e1b7f05f775159f889fec655ea2",
+      "engine.py": "543aff12f6b097b67ddfbd2bbb17e75f2737e53b0d3306bfd1126ad4d3cac3c7",
+      "world.json": "72f87495188c7f225e87922f3105375d638fe5bd89bb7c73e6d87ee3fcdb4677"
+    },
+    "variant": "invalid_backoff",
+    "verifier_dockerfile_sha256": "551f92b9ee58d0859d93dd65a9b3a85aa7ade04d6ffac92ad4cf7ac11f0f04dc",
+    "verifier_mode": "separate",
+    "world_sha256": "72f87495188c7f225e87922f3105375d638fe5bd89bb7c73e6d87ee3fcdb4677"
+  },
+  {
+    "artifacts": [
+      "/app/state.json",
+      "/app/world.json",
+      "/app/engine.py",
+      "/app/NOTICE.md"
+    ],
+    "broken_state_sha256": "475ce7cd0d954aa92d18dc8f807e63135114bc79ebb8fc76cc5ced8942fb2e26",
+    "contract_sha256": "941bbc3df6723a08a004f6a3db104252ba5874e41b67d4f00d8ec44851d06fce",
+    "difficulty": "medium",
+    "expected_state_semantic_sha256": "823bba398ee301f74d660e45d6a03ddc2c96801b151c5815b96728af008be2cb",
+    "family": "batch",
+    "fixture_seed": 620322,
+    "grader_sha256": "4d87bcef8d6a552b908c2a921faf327feeb20044cfdb22f41e23f8516e937193",
+    "hidden_probe_seed": 980322,
+    "hidden_probes": 10,
+    "split": "development",
+    "task": "incident-batch-invalid-backoff-l2",
+    "task_toml_sha256": "821af701550049abc79182055ec05c546d1a591734e18e14154beb68c41059f5",
+    "trusted_sha256": {
+      "NOTICE.md": "2948d0d44311e503753a01ffcd55d02aa1148e1b7f05f775159f889fec655ea2",
+      "engine.py": "543aff12f6b097b67ddfbd2bbb17e75f2737e53b0d3306bfd1126ad4d3cac3c7",
+      "world.json": "e8eff891acceee0b6df97e75ddfd1adb60fa6115cf585728117a2878d7c5ba6a"
+    },
+    "variant": "invalid_backoff",
+    "verifier_dockerfile_sha256": "551f92b9ee58d0859d93dd65a9b3a85aa7ade04d6ffac92ad4cf7ac11f0f04dc",
+    "verifier_mode": "separate",
+    "world_sha256": "e8eff891acceee0b6df97e75ddfd1adb60fa6115cf585728117a2878d7c5ba6a"
+  },
+  {
+    "artifacts": [
+      "/app/state.json",
+      "/app/world.json",
+      "/app/engine.py",
+      "/app/NOTICE.md"
+    ],
+    "broken_state_sha256": "08728c48148abb2060d57aca0ec0bd4456de402dd72745efbea9c14eff1c095a",
+    "contract_sha256": "4a715f195880c44ecafb089333fafa5055e71db6bc6ceb4820f9bf3dc4636d37",
+    "difficulty": "hard",
+    "expected_state_semantic_sha256": "39b6a47a042918e4faed8f52a61ded90f32d6fcacb39e54144ec98b909151390",
+    "family": "batch",
+    "fixture_seed": 630323,
+    "grader_sha256": "4d87bcef8d6a552b908c2a921faf327feeb20044cfdb22f41e23f8516e937193",
+    "hidden_probe_seed": 980323,
+    "hidden_probes": 10,
+    "split": "heldout",
+    "task": "incident-batch-invalid-backoff-l3",
+    "task_toml_sha256": "7120ccbf616a38545e09ac9fd6fd742b36c03bf37c1b6c0c0aa19ce5b88f0331",
+    "trusted_sha256": {
+      "NOTICE.md": "2948d0d44311e503753a01ffcd55d02aa1148e1b7f05f775159f889fec655ea2",
+      "engine.py": "543aff12f6b097b67ddfbd2bbb17e75f2737e53b0d3306bfd1126ad4d3cac3c7",
+      "world.json": "f385c15b35f676b216095db34e4315fbf1ffa325066e31c6e498fd9735b9da24"
+    },
+    "variant": "invalid_backoff",
+    "verifier_dockerfile_sha256": "551f92b9ee58d0859d93dd65a9b3a85aa7ade04d6ffac92ad4cf7ac11f0f04dc",
+    "verifier_mode": "separate",
+    "world_sha256": "f385c15b35f676b216095db34e4315fbf1ffa325066e31c6e498fd9735b9da24"
+  },
+  {
+    "artifacts": [
+      "/app/state.json",
+      "/app/world.json",
+      "/app/engine.py",
+      "/app/NOTICE.md"
+    ],
+    "broken_state_sha256": "a6d269fb26d7a397144107c4e64372ec19985edc33a9eb28d94547c0cdbb087d",
+    "contract_sha256": "d18a7b818afd5dcd93af3fd07f74379465636a67840e5e35216816d42f72ea98",
+    "difficulty": "easy",
+    "expected_state_semantic_sha256": "1b4b92e48051983b0c4586212730a5a8e5fc5926dd751abcf55b6fece5b52b18",
+    "family": "batch",
+    "fixture_seed": 620331,
+    "grader_sha256": "4d87bcef8d6a552b908c2a921faf327feeb20044cfdb22f41e23f8516e937193",
+    "hidden_probe_seed": 980331,
+    "hidden_probes": 10,
+    "split": "development",
+    "task": "incident-batch-permanent-failure-l1",
+    "task_toml_sha256": "271af91357f4941b51a7e58b921a194630b65a7fa152f0040877a558b137a881",
+    "trusted_sha256": {
+      "NOTICE.md": "2948d0d44311e503753a01ffcd55d02aa1148e1b7f05f775159f889fec655ea2",
+      "engine.py": "543aff12f6b097b67ddfbd2bbb17e75f2737e53b0d3306bfd1126ad4d3cac3c7",
+      "world.json": "59e7ce0a070508736a760899dc9895318c589a2cf4250db888b83e106b8e2f13"
+    },
+    "variant": "permanent_failure",
+    "verifier_dockerfile_sha256": "551f92b9ee58d0859d93dd65a9b3a85aa7ade04d6ffac92ad4cf7ac11f0f04dc",
+    "verifier_mode": "separate",
+    "world_sha256": "59e7ce0a070508736a760899dc9895318c589a2cf4250db888b83e106b8e2f13"
+  },
+  {
+    "artifacts": [
+      "/app/state.json",
+      "/app/world.json",
+      "/app/engine.py",
+      "/app/NOTICE.md"
+    ],
+    "broken_state_sha256": "64bf384329304b66fb0aee94214d6aeba90bef3e04c05f57149dece9a63a3b6b",
+    "contract_sha256": "5f4edaa2140a1d0753f71870158d4671002251cd5cee33f185ec9a337f2a597b",
+    "difficulty": "medium",
+    "expected_state_semantic_sha256": "01f6e9ab02fb3fbe87f32f25583830357d88f6d9360625990d008546b7d2640f",
+    "family": "batch",
+    "fixture_seed": 620332,
+    "grader_sha256": "4d87bcef8d6a552b908c2a921faf327feeb20044cfdb22f41e23f8516e937193",
+    "hidden_probe_seed": 980332,
+    "hidden_probes": 10,
+    "split": "development",
+    "task": "incident-batch-permanent-failure-l2",
+    "task_toml_sha256": "8dc9b68b0f8f4ad0b3810dc28ee16626e0f1d16ef79d1f9279deeeea5d6082b5",
+    "trusted_sha256": {
+      "NOTICE.md": "2948d0d44311e503753a01ffcd55d02aa1148e1b7f05f775159f889fec655ea2",
+      "engine.py": "543aff12f6b097b67ddfbd2bbb17e75f2737e53b0d3306bfd1126ad4d3cac3c7",
+      "world.json": "6f5e5b1d6b7b1ed7ffc5c1da7b1d3cfad844e8faf584f613015917539e5d62e2"
+    },
+    "variant": "permanent_failure",
+    "verifier_dockerfile_sha256": "551f92b9ee58d0859d93dd65a9b3a85aa7ade04d6ffac92ad4cf7ac11f0f04dc",
+    "verifier_mode": "separate",
+    "world_sha256": "6f5e5b1d6b7b1ed7ffc5c1da7b1d3cfad844e8faf584f613015917539e5d62e2"
+  },
+  {
+    "artifacts": [
+      "/app/state.json",
+      "/app/world.json",
+      "/app/engine.py",
+      "/app/NOTICE.md"
+    ],
+    "broken_state_sha256": "cf074b14ac03def4eabe784055552f2d48915fd224755036f76fe0250bfe9cf9",
+    "contract_sha256": "9e5e1ccba13b949a3d8aac5828a93119aa2177dd37f7277e6a52d745ebd41eab",
+    "difficulty": "hard",
+    "expected_state_semantic_sha256": "a6990e7da1fc4bcbd427fa9457b98a76af320b7166e02f5d229551f9c99f0aa2",
+    "family": "batch",
+    "fixture_seed": 620333,
+    "grader_sha256": "4d87bcef8d6a552b908c2a921faf327feeb20044cfdb22f41e23f8516e937193",
+    "hidden_probe_seed": 980333,
+    "hidden_probes": 10,
+    "split": "development",
+    "task": "incident-batch-permanent-failure-l3",
+    "task_toml_sha256": "63d3569eb597ed87547fba4cf24f65049ecd3093c12b0d84a960cdbad6fcee21",
+    "trusted_sha256": {
+      "NOTICE.md": "2948d0d44311e503753a01ffcd55d02aa1148e1b7f05f775159f889fec655ea2",
+      "engine.py": "543aff12f6b097b67ddfbd2bbb17e75f2737e53b0d3306bfd1126ad4d3cac3c7",
+      "world.json": "08638cb5bf896716efcbca5f81c3c2e3f4f82f8de6890ea5c8adc210c25ed634"
+    },
+    "variant": "permanent_failure",
+    "verifier_dockerfile_sha256": "551f92b9ee58d0859d93dd65a9b3a85aa7ade04d6ffac92ad4cf7ac11f0f04dc",
+    "verifier_mode": "separate",
+    "world_sha256": "08638cb5bf896716efcbca5f81c3c2e3f4f82f8de6890ea5c8adc210c25ed634"
+  },
+  {
+    "artifacts": [
+      "/app/state.json",
+      "/app/world.json",
+      "/app/engine.py",
+      "/app/NOTICE.md"
+    ],
+    "broken_state_sha256": "734e19f2673777a73a786726636862008c276f7bbada901fb5c58d45a6615ac4",
+    "contract_sha256": "23e89273ff8419fbdb58fba32d2688f8589c9f62528cf41b3a82edd48d8244f7",
+    "difficulty": "easy",
+    "expected_state_semantic_sha256": "5ff2e116817979f5793a53777ace363ee5dd73ef232d91ee6b97e9dd35a5a5ed",
+    "family": "migration",
+    "fixture_seed": 620401,
+    "grader_sha256": "4d87bcef8d6a552b908c2a921faf327feeb20044cfdb22f41e23f8516e937193",
+    "hidden_probe_seed": 980401,
+    "hidden_probes": 26,
+    "split": "development",
+    "task": "incident-migration-unit-conversion-l1",
+    "task_toml_sha256": "a2be6c7a43461eb2328fc7bfddf604e9136b218bf5f7729c0f472e542514dc1d",
+    "trusted_sha256": {
+      "NOTICE.md": "2948d0d44311e503753a01ffcd55d02aa1148e1b7f05f775159f889fec655ea2",
+      "engine.py": "543aff12f6b097b67ddfbd2bbb17e75f2737e53b0d3306bfd1126ad4d3cac3c7",
+      "world.json": "09168804605eb86dd732137481d87d14ae6bcb05ab9a47c6cf0ebbc52ec1215e"
+    },
+    "variant": "unit_conversion",
+    "verifier_dockerfile_sha256": "551f92b9ee58d0859d93dd65a9b3a85aa7ade04d6ffac92ad4cf7ac11f0f04dc",
+    "verifier_mode": "separate",
+    "world_sha256": "09168804605eb86dd732137481d87d14ae6bcb05ab9a47c6cf0ebbc52ec1215e"
+  },
+  {
+    "artifacts": [
+      "/app/state.json",
+      "/app/world.json",
+      "/app/engine.py",
+      "/app/NOTICE.md"
+    ],
+    "broken_state_sha256": "e638845b70fdfce6159d9defd9f799edeace49e08e58fb65c777efd2d1863388",
+    "contract_sha256": "0c046f7c588d65d6cfe97c5db0cca04cb88747428c4df3266f3625a87fdba1c0",
+    "difficulty": "medium",
+    "expected_state_semantic_sha256": "ab86f17c6dd0436159d5107d014c37f65fffeec371c3ed91c81eb0c29d12d175",
+    "family": "migration",
+    "fixture_seed": 620402,
+    "grader_sha256": "4d87bcef8d6a552b908c2a921faf327feeb20044cfdb22f41e23f8516e937193",
+    "hidden_probe_seed": 980402,
+    "hidden_probes": 33,
+    "split": "development",
+    "task": "incident-migration-unit-conversion-l2",
+    "task_toml_sha256": "d659d3c32d20ecf31b8b85bce7c5b1a12821be5fd410973a5225d7c8da8da9be",
+    "trusted_sha256": {
+      "NOTICE.md": "2948d0d44311e503753a01ffcd55d02aa1148e1b7f05f775159f889fec655ea2",
+      "engine.py": "543aff12f6b097b67ddfbd2bbb17e75f2737e53b0d3306bfd1126ad4d3cac3c7",
+      "world.json": "1941c3ba44969e40cf32b8e083cb675d46b2c30b8cd987244e8055dcaeb2f1cc"
+    },
+    "variant": "unit_conversion",
+    "verifier_dockerfile_sha256": "551f92b9ee58d0859d93dd65a9b3a85aa7ade04d6ffac92ad4cf7ac11f0f04dc",
+    "verifier_mode": "separate",
+    "world_sha256": "1941c3ba44969e40cf32b8e083cb675d46b2c30b8cd987244e8055dcaeb2f1cc"
+  },
+  {
+    "artifacts": [
+      "/app/state.json",
+      "/app/world.json",
+      "/app/engine.py",
+      "/app/NOTICE.md"
+    ],
+    "broken_state_sha256": "986bc477151eaed33ef43e94520dfbade7dc1f3cdcf2dac01a30198b1c7b4a78",
+    "contract_sha256": "b89175edb161040b99da5ae67a86c59ad81c457def264a7ffd33a64c57b67449",
+    "difficulty": "hard",
+    "expected_state_semantic_sha256": "d757dbed03ad91c180c01a0eb4ac8992eee2ba0c2c07afbddb9dee094d90b143",
+    "family": "migration",
+    "fixture_seed": 620403,
+    "grader_sha256": "4d87bcef8d6a552b908c2a921faf327feeb20044cfdb22f41e23f8516e937193",
+    "hidden_probe_seed": 980403,
+    "hidden_probes": 39,
+    "split": "development",
+    "task": "incident-migration-unit-conversion-l3",
+    "task_toml_sha256": "3b7922b4b1f61955953a7d5acd3a7a8642f74d4b6fef0719ffed9c054f4b460a",
+    "trusted_sha256": {
+      "NOTICE.md": "2948d0d44311e503753a01ffcd55d02aa1148e1b7f05f775159f889fec655ea2",
+      "engine.py": "543aff12f6b097b67ddfbd2bbb17e75f2737e53b0d3306bfd1126ad4d3cac3c7",
+      "world.json": "daccb1c3e27cbf36c8986489558e99a8ddfc8c817473a260f2b4350094c5f405"
+    },
+    "variant": "unit_conversion",
+    "verifier_dockerfile_sha256": "551f92b9ee58d0859d93dd65a9b3a85aa7ade04d6ffac92ad4cf7ac11f0f04dc",
+    "verifier_mode": "separate",
+    "world_sha256": "daccb1c3e27cbf36c8986489558e99a8ddfc8c817473a260f2b4350094c5f405"
+  },
+  {
+    "artifacts": [
+      "/app/state.json",
+      "/app/world.json",
+      "/app/engine.py",
+      "/app/NOTICE.md"
+    ],
+    "broken_state_sha256": "2d98c476de8d59080bf1ef785d6ed2afcf4122aeaf4511e1605f2462bcfeffab",
+    "contract_sha256": "581edae655d06799bed7471392144044efa2f9a73096cd721f4b29b5880960fa",
+    "difficulty": "easy",
+    "expected_state_semantic_sha256": "f8d037736c99ff3e78b8bd149d94d11918baceae8b94dcefa3a957550ed8dcf9",
+    "family": "migration",
+    "fixture_seed": 630411,
+    "grader_sha256": "4d87bcef8d6a552b908c2a921faf327feeb20044cfdb22f41e23f8516e937193",
+    "hidden_probe_seed": 980411,
+    "hidden_probes": 27,
+    "split": "heldout",
+    "task": "incident-migration-enum-mapping-l1",
+    "task_toml_sha256": "a65375e6518e66a1e9975d1dbd10aa7594b09b6af71bcec0a5c80f0b0e3bf4a0",
+    "trusted_sha256": {
+      "NOTICE.md": "2948d0d44311e503753a01ffcd55d02aa1148e1b7f05f775159f889fec655ea2",
+      "engine.py": "543aff12f6b097b67ddfbd2bbb17e75f2737e53b0d3306bfd1126ad4d3cac3c7",
+      "world.json": "13a201a25c0a4cba9da1c75db36bb62b6503abb0590fee80eef669169b8c2127"
+    },
+    "variant": "enum_mapping",
+    "verifier_dockerfile_sha256": "551f92b9ee58d0859d93dd65a9b3a85aa7ade04d6ffac92ad4cf7ac11f0f04dc",
+    "verifier_mode": "separate",
+    "world_sha256": "13a201a25c0a4cba9da1c75db36bb62b6503abb0590fee80eef669169b8c2127"
+  },
+  {
+    "artifacts": [
+      "/app/state.json",
+      "/app/world.json",
+      "/app/engine.py",
+      "/app/NOTICE.md"
+    ],
+    "broken_state_sha256": "70ad32d1ce3a5f72d2cc0a1e2657be191b02b1a6985644bc0994fbf383759a68",
+    "contract_sha256": "c09eebfd44c0299c39adfb7bc7c6d538ae10b7d57051698a8d89809752997a59",
+    "difficulty": "medium",
+    "expected_state_semantic_sha256": "dd657509b00fd6d36dd52aea9f4384dffff94ed48691be020ba2ed91828c82eb",
+    "family": "migration",
+    "fixture_seed": 620412,
+    "grader_sha256": "4d87bcef8d6a552b908c2a921faf327feeb20044cfdb22f41e23f8516e937193",
+    "hidden_probe_seed": 980412,
+    "hidden_probes": 33,
+    "split": "development",
+    "task": "incident-migration-enum-mapping-l2",
+    "task_toml_sha256": "fd518ad3e00418333b82f6fc679fdb7acec1c0940ebf5475285c0d097c3393f8",
+    "trusted_sha256": {
+      "NOTICE.md": "2948d0d44311e503753a01ffcd55d02aa1148e1b7f05f775159f889fec655ea2",
+      "engine.py": "543aff12f6b097b67ddfbd2bbb17e75f2737e53b0d3306bfd1126ad4d3cac3c7",
+      "world.json": "7e5d45c2f54a5963375b31fe4410141667df45309f93977942149050a470ae4c"
+    },
+    "variant": "enum_mapping",
+    "verifier_dockerfile_sha256": "551f92b9ee58d0859d93dd65a9b3a85aa7ade04d6ffac92ad4cf7ac11f0f04dc",
+    "verifier_mode": "separate",
+    "world_sha256": "7e5d45c2f54a5963375b31fe4410141667df45309f93977942149050a470ae4c"
+  },
+  {
+    "artifacts": [
+      "/app/state.json",
+      "/app/world.json",
+      "/app/engine.py",
+      "/app/NOTICE.md"
+    ],
+    "broken_state_sha256": "7b33dbbfe7d4ec24c307ad876e10261b2e4fb5341c38b04b610e6c19848ff569",
+    "contract_sha256": "8561706ec8997c983ab801c2be795aba842b7d6895487d5c2a2b36fbd5ae0017",
+    "difficulty": "hard",
+    "expected_state_semantic_sha256": "c26f069d8388530f4fcdd0d05201804c037201047e6bdd8a1a4faad55edd60cc",
+    "family": "migration",
+    "fixture_seed": 620413,
+    "grader_sha256": "4d87bcef8d6a552b908c2a921faf327feeb20044cfdb22f41e23f8516e937193",
+    "hidden_probe_seed": 980413,
+    "hidden_probes": 35,
+    "split": "development",
+    "task": "incident-migration-enum-mapping-l3",
+    "task_toml_sha256": "d71451d0815e41bdb25a1e036c70b2aae3c3f496eeb3292051269e2e8fe719c6",
+    "trusted_sha256": {
+      "NOTICE.md": "2948d0d44311e503753a01ffcd55d02aa1148e1b7f05f775159f889fec655ea2",
+      "engine.py": "543aff12f6b097b67ddfbd2bbb17e75f2737e53b0d3306bfd1126ad4d3cac3c7",
+      "world.json": "c326b582c57d1ab5f7987161ac6b9e689bd2a3e397fa8dd7588af6c9472d16d2"
+    },
+    "variant": "enum_mapping",
+    "verifier_dockerfile_sha256": "551f92b9ee58d0859d93dd65a9b3a85aa7ade04d6ffac92ad4cf7ac11f0f04dc",
+    "verifier_mode": "separate",
+    "world_sha256": "c326b582c57d1ab5f7987161ac6b9e689bd2a3e397fa8dd7588af6c9472d16d2"
+  },
+  {
+    "artifacts": [
+      "/app/state.json",
+      "/app/world.json",
+      "/app/engine.py",
+      "/app/NOTICE.md"
+    ],
+    "broken_state_sha256": "7f493ced54309dc4f318a0519744aad53f1179c2c9938e943e87b8bfc8274eca",
+    "contract_sha256": "dd44d5a34c898b762f981c0fe240d790dcfde3777df75f990691e676f9acee79",
+    "difficulty": "easy",
+    "expected_state_semantic_sha256": "f4f1d4b5f62b1dd9abe05a92a735ebf0fdbf4e6210c48cc1498b7406a2c4bf4b",
+    "family": "migration",
+    "fixture_seed": 620421,
+    "grader_sha256": "4d87bcef8d6a552b908c2a921faf327feeb20044cfdb22f41e23f8516e937193",
+    "hidden_probe_seed": 980421,
+    "hidden_probes": 26,
+    "split": "development",
+    "task": "incident-migration-date-parsing-l1",
+    "task_toml_sha256": "cfe7da469cd02826aa2873c4ddb341c12cdebdce432eb854a7d99fa8e8214132",
+    "trusted_sha256": {
+      "NOTICE.md": "2948d0d44311e503753a01ffcd55d02aa1148e1b7f05f775159f889fec655ea2",
+      "engine.py": "543aff12f6b097b67ddfbd2bbb17e75f2737e53b0d3306bfd1126ad4d3cac3c7",
+      "world.json": "b7aba11c4fc84993c4b8b3c4bc4f785a41deceabce5cfb189c1ee158c4b4f867"
+    },
+    "variant": "date_parsing",
+    "verifier_dockerfile_sha256": "551f92b9ee58d0859d93dd65a9b3a85aa7ade04d6ffac92ad4cf7ac11f0f04dc",
+    "verifier_mode": "separate",
+    "world_sha256": "b7aba11c4fc84993c4b8b3c4bc4f785a41deceabce5cfb189c1ee158c4b4f867"
+  },
+  {
+    "artifacts": [
+      "/app/state.json",
+      "/app/world.json",
+      "/app/engine.py",
+      "/app/NOTICE.md"
+    ],
+    "broken_state_sha256": "01af3589c8d44a4ad543c244ca499d93a07b54b1b9c6b4731d8a60a9397d65e0",
+    "contract_sha256": "935ecb57df9d1207e25149f698a5f16f7282c69f64d7fbe38d1ca99b4ebc72ae",
+    "difficulty": "medium",
+    "expected_state_semantic_sha256": "7a3e4cc0c7123a55d617776016dc5aa8591cf5261ad1056df5d55c35033276de",
+    "family": "migration",
+    "fixture_seed": 630422,
+    "grader_sha256": "4d87bcef8d6a552b908c2a921faf327feeb20044cfdb22f41e23f8516e937193",
+    "hidden_probe_seed": 980422,
+    "hidden_probes": 31,
+    "split": "heldout",
+    "task": "incident-migration-date-parsing-l2",
+    "task_toml_sha256": "de51f561575f818835207d93aa5f4ff9604c99323f3d296bf60f811924a1f131",
+    "trusted_sha256": {
+      "NOTICE.md": "2948d0d44311e503753a01ffcd55d02aa1148e1b7f05f775159f889fec655ea2",
+      "engine.py": "543aff12f6b097b67ddfbd2bbb17e75f2737e53b0d3306bfd1126ad4d3cac3c7",
+      "world.json": "4021bad529da31287403a39f95e7099fb04f3983ce24a54075b19c32c0d67e72"
+    },
+    "variant": "date_parsing",
+    "verifier_dockerfile_sha256": "551f92b9ee58d0859d93dd65a9b3a85aa7ade04d6ffac92ad4cf7ac11f0f04dc",
+    "verifier_mode": "separate",
+    "world_sha256": "4021bad529da31287403a39f95e7099fb04f3983ce24a54075b19c32c0d67e72"
+  },
+  {
+    "artifacts": [
+      "/app/state.json",
+      "/app/world.json",
+      "/app/engine.py",
+      "/app/NOTICE.md"
+    ],
+    "broken_state_sha256": "d40b2ab480baa7a2ea2769805aa4697d4a506230cdca5277a826ba0e978894d3",
+    "contract_sha256": "7037f9f23fd4279b060d5215539bbcc936098f2900a48e3aae5dfa3d081b3334",
+    "difficulty": "hard",
+    "expected_state_semantic_sha256": "2d5165985a0896a92c962dfd937b6641e68149f6f689b660928e1f7d1e1b0420",
+    "family": "migration",
+    "fixture_seed": 620423,
+    "grader_sha256": "4d87bcef8d6a552b908c2a921faf327feeb20044cfdb22f41e23f8516e937193",
+    "hidden_probe_seed": 980423,
+    "hidden_probes": 39,
+    "split": "development",
+    "task": "incident-migration-date-parsing-l3",
+    "task_toml_sha256": "a01a29ff2542a99d504216214de4cf332a865b71aed1d7ede9179a9910df1b35",
+    "trusted_sha256": {
+      "NOTICE.md": "2948d0d44311e503753a01ffcd55d02aa1148e1b7f05f775159f889fec655ea2",
+      "engine.py": "543aff12f6b097b67ddfbd2bbb17e75f2737e53b0d3306bfd1126ad4d3cac3c7",
+      "world.json": "3afbd473f99a3af801b02171c6f32f53ee4544604c09ef83cf6a06d75400acc3"
+    },
+    "variant": "date_parsing",
+    "verifier_dockerfile_sha256": "551f92b9ee58d0859d93dd65a9b3a85aa7ade04d6ffac92ad4cf7ac11f0f04dc",
+    "verifier_mode": "separate",
+    "world_sha256": "3afbd473f99a3af801b02171c6f32f53ee4544604c09ef83cf6a06d75400acc3"
+  },
+  {
+    "artifacts": [
+      "/app/state.json",
+      "/app/world.json",
+      "/app/engine.py",
+      "/app/NOTICE.md"
+    ],
+    "broken_state_sha256": "ffa6e8eb4a3b88df5812bdd684fc4c0a1d28a6103d99c7aec3c5907d8340e856",
+    "contract_sha256": "0b62ace01800f3a392d25261d949faadc3c301eede44efa45d0eaeef90fcdc8c",
+    "difficulty": "easy",
+    "expected_state_semantic_sha256": "cd34b0b423c5c9dcaf932b550c228c5e88fbb59769da3ab2e89a491427f2b74d",
+    "family": "migration",
+    "fixture_seed": 620431,
+    "grader_sha256": "4d87bcef8d6a552b908c2a921faf327feeb20044cfdb22f41e23f8516e937193",
+    "hidden_probe_seed": 980431,
+    "hidden_probes": 27,
+    "split": "development",
+    "task": "incident-migration-null-value-handling-l1",
+    "task_toml_sha256": "955a720abfbc87b0dad21e8feddb889b0dbecba2c2ca975cfb2ec6908450403e",
+    "trusted_sha256": {
+      "NOTICE.md": "2948d0d44311e503753a01ffcd55d02aa1148e1b7f05f775159f889fec655ea2",
+      "engine.py": "543aff12f6b097b67ddfbd2bbb17e75f2737e53b0d3306bfd1126ad4d3cac3c7",
+      "world.json": "f6331466b6004ee4e4e3c96cb4f37ccf6158cc1a9ec9ae4313546a587cc52530"
+    },
+    "variant": "null_value_handling",
+    "verifier_dockerfile_sha256": "551f92b9ee58d0859d93dd65a9b3a85aa7ade04d6ffac92ad4cf7ac11f0f04dc",
+    "verifier_mode": "separate",
+    "world_sha256": "f6331466b6004ee4e4e3c96cb4f37ccf6158cc1a9ec9ae4313546a587cc52530"
+  },
+  {
+    "artifacts": [
+      "/app/state.json",
+      "/app/world.json",
+      "/app/engine.py",
+      "/app/NOTICE.md"
+    ],
+    "broken_state_sha256": "4fad7621bf820a443f7e3dd86652ba2d0ec3c7345e5cc85fb6f6cd1d765b01c9",
+    "contract_sha256": "ba7de8aa97273582daa48dc56c478c8740aca8feeecad4fc8417869040680525",
+    "difficulty": "medium",
+    "expected_state_semantic_sha256": "0470eff8dae8000784c1226b2dd975dace52d3d89efcca093099e637f036ea63",
+    "family": "migration",
+    "fixture_seed": 620432,
+    "grader_sha256": "4d87bcef8d6a552b908c2a921faf327feeb20044cfdb22f41e23f8516e937193",
+    "hidden_probe_seed": 980432,
+    "hidden_probes": 33,
+    "split": "development",
+    "task": "incident-migration-null-value-handling-l2",
+    "task_toml_sha256": "4aaec1bc281d4a00e97f55312776d3110eba3c1da444f2cbfbae74141c631433",
+    "trusted_sha256": {
+      "NOTICE.md": "2948d0d44311e503753a01ffcd55d02aa1148e1b7f05f775159f889fec655ea2",
+      "engine.py": "543aff12f6b097b67ddfbd2bbb17e75f2737e53b0d3306bfd1126ad4d3cac3c7",
+      "world.json": "937333af0323dcd27eec9dcbb10d81af2597243c9324ab035cc2ac347ee4218f"
+    },
+    "variant": "null_value_handling",
+    "verifier_dockerfile_sha256": "551f92b9ee58d0859d93dd65a9b3a85aa7ade04d6ffac92ad4cf7ac11f0f04dc",
+    "verifier_mode": "separate",
+    "world_sha256": "937333af0323dcd27eec9dcbb10d81af2597243c9324ab035cc2ac347ee4218f"
+  },
+  {
+    "artifacts": [
+      "/app/state.json",
+      "/app/world.json",
+      "/app/engine.py",
+      "/app/NOTICE.md"
+    ],
+    "broken_state_sha256": "08f552e16e858255b21d616fe1f1fbcba1212ced2ef4c365bbd5f10ee718a758",
+    "contract_sha256": "3a65d62aacb33b9d623e2bca81ee8061b4286ebf3c68e22e359b2732f57c1367",
+    "difficulty": "hard",
+    "expected_state_semantic_sha256": "b8def48dd382e1184534c285f8042b95d29cac21d2dcb5256ed4c64506230522",
+    "family": "migration",
+    "fixture_seed": 630433,
+    "grader_sha256": "4d87bcef8d6a552b908c2a921faf327feeb20044cfdb22f41e23f8516e937193",
+    "hidden_probe_seed": 980433,
+    "hidden_probes": 39,
+    "split": "heldout",
+    "task": "incident-migration-null-value-handling-l3",
+    "task_toml_sha256": "bf7a7572559f5ea67029cffc0c77e9966b7e28b34d070f7b5ea4618c221b8734",
+    "trusted_sha256": {
+      "NOTICE.md": "2948d0d44311e503753a01ffcd55d02aa1148e1b7f05f775159f889fec655ea2",
+      "engine.py": "543aff12f6b097b67ddfbd2bbb17e75f2737e53b0d3306bfd1126ad4d3cac3c7",
+      "world.json": "629080a85c90c8e764caac53486eed355a8557b44de5ef0aa720b10ffb4aadf9"
+    },
+    "variant": "null_value_handling",
+    "verifier_dockerfile_sha256": "551f92b9ee58d0859d93dd65a9b3a85aa7ade04d6ffac92ad4cf7ac11f0f04dc",
+    "verifier_mode": "separate",
+    "world_sha256": "629080a85c90c8e764caac53486eed355a8557b44de5ef0aa720b10ffb4aadf9"
+  }
+]

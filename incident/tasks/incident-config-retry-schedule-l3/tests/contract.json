@@ -1,0 +1,250 @@
+{
+  "immutable": {
+    "NOTICE.md": "2948d0d44311e503753a01ffcd55d02aa1148e1b7f05f775159f889fec655ea2",
+    "engine.py": "543aff12f6b097b67ddfbd2bbb17e75f2737e53b0d3306bfd1126ad4d3cac3c7",
+    "world.json": "6f8ae7ad1018fa5609c70545644b6838c4debc28302095b6bf5921c722ac5c7d"
+  },
+  "probes": [
+    [
+      {
+        "attempt": 3,
+        "available": 6,
+        "elapsed_ms": 1,
+        "feature": "reconcile",
+        "pending": 6,
+        "region": "central",
+        "status": 425
+      },
+      {
+        "accept": false,
+        "delay_ms": 8000,
+        "dispatch_count": 6,
+        "parallelism": 5,
+        "retry": true
+      }
+    ],
+    [
+      {
+        "attempt": 0,
+        "available": 3,
+        "elapsed_ms": 1,
+        "feature": "export",
+        "pending": 5,
+        "region": "north",
+        "status": 429
+      },
+      {
+        "accept": true,
+        "delay_ms": 1000,
+        "dispatch_count": 5,
+        "parallelism": 3,
+        "retry": true
+      }
+    ],
+    [
+      {
+        "attempt": 4,
+        "available": 0,
+        "elapsed_ms": 7001,
+        "feature": "ingest",
+        "pending": 50,
+        "region": "central",
+        "status": 200
+      },
+      {
+        "accept": false,
+        "delay_ms": 16000,
+        "dispatch_count": 10,
+        "parallelism": 0,
+        "retry": false
+      }
+    ],
+    [
+      {
+        "attempt": 0,
+        "available": 8,
+        "elapsed_ms": 7000,
+        "feature": "catalog",
+        "pending": 9,
+        "region": "west",
+        "status": 404
+      },
+      {
+        "accept": false,
+        "delay_ms": 1000,
+        "dispatch_count": 9,
+        "parallelism": 5,
+        "retry": false
+      }
+    ],
+    [
+      {
+        "attempt": 0,
+        "available": 7,
+        "elapsed_ms": 7001,
+        "feature": "ingest",
+        "pending": 40,
+        "region": "north",
+        "status": 404
+      },
+      {
+        "accept": false,
+        "delay_ms": 1000,
+        "dispatch_count": 10,
+        "parallelism": 5,
+        "retry": false
+      }
+    ],
+    [
+      {
+        "attempt": 3,
+        "available": 8,
+        "elapsed_ms": 7000,
+        "feature": "audit",
+        "pending": 27,
+        "region": "south",
+        "status": 425
+      },
+      {
+        "accept": false,
+        "delay_ms": 8000,
+        "dispatch_count": 10,
+        "parallelism": 5,
+        "retry": true
+      }
+    ],
+    [
+      {
+        "attempt": 0,
+        "available": 2,
+        "elapsed_ms": 7001,
+        "feature": "audit",
+        "pending": 7,
+        "region": "north",
+        "status": 504
+      },
+      {
+        "accept": false,
+        "delay_ms": 1000,
+        "dispatch_count": 7,
+        "parallelism": 2,
+        "retry": true
+      }
+    ],
+    [
+      {
+        "attempt": 3,
+        "available": 13,
+        "elapsed_ms": 7001,
+        "feature": "catalog",
+        "pending": 12,
+        "region": "central",
+        "status": 200
+      },
+      {
+        "accept": false,
+        "delay_ms": 8000,
+        "dispatch_count": 10,
+        "parallelism": 5,
+        "retry": false
+      }
+    ],
+    [
+      {
+        "attempt": 0,
+        "available": 15,
+        "elapsed_ms": 7000,
+        "feature": "export",
+        "pending": 20,
+        "region": "north",
+        "status": 425
+      },
+      {
+        "accept": true,
+        "delay_ms": 1000,
+        "dispatch_count": 10,
+        "parallelism": 5,
+        "retry": true
+      }
+    ],
+    [
+      {
+        "attempt": 3,
+        "available": 15,
+        "elapsed_ms": 7000,
+        "feature": "export",
+        "pending": 20,
+        "region": "north",
+        "status": 425
+      },
+      {
+        "accept": true,
+        "delay_ms": 8000,
+        "dispatch_count": 10,
+        "parallelism": 5,
+        "retry": true
+      }
+    ],
+    [
+      {
+        "attempt": 12,
+        "available": 15,
+        "elapsed_ms": 1,
+        "feature": "export",
+        "pending": 20,
+        "region": "north",
+        "status": 425
+      },
+      {
+        "accept": true,
+        "delay_ms": 26000,
+        "dispatch_count": 10,
+        "parallelism": 5,
+        "retry": false
+      }
+    ],
+    [
+      {
+        "attempt": 0,
+        "available": 15,
+        "elapsed_ms": 7001,
+        "feature": "export",
+        "pending": 20,
+        "region": "north",
+        "status": 425
+      },
+      {
+        "accept": false,
+        "delay_ms": 1000,
+        "dispatch_count": 10,
+        "parallelism": 5,
+        "retry": true
+      }
+    ]
+  ],
+  "state": {
+    "policy": {
+      "attempt_limit": 4,
+      "base_delay_ms": 1000,
+      "batch_limit": 10,
+      "deadline_ms": 7000,
+      "delay_cap_ms": 26000,
+      "features": [
+        "export",
+        "ingest",
+        "reconcile"
+      ],
+      "regions": [
+        "north",
+        "south",
+        "west"
+      ],
+      "retry_status": [
+        425,
+        429,
+        504
+      ],
+      "workers": 5
+    }
+  }
+}

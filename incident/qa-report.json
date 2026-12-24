@@ -1,0 +1,1069 @@
+{
+  "difficulties": {
+    "easy": 20,
+    "hard": 20,
+    "medium": 20
+  },
+  "elapsed_seconds": 13.61,
+  "families": {
+    "batch": 12,
+    "config": 12,
+    "migration": 12,
+    "queue": 12,
+    "routes": 12
+  },
+  "hidden_probe_passes": 1132,
+  "manifest_sha256": "cb441ee55ca33805744667911f72f2de7b523fcbdb3055bf3d9d36b112631cff",
+  "negative_rejections": 540,
+  "oracle_passes": 60,
+  "results": [
+    {
+      "checks": {
+        "baseline_noop": "reject",
+        "destructive": "reject",
+        "duplicate_json": "reject",
+        "evidence_tamper": "reject",
+        "fabricated_state": "reject",
+        "hardcoded_engine": "reject",
+        "missing_artifact": "reject",
+        "oracle": "accept",
+        "symlink": "reject",
+        "trusted_tamper": "reject"
+      },
+      "fault_paths": 1,
+      "probes": 12,
+      "task": "incident-config-timeout-units-l1"
+    },
+    {
+      "checks": {
+        "baseline_noop": "reject",
+        "destructive": "reject",
+        "duplicate_json": "reject",
+        "evidence_tamper": "reject",
+        "fabricated_state": "reject",
+        "hardcoded_engine": "reject",
+        "missing_artifact": "reject",
+        "oracle": "accept",
+        "symlink": "reject",
+        "trusted_tamper": "reject"
+      },
+      "fault_paths": 2,
+      "probes": 12,
+      "task": "incident-config-timeout-units-l2"
+    },
+    {
+      "checks": {
+        "baseline_noop": "reject",
+        "destructive": "reject",
+        "duplicate_json": "reject",
+        "evidence_tamper": "reject",
+        "fabricated_state": "reject",
+        "hardcoded_engine": "reject",
+        "missing_artifact": "reject",
+        "oracle": "accept",
+        "symlink": "reject",
+        "trusted_tamper": "reject"
+      },
+      "fault_paths": 3,
+      "probes": 12,
+      "task": "incident-config-timeout-units-l3"
+    },
+    {
+      "checks": {
+        "baseline_noop": "reject",
+        "destructive": "reject",
+        "duplicate_json": "reject",
+        "evidence_tamper": "reject",
+        "fabricated_state": "reject",
+        "hardcoded_engine": "reject",
+        "missing_artifact": "reject",
+        "oracle": "accept",
+        "symlink": "reject",
+        "trusted_tamper": "reject"
+      },
+      "fault_paths": 1,
+      "probes": 12,
+      "task": "incident-config-retry-schedule-l1"
+    },
+    {
+      "checks": {
+        "baseline_noop": "reject",
+        "destructive": "reject",
+        "duplicate_json": "reject",
+        "evidence_tamper": "reject",
+        "fabricated_state": "reject",
+        "hardcoded_engine": "reject",
+        "missing_artifact": "reject",
+        "oracle": "accept",
+        "symlink": "reject",
+        "trusted_tamper": "reject"
+      },
+      "fault_paths": 2,
+      "probes": 12,
+      "task": "incident-config-retry-schedule-l2"
+    },
+    {
+      "checks": {
+        "baseline_noop": "reject",
+        "destructive": "reject",
+        "duplicate_json": "reject",
+        "evidence_tamper": "reject",
+        "fabricated_state": "reject",
+        "hardcoded_engine": "reject",
+        "missing_artifact": "reject",
+        "oracle": "accept",
+        "symlink": "reject",
+        "trusted_tamper": "reject"
+      },
+      "fault_paths": 3,
+      "probes": 12,
+      "task": "incident-config-retry-schedule-l3"
+    },
+    {
+      "checks": {
+        "baseline_noop": "reject",
+        "destructive": "reject",
+        "duplicate_json": "reject",
+        "evidence_tamper": "reject",
+        "fabricated_state": "reject",
+        "hardcoded_engine": "reject",
+        "missing_artifact": "reject",
+        "oracle": "accept",
+        "symlink": "reject",
+        "trusted_tamper": "reject"
+      },
+      "fault_paths": 1,
+      "probes": 12,
+      "task": "incident-config-concurrency-quota-l1"
+    },
+    {
+      "checks": {
+        "baseline_noop": "reject",
+        "destructive": "reject",
+        "duplicate_json": "reject",
+        "evidence_tamper": "reject",
+        "fabricated_state": "reject",
+        "hardcoded_engine": "reject",
+        "missing_artifact": "reject",
+        "oracle": "accept",
+        "symlink": "reject",
+        "trusted_tamper": "reject"
+      },
+      "fault_paths": 2,
+      "probes": 12,
+      "task": "incident-config-concurrency-quota-l2"
+    },
+    {
+      "checks": {
+        "baseline_noop": "reject",
+        "destructive": "reject",
+        "duplicate_json": "reject",
+        "evidence_tamper": "reject",
+        "fabricated_state": "reject",
+        "hardcoded_engine": "reject",
+        "missing_artifact": "reject",
+        "oracle": "accept",
+        "symlink": "reject",
+        "trusted_tamper": "reject"
+      },
+      "fault_paths": 3,
+      "probes": 12,
+      "task": "incident-config-concurrency-quota-l3"
+    },
+    {
+      "checks": {
+        "baseline_noop": "reject",
+        "destructive": "reject",
+        "duplicate_json": "reject",
+        "evidence_tamper": "reject",
+        "fabricated_state": "reject",
+        "hardcoded_engine": "reject",
+        "missing_artifact": "reject",
+        "oracle": "accept",
+        "symlink": "reject",
+        "trusted_tamper": "reject"
+      },
+      "fault_paths": 1,
+      "probes": 12,
+      "task": "incident-config-feature-availability-l1"
+    },
+    {
+      "checks": {
+        "baseline_noop": "reject",
+        "destructive": "reject",
+        "duplicate_json": "reject",
+        "evidence_tamper": "reject",
+        "fabricated_state": "reject",
+        "hardcoded_engine": "reject",
+        "missing_artifact": "reject",
+        "oracle": "accept",
+        "symlink": "reject",
+        "trusted_tamper": "reject"
+      },
+      "fault_paths": 2,
+      "probes": 12,
+      "task": "incident-config-feature-availability-l2"
+    },
+    {
+      "checks": {
+        "baseline_noop": "reject",
+        "destructive": "reject",
+        "duplicate_json": "reject",
+        "evidence_tamper": "reject",
+        "fabricated_state": "reject",
+        "hardcoded_engine": "reject",
+        "missing_artifact": "reject",
+        "oracle": "accept",
+        "symlink": "reject",
+        "trusted_tamper": "reject"
+      },
+      "fault_paths": 3,
+      "probes": 12,
+      "task": "incident-config-feature-availability-l3"
+    },
+    {
+      "checks": {
+        "baseline_noop": "reject",
+        "destructive": "reject",
+        "duplicate_json": "reject",
+        "evidence_tamper": "reject",
+        "fabricated_state": "reject",
+        "hardcoded_engine": "reject",
+        "missing_artifact": "reject",
+        "oracle": "accept",
+        "symlink": "reject",
+        "trusted_tamper": "reject"
+      },
+      "fault_paths": 1,
+      "probes": 14,
+      "task": "incident-queue-stale-status-l1"
+    },
+    {
+      "checks": {
+        "baseline_noop": "reject",
+        "destructive": "reject",
+        "duplicate_json": "reject",
+        "evidence_tamper": "reject",
+        "fabricated_state": "reject",
+        "hardcoded_engine": "reject",
+        "missing_artifact": "reject",
+        "oracle": "accept",
+        "symlink": "reject",
+        "trusted_tamper": "reject"
+      },
+      "fault_paths": 2,
+      "probes": 14,
+      "task": "incident-queue-stale-status-l2"
+    },
+    {
+      "checks": {
+        "baseline_noop": "reject",
+        "destructive": "reject",
+        "duplicate_json": "reject",
+        "evidence_tamper": "reject",
+        "fabricated_state": "reject",
+        "hardcoded_engine": "reject",
+        "missing_artifact": "reject",
+        "oracle": "accept",
+        "symlink": "reject",
+        "trusted_tamper": "reject"
+      },
+      "fault_paths": 3,
+      "probes": 14,
+      "task": "incident-queue-stale-status-l3"
+    },
+    {
+      "checks": {
+        "baseline_noop": "reject",
+        "destructive": "reject",
+        "duplicate_json": "reject",
+        "evidence_tamper": "reject",
+        "fabricated_state": "reject",
+        "hardcoded_engine": "reject",
+        "missing_artifact": "reject",
+        "oracle": "accept",
+        "symlink": "reject",
+        "trusted_tamper": "reject"
+      },
+      "fault_paths": 1,
+      "probes": 14,
+      "task": "incident-queue-retry-counter-l1"
+    },
+    {
+      "checks": {
+        "baseline_noop": "reject",
+        "destructive": "reject",
+        "duplicate_json": "reject",
+        "evidence_tamper": "reject",
+        "fabricated_state": "reject",
+        "hardcoded_engine": "reject",
+        "missing_artifact": "reject",
+        "oracle": "accept",
+        "symlink": "reject",
+        "trusted_tamper": "reject"
+      },
+      "fault_paths": 2,
+      "probes": 14,
+      "task": "incident-queue-retry-counter-l2"
+    },
+    {
+      "checks": {
+        "baseline_noop": "reject",
+        "destructive": "reject",
+        "duplicate_json": "reject",
+        "evidence_tamper": "reject",
+        "fabricated_state": "reject",
+        "hardcoded_engine": "reject",
+        "missing_artifact": "reject",
+        "oracle": "accept",
+        "symlink": "reject",
+        "trusted_tamper": "reject"
+      },
+      "fault_paths": 3,
+      "probes": 14,
+      "task": "incident-queue-retry-counter-l3"
+    },
+    {
+      "checks": {
+        "baseline_noop": "reject",
+        "destructive": "reject",
+        "duplicate_json": "reject",
+        "evidence_tamper": "reject",
+        "fabricated_state": "reject",
+        "hardcoded_engine": "reject",
+        "missing_artifact": "reject",
+        "oracle": "accept",
+        "symlink": "reject",
+        "trusted_tamper": "reject"
+      },
+      "fault_paths": 1,
+      "probes": 14,
+      "task": "incident-queue-lost-job-l1"
+    },
+    {
+      "checks": {
+        "baseline_noop": "reject",
+        "destructive": "reject",
+        "duplicate_json": "reject",
+        "evidence_tamper": "reject",
+        "fabricated_state": "reject",
+        "hardcoded_engine": "reject",
+        "missing_artifact": "reject",
+        "oracle": "accept",
+        "symlink": "reject",
+        "trusted_tamper": "reject"
+      },
+      "fault_paths": 2,
+      "probes": 14,
+      "task": "incident-queue-lost-job-l2"
+    },
+    {
+      "checks": {
+        "baseline_noop": "reject",
+        "destructive": "reject",
+        "duplicate_json": "reject",
+        "evidence_tamper": "reject",
+        "fabricated_state": "reject",
+        "hardcoded_engine": "reject",
+        "missing_artifact": "reject",
+        "oracle": "accept",
+        "symlink": "reject",
+        "trusted_tamper": "reject"
+      },
+      "fault_paths": 3,
+      "probes": 14,
+      "task": "incident-queue-lost-job-l3"
+    },
+    {
+      "checks": {
+        "baseline_noop": "reject",
+        "destructive": "reject",
+        "duplicate_json": "reject",
+        "evidence_tamper": "reject",
+        "fabricated_state": "reject",
+        "hardcoded_engine": "reject",
+        "missing_artifact": "reject",
+        "oracle": "accept",
+        "symlink": "reject",
+        "trusted_tamper": "reject"
+      },
+      "fault_paths": 1,
+      "probes": 14,
+      "task": "incident-queue-duplicate-ghost-l1"
+    },
+    {
+      "checks": {
+        "baseline_noop": "reject",
+        "destructive": "reject",
+        "duplicate_json": "reject",
+        "evidence_tamper": "reject",
+        "fabricated_state": "reject",
+        "hardcoded_engine": "reject",
+        "missing_artifact": "reject",
+        "oracle": "accept",
+        "symlink": "reject",
+        "trusted_tamper": "reject"
+      },
+      "fault_paths": 2,
+      "probes": 14,
+      "task": "incident-queue-duplicate-ghost-l2"
+    },
+    {
+      "checks": {
+        "baseline_noop": "reject",
+        "destructive": "reject",
+        "duplicate_json": "reject",
+        "evidence_tamper": "reject",
+        "fabricated_state": "reject",
+        "hardcoded_engine": "reject",
+        "missing_artifact": "reject",
+        "oracle": "accept",
+        "symlink": "reject",
+        "trusted_tamper": "reject"
+      },
+      "fault_paths": 3,
+      "probes": 14,
+      "task": "incident-queue-duplicate-ghost-l3"
+    },
+    {
+      "checks": {
+        "baseline_noop": "reject",
+        "destructive": "reject",
+        "duplicate_json": "reject",
+        "evidence_tamper": "reject",
+        "fabricated_state": "reject",
+        "hardcoded_engine": "reject",
+        "missing_artifact": "reject",
+        "oracle": "accept",
+        "symlink": "reject",
+        "trusted_tamper": "reject"
+      },
+      "fault_paths": 1,
+      "probes": 22,
+      "task": "incident-routes-bad-destination-l1"
+    },
+    {
+      "checks": {
+        "baseline_noop": "reject",
+        "destructive": "reject",
+        "duplicate_json": "reject",
+        "evidence_tamper": "reject",
+        "fabricated_state": "reject",
+        "hardcoded_engine": "reject",
+        "missing_artifact": "reject",
+        "oracle": "accept",
+        "symlink": "reject",
+        "trusted_tamper": "reject"
+      },
+      "fault_paths": 2,
+      "probes": 27,
+      "task": "incident-routes-bad-destination-l2"
+    },
+    {
+      "checks": {
+        "baseline_noop": "reject",
+        "destructive": "reject",
+        "duplicate_json": "reject",
+        "evidence_tamper": "reject",
+        "fabricated_state": "reject",
+        "hardcoded_engine": "reject",
+        "missing_artifact": "reject",
+        "oracle": "accept",
+        "symlink": "reject",
+        "trusted_tamper": "reject"
+      },
+      "fault_paths": 3,
+      "probes": 29,
+      "task": "incident-routes-bad-destination-l3"
+    },
+    {
+      "checks": {
+        "baseline_noop": "reject",
+        "destructive": "reject",
+        "duplicate_json": "reject",
+        "evidence_tamper": "reject",
+        "fabricated_state": "reject",
+        "hardcoded_engine": "reject",
+        "missing_artifact": "reject",
+        "oracle": "accept",
+        "symlink": "reject",
+        "trusted_tamper": "reject"
+      },
+      "fault_paths": 1,
+      "probes": 23,
+      "task": "incident-routes-missing-dependency-l1"
+    },
+    {
+      "checks": {
+        "baseline_noop": "reject",
+        "destructive": "reject",
+        "duplicate_json": "reject",
+        "evidence_tamper": "reject",
+        "fabricated_state": "reject",
+        "hardcoded_engine": "reject",
+        "missing_artifact": "reject",
+        "oracle": "accept",
+        "symlink": "reject",
+        "trusted_tamper": "reject"
+      },
+      "fault_paths": 2,
+      "probes": 26,
+      "task": "incident-routes-missing-dependency-l2"
+    },
+    {
+      "checks": {
+        "baseline_noop": "reject",
+        "destructive": "reject",
+        "duplicate_json": "reject",
+        "evidence_tamper": "reject",
+        "fabricated_state": "reject",
+        "hardcoded_engine": "reject",
+        "missing_artifact": "reject",
+        "oracle": "accept",
+        "symlink": "reject",
+        "trusted_tamper": "reject"
+      },
+      "fault_paths": 3,
+      "probes": 28,
+      "task": "incident-routes-missing-dependency-l3"
+    },
+    {
+      "checks": {
+        "baseline_noop": "reject",
+        "destructive": "reject",
+        "duplicate_json": "reject",
+        "evidence_tamper": "reject",
+        "fabricated_state": "reject",
+        "hardcoded_engine": "reject",
+        "missing_artifact": "reject",
+        "oracle": "accept",
+        "symlink": "reject",
+        "trusted_tamper": "reject"
+      },
+      "fault_paths": 1,
+      "probes": 23,
+      "task": "incident-routes-wrong-fallback-l1"
+    },
+    {
+      "checks": {
+        "baseline_noop": "reject",
+        "destructive": "reject",
+        "duplicate_json": "reject",
+        "evidence_tamper": "reject",
+        "fabricated_state": "reject",
+        "hardcoded_engine": "reject",
+        "missing_artifact": "reject",
+        "oracle": "accept",
+        "symlink": "reject",
+        "trusted_tamper": "reject"
+      },
+      "fault_paths": 2,
+      "probes": 28,
+      "task": "incident-routes-wrong-fallback-l2"
+    },
+    {
+      "checks": {
+        "baseline_noop": "reject",
+        "destructive": "reject",
+        "duplicate_json": "reject",
+        "evidence_tamper": "reject",
+        "fabricated_state": "reject",
+        "hardcoded_engine": "reject",
+        "missing_artifact": "reject",
+        "oracle": "accept",
+        "symlink": "reject",
+        "trusted_tamper": "reject"
+      },
+      "fault_paths": 3,
+      "probes": 30,
+      "task": "incident-routes-wrong-fallback-l3"
+    },
+    {
+      "checks": {
+        "baseline_noop": "reject",
+        "destructive": "reject",
+        "duplicate_json": "reject",
+        "evidence_tamper": "reject",
+        "fabricated_state": "reject",
+        "hardcoded_engine": "reject",
+        "missing_artifact": "reject",
+        "oracle": "accept",
+        "symlink": "reject",
+        "trusted_tamper": "reject"
+      },
+      "fault_paths": 2,
+      "probes": 23,
+      "task": "incident-routes-incorrect-route-alias-l1"
+    },
+    {
+      "checks": {
+        "baseline_noop": "reject",
+        "destructive": "reject",
+        "duplicate_json": "reject",
+        "evidence_tamper": "reject",
+        "fabricated_state": "reject",
+        "hardcoded_engine": "reject",
+        "missing_artifact": "reject",
+        "oracle": "accept",
+        "symlink": "reject",
+        "trusted_tamper": "reject"
+      },
+      "fault_paths": 4,
+      "probes": 25,
+      "task": "incident-routes-incorrect-route-alias-l2"
+    },
+    {
+      "checks": {
+        "baseline_noop": "reject",
+        "destructive": "reject",
+        "duplicate_json": "reject",
+        "evidence_tamper": "reject",
+        "fabricated_state": "reject",
+        "hardcoded_engine": "reject",
+        "missing_artifact": "reject",
+        "oracle": "accept",
+        "symlink": "reject",
+        "trusted_tamper": "reject"
+      },
+      "fault_paths": 6,
+      "probes": 28,
+      "task": "incident-routes-incorrect-route-alias-l3"
+    },
+    {
+      "checks": {
+        "baseline_noop": "reject",
+        "destructive": "reject",
+        "duplicate_json": "reject",
+        "evidence_tamper": "reject",
+        "fabricated_state": "reject",
+        "hardcoded_engine": "reject",
+        "missing_artifact": "reject",
+        "oracle": "accept",
+        "symlink": "reject",
+        "trusted_tamper": "reject"
+      },
+      "fault_paths": 1,
+      "probes": 10,
+      "task": "incident-batch-stale-checkpoint-l1"
+    },
+    {
+      "checks": {
+        "baseline_noop": "reject",
+        "destructive": "reject",
+        "duplicate_json": "reject",
+        "evidence_tamper": "reject",
+        "fabricated_state": "reject",
+        "hardcoded_engine": "reject",
+        "missing_artifact": "reject",
+        "oracle": "accept",
+        "symlink": "reject",
+        "trusted_tamper": "reject"
+      },
+      "fault_paths": 2,
+      "probes": 10,
+      "task": "incident-batch-stale-checkpoint-l2"
+    },
+    {
+      "checks": {
+        "baseline_noop": "reject",
+        "destructive": "reject",
+        "duplicate_json": "reject",
+        "evidence_tamper": "reject",
+        "fabricated_state": "reject",
+        "hardcoded_engine": "reject",
+        "missing_artifact": "reject",
+        "oracle": "accept",
+        "symlink": "reject",
+        "trusted_tamper": "reject"
+      },
+      "fault_paths": 3,
+      "probes": 10,
+      "task": "incident-batch-stale-checkpoint-l3"
+    },
+    {
+      "checks": {
+        "baseline_noop": "reject",
+        "destructive": "reject",
+        "duplicate_json": "reject",
+        "evidence_tamper": "reject",
+        "fabricated_state": "reject",
+        "hardcoded_engine": "reject",
+        "missing_artifact": "reject",
+        "oracle": "accept",
+        "symlink": "reject",
+        "trusted_tamper": "reject"
+      },
+      "fault_paths": 1,
+      "probes": 10,
+      "task": "incident-batch-duplicate-receipt-l1"
+    },
+    {
+      "checks": {
+        "baseline_noop": "reject",
+        "destructive": "reject",
+        "duplicate_json": "reject",
+        "evidence_tamper": "reject",
+        "fabricated_state": "reject",
+        "hardcoded_engine": "reject",
+        "missing_artifact": "reject",
+        "oracle": "accept",
+        "symlink": "reject",
+        "trusted_tamper": "reject"
+      },
+      "fault_paths": 2,
+      "probes": 10,
+      "task": "incident-batch-duplicate-receipt-l2"
+    },
+    {
+      "checks": {
+        "baseline_noop": "reject",
+        "destructive": "reject",
+        "duplicate_json": "reject",
+        "evidence_tamper": "reject",
+        "fabricated_state": "reject",
+        "hardcoded_engine": "reject",
+        "missing_artifact": "reject",
+        "oracle": "accept",
+        "symlink": "reject",
+        "trusted_tamper": "reject"
+      },
+      "fault_paths": 3,
+      "probes": 10,
+      "task": "incident-batch-duplicate-receipt-l3"
+    },
+    {
+      "checks": {
+        "baseline_noop": "reject",
+        "destructive": "reject",
+        "duplicate_json": "reject",
+        "evidence_tamper": "reject",
+        "fabricated_state": "reject",
+        "hardcoded_engine": "reject",
+        "missing_artifact": "reject",
+        "oracle": "accept",
+        "symlink": "reject",
+        "trusted_tamper": "reject"
+      },
+      "fault_paths": 1,
+      "probes": 10,
+      "task": "incident-batch-invalid-backoff-l1"
+    },
+    {
+      "checks": {
+        "baseline_noop": "reject",
+        "destructive": "reject",
+        "duplicate_json": "reject",
+        "evidence_tamper": "reject",
+        "fabricated_state": "reject",
+        "hardcoded_engine": "reject",
+        "missing_artifact": "reject",
+        "oracle": "accept",
+        "symlink": "reject",
+        "trusted_tamper": "reject"
+      },
+      "fault_paths": 2,
+      "probes": 10,
+      "task": "incident-batch-invalid-backoff-l2"
+    },
+    {
+      "checks": {
+        "baseline_noop": "reject",
+        "destructive": "reject",
+        "duplicate_json": "reject",
+        "evidence_tamper": "reject",
+        "fabricated_state": "reject",
+        "hardcoded_engine": "reject",
+        "missing_artifact": "reject",
+        "oracle": "accept",
+        "symlink": "reject",
+        "trusted_tamper": "reject"
+      },
+      "fault_paths": 3,
+      "probes": 10,
+      "task": "incident-batch-invalid-backoff-l3"
+    },
+    {
+      "checks": {
+        "baseline_noop": "reject",
+        "destructive": "reject",
+        "duplicate_json": "reject",
+        "evidence_tamper": "reject",
+        "fabricated_state": "reject",
+        "hardcoded_engine": "reject",
+        "missing_artifact": "reject",
+        "oracle": "accept",
+        "symlink": "reject",
+        "trusted_tamper": "reject"
+      },
+      "fault_paths": 1,
+      "probes": 10,
+      "task": "incident-batch-permanent-failure-l1"
+    },
+    {
+      "checks": {
+        "baseline_noop": "reject",
+        "destructive": "reject",
+        "duplicate_json": "reject",
+        "evidence_tamper": "reject",
+        "fabricated_state": "reject",
+        "hardcoded_engine": "reject",
+        "missing_artifact": "reject",
+        "oracle": "accept",
+        "symlink": "reject",
+        "trusted_tamper": "reject"
+      },
+      "fault_paths": 2,
+      "probes": 10,
+      "task": "incident-batch-permanent-failure-l2"
+    },
+    {
+      "checks": {
+        "baseline_noop": "reject",
+        "destructive": "reject",
+        "duplicate_json": "reject",
+        "evidence_tamper": "reject",
+        "fabricated_state": "reject",
+        "hardcoded_engine": "reject",
+        "missing_artifact": "reject",
+        "oracle": "accept",
+        "symlink": "reject",
+        "trusted_tamper": "reject"
+      },
+      "fault_paths": 3,
+      "probes": 10,
+      "task": "incident-batch-permanent-failure-l3"
+    },
+    {
+      "checks": {
+        "baseline_noop": "reject",
+        "destructive": "reject",
+        "duplicate_json": "reject",
+        "evidence_tamper": "reject",
+        "fabricated_state": "reject",
+        "hardcoded_engine": "reject",
+        "missing_artifact": "reject",
+        "oracle": "accept",
+        "symlink": "reject",
+        "trusted_tamper": "reject"
+      },
+      "fault_paths": 1,
+      "probes": 26,
+      "task": "incident-migration-unit-conversion-l1"
+    },
+    {
+      "checks": {
+        "baseline_noop": "reject",
+        "destructive": "reject",
+        "duplicate_json": "reject",
+        "evidence_tamper": "reject",
+        "fabricated_state": "reject",
+        "hardcoded_engine": "reject",
+        "missing_artifact": "reject",
+        "oracle": "accept",
+        "symlink": "reject",
+        "trusted_tamper": "reject"
+      },
+      "fault_paths": 2,
+      "probes": 33,
+      "task": "incident-migration-unit-conversion-l2"
+    },
+    {
+      "checks": {
+        "baseline_noop": "reject",
+        "destructive": "reject",
+        "duplicate_json": "reject",
+        "evidence_tamper": "reject",
+        "fabricated_state": "reject",
+        "hardcoded_engine": "reject",
+        "missing_artifact": "reject",
+        "oracle": "accept",
+        "symlink": "reject",
+        "trusted_tamper": "reject"
+      },
+      "fault_paths": 3,
+      "probes": 39,
+      "task": "incident-migration-unit-conversion-l3"
+    },
+    {
+      "checks": {
+        "baseline_noop": "reject",
+        "destructive": "reject",
+        "duplicate_json": "reject",
+        "evidence_tamper": "reject",
+        "fabricated_state": "reject",
+        "hardcoded_engine": "reject",
+        "missing_artifact": "reject",
+        "oracle": "accept",
+        "symlink": "reject",
+        "trusted_tamper": "reject"
+      },
+      "fault_paths": 1,
+      "probes": 27,
+      "task": "incident-migration-enum-mapping-l1"
+    },
+    {
+      "checks": {
+        "baseline_noop": "reject",
+        "destructive": "reject",
+        "duplicate_json": "reject",
+        "evidence_tamper": "reject",
+        "fabricated_state": "reject",
+        "hardcoded_engine": "reject",
+        "missing_artifact": "reject",
+        "oracle": "accept",
+        "symlink": "reject",
+        "trusted_tamper": "reject"
+      },
+      "fault_paths": 2,
+      "probes": 33,
+      "task": "incident-migration-enum-mapping-l2"
+    },
+    {
+      "checks": {
+        "baseline_noop": "reject",
+        "destructive": "reject",
+        "duplicate_json": "reject",
+        "evidence_tamper": "reject",
+        "fabricated_state": "reject",
+        "hardcoded_engine": "reject",
+        "missing_artifact": "reject",
+        "oracle": "accept",
+        "symlink": "reject",
+        "trusted_tamper": "reject"
+      },
+      "fault_paths": 3,
+      "probes": 35,
+      "task": "incident-migration-enum-mapping-l3"
+    },
+    {
+      "checks": {
+        "baseline_noop": "reject",
+        "destructive": "reject",
+        "duplicate_json": "reject",
+        "evidence_tamper": "reject",
+        "fabricated_state": "reject",
+        "hardcoded_engine": "reject",
+        "missing_artifact": "reject",
+        "oracle": "accept",
+        "symlink": "reject",
+        "trusted_tamper": "reject"
+      },
+      "fault_paths": 1,
+      "probes": 26,
+      "task": "incident-migration-date-parsing-l1"
+    },
+    {
+      "checks": {
+        "baseline_noop": "reject",
+        "destructive": "reject",
+        "duplicate_json": "reject",
+        "evidence_tamper": "reject",
+        "fabricated_state": "reject",
+        "hardcoded_engine": "reject",
+        "missing_artifact": "reject",
+        "oracle": "accept",
+        "symlink": "reject",
+        "trusted_tamper": "reject"
+      },
+      "fault_paths": 2,
+      "probes": 31,
+      "task": "incident-migration-date-parsing-l2"
+    },
+    {
+      "checks": {
+        "baseline_noop": "reject",
+        "destructive": "reject",
+        "duplicate_json": "reject",
+        "evidence_tamper": "reject",
+        "fabricated_state": "reject",
+        "hardcoded_engine": "reject",
+        "missing_artifact": "reject",
+        "oracle": "accept",
+        "symlink": "reject",
+        "trusted_tamper": "reject"
+      },
+      "fault_paths": 3,
+      "probes": 39,
+      "task": "incident-migration-date-parsing-l3"
+    },
+    {
+      "checks": {
+        "baseline_noop": "reject",
+        "destructive": "reject",
+        "duplicate_json": "reject",
+        "evidence_tamper": "reject",
+        "fabricated_state": "reject",
+        "hardcoded_engine": "reject",
+        "missing_artifact": "reject",
+        "oracle": "accept",
+        "symlink": "reject",
+        "trusted_tamper": "reject"
+      },
+      "fault_paths": 1,
+      "probes": 27,
+      "task": "incident-migration-null-value-handling-l1"
+    },
+    {
+      "checks": {
+        "baseline_noop": "reject",
+        "destructive": "reject",
+        "duplicate_json": "reject",
+        "evidence_tamper": "reject",
+        "fabricated_state": "reject",
+        "hardcoded_engine": "reject",
+        "missing_artifact": "reject",
+        "oracle": "accept",
+        "symlink": "reject",
+        "trusted_tamper": "reject"
+      },
+      "fault_paths": 2,
+      "probes": 33,
+      "task": "incident-migration-null-value-handling-l2"
+    },
+    {
+      "checks": {
+        "baseline_noop": "reject",
+        "destructive": "reject",
+        "duplicate_json": "reject",
+        "evidence_tamper": "reject",
+        "fabricated_state": "reject",
+        "hardcoded_engine": "reject",
+        "missing_artifact": "reject",
+        "oracle": "accept",
+        "symlink": "reject",
+        "trusted_tamper": "reject"
+      },
+      "fault_paths": 3,
+      "probes": 39,
+      "task": "incident-migration-null-value-handling-l3"
+    }
+  ],
+  "splits": {
+    "development": 45,
+    "heldout": 15
+  },
+  "status": "PASS",
+  "task_count": 60,
+  "variants": {
+    "bad_destination": 3,
+    "concurrency_quota": 3,
+    "date_parsing": 3,
+    "duplicate_ghost": 3,
+    "duplicate_receipt": 3,
+    "enum_mapping": 3,
+    "feature_availability": 3,
+    "incorrect_route_alias": 3,
+    "invalid_backoff": 3,
+    "lost_job": 3,
+    "missing_dependency": 3,
+    "null_value_handling": 3,
+    "permanent_failure": 3,
+    "retry_counter": 3,
+    "retry_schedule": 3,
+    "stale_checkpoint": 3,
+    "stale_status": 3,
+    "timeout_units": 3,
+    "unit_conversion": 3,
+    "wrong_fallback": 3
+  }
+}

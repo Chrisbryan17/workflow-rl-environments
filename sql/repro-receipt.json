@@ -1,0 +1,7 @@
+{
+  "all_files_byte_identical": true,
+  "deterministic_rebuild": true,
+  "fixtures": 240,
+  "manifest_sha256": "de5adeead14e79f35858b675a02441b467a1bebf7b781c3c1883c657b98dce46",
+  "tasks": 60
+}

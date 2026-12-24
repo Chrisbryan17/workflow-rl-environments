@@ -1,0 +1,100 @@
+{
+  "rows": {
+    "rec-05b1d84": {
+      "date": "2025-01-15",
+      "grams": 7,
+      "id": "rec-05b1d84",
+      "note": null,
+      "region": "south",
+      "status": "hold"
+    },
+    "rec-0ee9df2": {
+      "date": "2025-07-30",
+      "grams": 42,
+      "id": "rec-0ee9df2",
+      "note": null,
+      "region": "west",
+      "status": "closed"
+    },
+    "rec-1f6253a": {
+      "date": "2025-09-07",
+      "grams": 55,
+      "id": "rec-1f6253a",
+      "note": null,
+      "region": "south",
+      "status": "closed"
+    },
+    "rec-4ba36d6": {
+      "date": "2025-02-07",
+      "grams": 11,
+      "id": "rec-4ba36d6",
+      "note": "checked",
+      "region": "north",
+      "status": "closed"
+    },
+    "rec-4da98be": {
+      "date": "2025-04-10",
+      "grams": 88000,
+      "id": "rec-4da98be",
+      "note": "pending review",
+      "region": "west",
+      "status": "closed"
+    },
+    "rec-5dc0288": {
+      "date": "2025-02-25",
+      "grams": 6,
+      "id": "rec-5dc0288",
+      "note": null,
+      "region": "north",
+      "status": "hold"
+    },
+    "rec-698185d": {
+      "date": "2025-02-23",
+      "grams": 25000,
+      "id": "rec-698185d",
+      "note": "checked",
+      "region": "north",
+      "status": "hold"
+    },
+    "rec-b7b382f": {
+      "date": "2025-06-01",
+      "grams": 17000,
+      "id": "rec-b7b382f",
+      "note": null,
+      "region": "west",
+      "status": "active"
+    },
+    "rec-c199f75": {
+      "date": "2025-02-21",
+      "grams": 23000,
+      "id": "rec-c199f75",
+      "note": "checked",
+      "region": "north",
+      "status": "closed"
+    },
+    "rec-de1cb70": {
+      "date": "2025-06-16",
+      "grams": 52,
+      "id": "rec-de1cb70",
+      "note": "pending review",
+      "region": "south",
+      "status": "hold"
+    },
+    "rec-e9756ad": {
+      "date": "2025-08-08",
+      "grams": 9000,
+      "id": "rec-e9756ad",
+      "note": null,
+      "region": "south",
+      "status": "active"
+    },
+    "rec-ed5106f": {
+      "date": "2025-07-01",
+      "grams": 38000,
+      "id": "rec-ed5106f",
+      "note": "pending review",
+      "region": "west",
+      "status": "closed"
+    }
+  }
+}

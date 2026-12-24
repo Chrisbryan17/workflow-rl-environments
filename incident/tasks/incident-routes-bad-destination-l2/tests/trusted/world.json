@@ -1,0 +1,106 @@
+{
+  "endpoint_registry": [
+    {
+      "fallback": "svc-269a4b",
+      "path": "/tenant-0ecd/work-0",
+      "primary": "svc-026ab4"
+    },
+    {
+      "fallback": "svc-fba42e",
+      "path": "/tenant-0713/work-1",
+      "primary": "svc-668f18"
+    },
+    {
+      "fallback": "svc-15d2dc",
+      "path": "/tenant-0e5d/work-2",
+      "primary": "svc-93f389"
+    },
+    {
+      "fallback": "svc-269a4b",
+      "path": "/tenant-378c/work-3",
+      "primary": "svc-026ab4"
+    },
+    {
+      "fallback": "svc-fba42e",
+      "path": "/tenant-84e5/work-4",
+      "primary": "svc-668f18"
+    },
+    {
+      "fallback": "svc-15d2dc",
+      "path": "/tenant-a642/work-5",
+      "primary": "svc-93f389"
+    }
+  ],
+  "family": "routes",
+  "sample_probe": {
+    "route": "/tenant-84e5/work-4",
+    "unavailable": [
+      "svc-e90590",
+      "svc-93f389",
+      "svc-269a4b",
+      "svc-fba42e"
+    ]
+  },
+  "service_catalog": [
+    {
+      "id": "svc-15d2dc",
+      "needs": []
+    },
+    {
+      "id": "svc-269a4b",
+      "needs": []
+    },
+    {
+      "id": "svc-fba42e",
+      "needs": []
+    },
+    {
+      "id": "svc-026ab4",
+      "needs": [
+        "svc-15d2dc",
+        "svc-269a4b",
+        "svc-fba42e"
+      ]
+    },
+    {
+      "id": "svc-668f18",
+      "needs": [
+        "svc-15d2dc",
+        "svc-269a4b"
+      ]
+    },
+    {
+      "id": "svc-93f389",
+      "needs": [
+        "svc-026ab4",
+        "svc-668f18"
+      ]
+    },
+    {
+      "id": "svc-628bdd",
+      "needs": [
+        "svc-15d2dc",
+        "svc-269a4b",
+        "svc-668f18"
+      ]
+    },
+    {
+      "id": "svc-79a435",
+      "needs": [
+        "svc-269a4b"
+      ]
+    },
+    {
+      "id": "svc-e90590",
+      "needs": [
+        "svc-93f389"
+      ]
+    },
+    {
+      "id": "svc-65258c",
+      "needs": [
+        "svc-fba42e"
+      ]
+    }
+  ]
+}

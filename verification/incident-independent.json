@@ -1,0 +1,51 @@
+{
+  "difficulty": {
+    "easy": 20,
+    "hard": 20,
+    "medium": 20
+  },
+  "families": {
+    "batch": 12,
+    "config": 12,
+    "migration": 12,
+    "queue": 12,
+    "routes": 12
+  },
+  "hidden_probes": 1132,
+  "independent_sample_checks": [
+    {
+      "id": "incident-batch-duplicate-receipt-l3",
+      "immutable_mutation": 0,
+      "no_op": 0,
+      "oracle": 1
+    },
+    {
+      "id": "incident-config-concurrency-quota-l3",
+      "immutable_mutation": 0,
+      "no_op": 0,
+      "oracle": 1
+    },
+    {
+      "id": "incident-migration-date-parsing-l3",
+      "immutable_mutation": 0,
+      "no_op": 0,
+      "oracle": 1
+    },
+    {
+      "id": "incident-queue-duplicate-ghost-l3",
+      "immutable_mutation": 0,
+      "no_op": 0,
+      "oracle": 1
+    },
+    {
+      "id": "incident-routes-bad-destination-l3",
+      "immutable_mutation": 0,
+      "no_op": 0,
+      "oracle": 1
+    }
+  ],
+  "separate_verifier": true,
+  "state_unique": 60,
+  "tasks": 60,
+  "world_unique": 60
+}

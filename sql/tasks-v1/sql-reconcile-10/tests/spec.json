@@ -1,0 +1,48 @@
+{
+  "columns": [
+    "report_kind",
+    "reference",
+    "delta_cents"
+  ],
+  "family": "reconcile",
+  "files": [
+    {
+      "name": "input.db",
+      "row_counts": {
+        "bank": 122,
+        "invoice": 28
+      },
+      "sha256": "167d06643cf4a85d49403ca67d08a6a44c673119507ca5ba926452611a064cef"
+    },
+    {
+      "name": "holdout-1.db",
+      "row_counts": {
+        "bank": 134,
+        "invoice": 28
+      },
+      "sha256": "7f1402af0d859b796c23c7814c385a5ea69f33c21806813ec83802f85bab6bd6"
+    },
+    {
+      "name": "holdout-2.db",
+      "row_counts": {
+        "bank": 130,
+        "invoice": 28
+      },
+      "sha256": "af7d9670c0fd19235be60ddc0ea554058da8f085904c87b0cdaadbefc3f25b11"
+    },
+    {
+      "name": "holdout-3.db",
+      "row_counts": {
+        "bank": 125,
+        "invoice": 28
+      },
+      "sha256": "e9857032833b5e8a37f37f1ca982a425f9c02b6409f51cc60a6cac5724d812b0"
+    }
+  ],
+  "level": 2,
+  "params": {
+    "cutoff": 42,
+    "threshold": 210
+  },
+  "sort_keys": 2
+}

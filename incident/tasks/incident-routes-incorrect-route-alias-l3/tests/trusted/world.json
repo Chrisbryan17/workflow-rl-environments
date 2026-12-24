@@ -1,0 +1,115 @@
+{
+  "endpoint_registry": [
+    {
+      "fallback": "svc-43b6c1",
+      "path": "/tenant-7550/work-0",
+      "primary": "svc-f0d6c0"
+    },
+    {
+      "fallback": "svc-512143",
+      "path": "/tenant-2893/work-1",
+      "primary": "svc-82b7ef"
+    },
+    {
+      "fallback": "svc-48115a",
+      "path": "/tenant-d049/work-2",
+      "primary": "svc-69e803"
+    },
+    {
+      "fallback": "svc-43b6c1",
+      "path": "/tenant-269a/work-3",
+      "primary": "svc-f0d6c0"
+    },
+    {
+      "fallback": "svc-512143",
+      "path": "/tenant-83f9/work-4",
+      "primary": "svc-82b7ef"
+    },
+    {
+      "fallback": "svc-48115a",
+      "path": "/tenant-2327/work-5",
+      "primary": "svc-69e803"
+    },
+    {
+      "fallback": "svc-43b6c1",
+      "path": "/tenant-34fb/work-6",
+      "primary": "svc-f0d6c0"
+    }
+  ],
+  "family": "routes",
+  "sample_probe": {
+    "route": "/unknown",
+    "unavailable": [
+      "svc-3df365",
+      "svc-512143",
+      "svc-26e036"
+    ]
+  },
+  "service_catalog": [
+    {
+      "id": "svc-48115a",
+      "needs": []
+    },
+    {
+      "id": "svc-43b6c1",
+      "needs": []
+    },
+    {
+      "id": "svc-512143",
+      "needs": []
+    },
+    {
+      "id": "svc-f0d6c0",
+      "needs": [
+        "svc-48115a",
+        "svc-512143"
+      ]
+    },
+    {
+      "id": "svc-82b7ef",
+      "needs": [
+        "svc-512143",
+        "svc-f0d6c0"
+      ]
+    },
+    {
+      "id": "svc-69e803",
+      "needs": [
+        "svc-82b7ef",
+        "svc-f0d6c0"
+      ]
+    },
+    {
+      "id": "svc-411ac2",
+      "needs": [
+        "svc-43b6c1"
+      ]
+    },
+    {
+      "id": "svc-ecb8f0",
+      "needs": [
+        "svc-512143",
+        "svc-f0d6c0"
+      ]
+    },
+    {
+      "id": "svc-3df365",
+      "needs": [
+        "svc-ecb8f0"
+      ]
+    },
+    {
+      "id": "svc-26e036",
+      "needs": [
+        "svc-43b6c1",
+        "svc-69e803"
+      ]
+    },
+    {
+      "id": "svc-00a467",
+      "needs": [
+        "svc-512143"
+      ]
+    }
+  ]
+}

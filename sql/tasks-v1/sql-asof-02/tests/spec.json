@@ -1,0 +1,50 @@
+{
+  "columns": [
+    "id",
+    "extended_cents"
+  ],
+  "family": "asof",
+  "files": [
+    {
+      "name": "input.db",
+      "row_counts": {
+        "item": 13,
+        "price_rev": 36,
+        "sale": 65
+      },
+      "sha256": "c515c697ac382700b60053b4c3f324b01c29765075a285494cd08b6ee61892d1"
+    },
+    {
+      "name": "holdout-1.db",
+      "row_counts": {
+        "item": 13,
+        "price_rev": 38,
+        "sale": 65
+      },
+      "sha256": "a0eaac7aa7b54d71c0ba2b3325bfa8f714faa77bd3613adb770630a37e64ea8c"
+    },
+    {
+      "name": "holdout-2.db",
+      "row_counts": {
+        "item": 13,
+        "price_rev": 36,
+        "sale": 65
+      },
+      "sha256": "96239f8bcd0ebfe8a0659dcc95deecebae7d942284b2cc3cc6936b780efda642"
+    },
+    {
+      "name": "holdout-3.db",
+      "row_counts": {
+        "item": 13,
+        "price_rev": 45,
+        "sale": 65
+      },
+      "sha256": "6c6a21bd3d21625640dffeb4e7cc14fd94b4cf24f3423636eac7876047bafad8"
+    }
+  ],
+  "level": 0,
+  "params": {
+    "cutoff": 26
+  },
+  "sort_keys": 1
+}

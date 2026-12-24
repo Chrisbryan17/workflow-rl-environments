@@ -1,0 +1,115 @@
+{
+  "endpoint_registry": [
+    {
+      "fallback": "svc-d81d01",
+      "path": "/tenant-4f8b/work-0",
+      "primary": "svc-3b5aa8"
+    },
+    {
+      "fallback": "svc-fdfe7e",
+      "path": "/tenant-1b26/work-1",
+      "primary": "svc-fca95a"
+    },
+    {
+      "fallback": "svc-47ab05",
+      "path": "/tenant-fb0c/work-2",
+      "primary": "svc-ba4c4a"
+    },
+    {
+      "fallback": "svc-d81d01",
+      "path": "/tenant-3fe6/work-3",
+      "primary": "svc-3b5aa8"
+    },
+    {
+      "fallback": "svc-fdfe7e",
+      "path": "/tenant-bb3b/work-4",
+      "primary": "svc-fca95a"
+    },
+    {
+      "fallback": "svc-47ab05",
+      "path": "/tenant-a8a8/work-5",
+      "primary": "svc-ba4c4a"
+    },
+    {
+      "fallback": "svc-d81d01",
+      "path": "/tenant-a93e/work-6",
+      "primary": "svc-3b5aa8"
+    }
+  ],
+  "family": "routes",
+  "sample_probe": {
+    "route": "/tenant-a8a8/work-5",
+    "unavailable": []
+  },
+  "service_catalog": [
+    {
+      "id": "svc-47ab05",
+      "needs": []
+    },
+    {
+      "id": "svc-d81d01",
+      "needs": []
+    },
+    {
+      "id": "svc-fdfe7e",
+      "needs": []
+    },
+    {
+      "id": "svc-3b5aa8",
+      "needs": [
+        "svc-47ab05"
+      ]
+    },
+    {
+      "id": "svc-fca95a",
+      "needs": [
+        "svc-3b5aa8",
+        "svc-d81d01",
+        "svc-fdfe7e"
+      ]
+    },
+    {
+      "id": "svc-ba4c4a",
+      "needs": [
+        "svc-47ab05"
+      ]
+    },
+    {
+      "id": "svc-6918cb",
+      "needs": [
+        "svc-47ab05",
+        "svc-ba4c4a",
+        "svc-d81d01"
+      ]
+    },
+    {
+      "id": "svc-d6caca",
+      "needs": [
+        "svc-47ab05",
+        "svc-6918cb",
+        "svc-d81d01"
+      ]
+    },
+    {
+      "id": "svc-847378",
+      "needs": [
+        "svc-47ab05"
+      ]
+    },
+    {
+      "id": "svc-8e429e",
+      "needs": [
+        "svc-fca95a",
+        "svc-fdfe7e"
+      ]
+    },
+    {
+      "id": "svc-26cc6d",
+      "needs": [
+        "svc-47ab05",
+        "svc-6918cb",
+        "svc-d81d01"
+      ]
+    }
+  ]
+}

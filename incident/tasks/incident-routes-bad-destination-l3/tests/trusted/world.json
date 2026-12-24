@@ -1,0 +1,114 @@
+{
+  "endpoint_registry": [
+    {
+      "fallback": "svc-fc232a",
+      "path": "/tenant-5f0b/work-0",
+      "primary": "svc-7572fe"
+    },
+    {
+      "fallback": "svc-a9a926",
+      "path": "/tenant-83b7/work-1",
+      "primary": "svc-8c181d"
+    },
+    {
+      "fallback": "svc-4cc9b4",
+      "path": "/tenant-4d42/work-2",
+      "primary": "svc-eb6a01"
+    },
+    {
+      "fallback": "svc-fc232a",
+      "path": "/tenant-27b4/work-3",
+      "primary": "svc-7572fe"
+    },
+    {
+      "fallback": "svc-a9a926",
+      "path": "/tenant-0150/work-4",
+      "primary": "svc-8c181d"
+    },
+    {
+      "fallback": "svc-4cc9b4",
+      "path": "/tenant-c5a2/work-5",
+      "primary": "svc-eb6a01"
+    },
+    {
+      "fallback": "svc-fc232a",
+      "path": "/tenant-a6cd/work-6",
+      "primary": "svc-7572fe"
+    }
+  ],
+  "family": "routes",
+  "sample_probe": {
+    "route": "/tenant-a6cd/work-6",
+    "unavailable": []
+  },
+  "service_catalog": [
+    {
+      "id": "svc-4cc9b4",
+      "needs": []
+    },
+    {
+      "id": "svc-fc232a",
+      "needs": []
+    },
+    {
+      "id": "svc-a9a926",
+      "needs": []
+    },
+    {
+      "id": "svc-7572fe",
+      "needs": [
+        "svc-4cc9b4",
+        "svc-a9a926"
+      ]
+    },
+    {
+      "id": "svc-8c181d",
+      "needs": [
+        "svc-7572fe",
+        "svc-fc232a"
+      ]
+    },
+    {
+      "id": "svc-eb6a01",
+      "needs": [
+        "svc-4cc9b4",
+        "svc-8c181d",
+        "svc-fc232a"
+      ]
+    },
+    {
+      "id": "svc-50f9da",
+      "needs": [
+        "svc-a9a926"
+      ]
+    },
+    {
+      "id": "svc-bc0b7b",
+      "needs": [
+        "svc-a9a926"
+      ]
+    },
+    {
+      "id": "svc-45a7de",
+      "needs": [
+        "svc-8c181d",
+        "svc-eb6a01"
+      ]
+    },
+    {
+      "id": "svc-2ff76f",
+      "needs": [
+        "svc-7572fe",
+        "svc-8c181d"
+      ]
+    },
+    {
+      "id": "svc-baffaf",
+      "needs": [
+        "svc-4cc9b4",
+        "svc-50f9da",
+        "svc-7572fe"
+      ]
+    }
+  ]
+}

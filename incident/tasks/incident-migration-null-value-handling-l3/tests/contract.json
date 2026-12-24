@@ -1,0 +1,1235 @@
+{
+  "immutable": {
+    "NOTICE.md": "2948d0d44311e503753a01ffcd55d02aa1148e1b7f05f775159f889fec655ea2",
+    "engine.py": "543aff12f6b097b67ddfbd2bbb17e75f2737e53b0d3306bfd1126ad4d3cac3c7",
+    "world.json": "629080a85c90c8e764caac53486eed355a8557b44de5ef0aa720b10ffb4aadf9"
+  },
+  "probes": [
+    [
+      {
+        "regions": [
+          "south"
+        ],
+        "statuses": [
+          "closed",
+          "hold",
+          "active"
+        ],
+        "through_date": "2025-05-22"
+      },
+      {
+        "ids": [
+          "rec-6c84b06"
+        ],
+        "missing_notes": 1,
+        "total_grams": 36000
+      }
+    ],
+    [
+      {
+        "regions": [
+          "north",
+          "west"
+        ],
+        "statuses": [
+          "closed",
+          "active"
+        ],
+        "through_date": "2025-07-07"
+      },
+      {
+        "ids": [
+          "rec-0b7a3ce",
+          "rec-1f5f357",
+          "rec-9c0cf34",
+          "rec-9c6b753",
+          "rec-a74d3a7",
+          "rec-d3bb4f0"
+        ],
+        "missing_notes": 4,
+        "total_grams": 278055
+      }
+    ],
+    [
+      {
+        "regions": [
+          "south"
+        ],
+        "statuses": [
+          "hold"
+        ],
+        "through_date": "2025-02-16"
+      },
+      {
+        "ids": [],
+        "missing_notes": 0,
+        "total_grams": 0
+      }
+    ],
+    [
+      {
+        "regions": [
+          "south",
+          "north"
+        ],
+        "statuses": [
+          "closed"
+        ],
+        "through_date": "2025-10-02"
+      },
+      {
+        "ids": [
+          "rec-6c84b06",
+          "rec-9c6b753"
+        ],
+        "missing_notes": 1,
+        "total_grams": 36020
+      }
+    ],
+    [
+      {
+        "regions": [
+          "north",
+          "west",
+          "south",
+          "central"
+        ],
+        "statuses": [
+          "closed",
+          "active",
+          "hold"
+        ],
+        "through_date": "2025-09-29"
+      },
+      {
+        "ids": [
+          "rec-0b7a3ce",
+          "rec-1f5f357",
+          "rec-532160f",
+          "rec-6c84b06",
+          "rec-888fe49",
+          "rec-9c0cf34",
+          "rec-9c6b753",
+          "rec-a74d3a7",
+          "rec-b3f8069",
+          "rec-d009181",
+          "rec-d3bb4f0",
+          "rec-e051b2d",
+          "rec-fd6227d"
+        ],
+        "missing_notes": 7,
+        "total_grams": 436171
+      }
+    ],
+    [
+      {
+        "regions": [
+          "south",
+          "central",
+          "north",
+          "west"
+        ],
+        "statuses": [
+          "hold",
+          "closed"
+        ],
+        "through_date": "2025-04-27"
+      },
+      {
+        "ids": [
+          "rec-1f5f357",
+          "rec-6c84b06",
+          "rec-888fe49",
+          "rec-9c0cf34",
+          "rec-9c6b753",
+          "rec-d3bb4f0"
+        ],
+        "missing_notes": 3,
+        "total_grams": 266020
+      }
+    ],
+    [
+      {
+        "regions": [
+          "central"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "through_date": "2025-06-27"
+      },
+      {
+        "ids": [
+          "rec-532160f",
+          "rec-b3f8069"
+        ],
+        "missing_notes": 1,
+        "total_grams": 4049
+      }
+    ],
+    [
+      {
+        "regions": [
+          "north",
+          "west"
+        ],
+        "statuses": [
+          "hold"
+        ],
+        "through_date": "2025-01-01"
+      },
+      {
+        "ids": [
+          "rec-888fe49"
+        ],
+        "missing_notes": 0,
+        "total_grams": 33000
+      }
+    ],
+    [
+      {
+        "regions": [
+          "north",
+          "central",
+          "south",
+          "west"
+        ],
+        "statuses": [
+          "active",
+          "closed",
+          "hold"
+        ],
+        "through_date": "2024-12-31"
+      },
+      {
+        "ids": [],
+        "missing_notes": 0,
+        "total_grams": 0
+      }
+    ],
+    [
+      {
+        "regions": [
+          "north",
+          "central",
+          "south",
+          "west"
+        ],
+        "statuses": [
+          "active",
+          "closed",
+          "hold"
+        ],
+        "through_date": "2025-01-01"
+      },
+      {
+        "ids": [
+          "rec-888fe49"
+        ],
+        "missing_notes": 0,
+        "total_grams": 33000
+      }
+    ],
+    [
+      {
+        "regions": [
+          "north",
+          "central",
+          "south",
+          "west"
+        ],
+        "statuses": [
+          "active",
+          "closed",
+          "hold"
+        ],
+        "through_date": "2025-01-07"
+      },
+      {
+        "ids": [
+          "rec-888fe49"
+        ],
+        "missing_notes": 0,
+        "total_grams": 33000
+      }
+    ],
+    [
+      {
+        "regions": [
+          "north",
+          "central",
+          "south",
+          "west"
+        ],
+        "statuses": [
+          "active",
+          "closed",
+          "hold"
+        ],
+        "through_date": "2025-01-08"
+      },
+      {
+        "ids": [
+          "rec-6c84b06",
+          "rec-888fe49"
+        ],
+        "missing_notes": 1,
+        "total_grams": 69000
+      }
+    ],
+    [
+      {
+        "regions": [
+          "north",
+          "central",
+          "south",
+          "west"
+        ],
+        "statuses": [
+          "active",
+          "closed",
+          "hold"
+        ],
+        "through_date": "2025-01-11"
+      },
+      {
+        "ids": [
+          "rec-6c84b06",
+          "rec-888fe49"
+        ],
+        "missing_notes": 1,
+        "total_grams": 69000
+      }
+    ],
+    [
+      {
+        "regions": [
+          "north",
+          "central",
+          "south",
+          "west"
+        ],
+        "statuses": [
+          "active",
+          "closed",
+          "hold"
+        ],
+        "through_date": "2025-01-12"
+      },
+      {
+        "ids": [
+          "rec-6c84b06",
+          "rec-888fe49",
+          "rec-9c0cf34"
+        ],
+        "missing_notes": 1,
+        "total_grams": 158000
+      }
+    ],
+    [
+      {
+        "regions": [
+          "north",
+          "central",
+          "south",
+          "west"
+        ],
+        "statuses": [
+          "active",
+          "closed",
+          "hold"
+        ],
+        "through_date": "2025-02-01"
+      },
+      {
+        "ids": [
+          "rec-6c84b06",
+          "rec-888fe49",
+          "rec-9c0cf34"
+        ],
+        "missing_notes": 1,
+        "total_grams": 158000
+      }
+    ],
+    [
+      {
+        "regions": [
+          "north",
+          "central",
+          "south",
+          "west"
+        ],
+        "statuses": [
+          "active",
+          "closed",
+          "hold"
+        ],
+        "through_date": "2025-02-02"
+      },
+      {
+        "ids": [
+          "rec-6c84b06",
+          "rec-888fe49",
+          "rec-9c0cf34",
+          "rec-9c6b753"
+        ],
+        "missing_notes": 1,
+        "total_grams": 158020
+      }
+    ],
+    [
+      {
+        "regions": [
+          "north",
+          "central",
+          "south",
+          "west"
+        ],
+        "statuses": [
+          "active",
+          "closed",
+          "hold"
+        ],
+        "through_date": "2025-02-08"
+      },
+      {
+        "ids": [
+          "rec-6c84b06",
+          "rec-888fe49",
+          "rec-9c0cf34",
+          "rec-9c6b753"
+        ],
+        "missing_notes": 1,
+        "total_grams": 158020
+      }
+    ],
+    [
+      {
+        "regions": [
+          "north",
+          "central",
+          "south",
+          "west"
+        ],
+        "statuses": [
+          "active",
+          "closed",
+          "hold"
+        ],
+        "through_date": "2025-02-09"
+      },
+      {
+        "ids": [
+          "rec-1f5f357",
+          "rec-6c84b06",
+          "rec-888fe49",
+          "rec-9c0cf34",
+          "rec-9c6b753"
+        ],
+        "missing_notes": 2,
+        "total_grams": 234020
+      }
+    ],
+    [
+      {
+        "regions": [
+          "north",
+          "central",
+          "south",
+          "west"
+        ],
+        "statuses": [
+          "active",
+          "closed",
+          "hold"
+        ],
+        "through_date": "2025-02-15"
+      },
+      {
+        "ids": [
+          "rec-1f5f357",
+          "rec-6c84b06",
+          "rec-888fe49",
+          "rec-9c0cf34",
+          "rec-9c6b753"
+        ],
+        "missing_notes": 2,
+        "total_grams": 234020
+      }
+    ],
+    [
+      {
+        "regions": [
+          "north",
+          "central",
+          "south",
+          "west"
+        ],
+        "statuses": [
+          "active",
+          "closed",
+          "hold"
+        ],
+        "through_date": "2025-02-16"
+      },
+      {
+        "ids": [
+          "rec-1f5f357",
+          "rec-6c84b06",
+          "rec-888fe49",
+          "rec-9c0cf34",
+          "rec-9c6b753",
+          "rec-d3bb4f0"
+        ],
+        "missing_notes": 3,
+        "total_grams": 266020
+      }
+    ],
+    [
+      {
+        "regions": [
+          "north",
+          "central",
+          "south",
+          "west"
+        ],
+        "statuses": [
+          "active",
+          "closed",
+          "hold"
+        ],
+        "through_date": "2025-03-15"
+      },
+      {
+        "ids": [
+          "rec-1f5f357",
+          "rec-6c84b06",
+          "rec-888fe49",
+          "rec-9c0cf34",
+          "rec-9c6b753",
+          "rec-d3bb4f0"
+        ],
+        "missing_notes": 3,
+        "total_grams": 266020
+      }
+    ],
+    [
+      {
+        "regions": [
+          "north",
+          "central",
+          "south",
+          "west"
+        ],
+        "statuses": [
+          "active",
+          "closed",
+          "hold"
+        ],
+        "through_date": "2025-03-16"
+      },
+      {
+        "ids": [
+          "rec-1f5f357",
+          "rec-532160f",
+          "rec-6c84b06",
+          "rec-888fe49",
+          "rec-9c0cf34",
+          "rec-9c6b753",
+          "rec-d3bb4f0"
+        ],
+        "missing_notes": 3,
+        "total_grams": 266069
+      }
+    ],
+    [
+      {
+        "regions": [
+          "north",
+          "central",
+          "south",
+          "west"
+        ],
+        "statuses": [
+          "active",
+          "closed",
+          "hold"
+        ],
+        "through_date": "2025-04-26"
+      },
+      {
+        "ids": [
+          "rec-1f5f357",
+          "rec-532160f",
+          "rec-6c84b06",
+          "rec-888fe49",
+          "rec-9c0cf34",
+          "rec-9c6b753",
+          "rec-d3bb4f0"
+        ],
+        "missing_notes": 3,
+        "total_grams": 266069
+      }
+    ],
+    [
+      {
+        "regions": [
+          "north",
+          "central",
+          "south",
+          "west"
+        ],
+        "statuses": [
+          "active",
+          "closed",
+          "hold"
+        ],
+        "through_date": "2025-04-27"
+      },
+      {
+        "ids": [
+          "rec-1f5f357",
+          "rec-532160f",
+          "rec-6c84b06",
+          "rec-888fe49",
+          "rec-9c0cf34",
+          "rec-9c6b753",
+          "rec-a74d3a7",
+          "rec-d3bb4f0"
+        ],
+        "missing_notes": 4,
+        "total_grams": 347069
+      }
+    ],
+    [
+      {
+        "regions": [
+          "north",
+          "central",
+          "south",
+          "west"
+        ],
+        "statuses": [
+          "active",
+          "closed",
+          "hold"
+        ],
+        "through_date": "2025-05-21"
+      },
+      {
+        "ids": [
+          "rec-1f5f357",
+          "rec-532160f",
+          "rec-6c84b06",
+          "rec-888fe49",
+          "rec-9c0cf34",
+          "rec-9c6b753",
+          "rec-a74d3a7",
+          "rec-d3bb4f0"
+        ],
+        "missing_notes": 4,
+        "total_grams": 347069
+      }
+    ],
+    [
+      {
+        "regions": [
+          "north",
+          "central",
+          "south",
+          "west"
+        ],
+        "statuses": [
+          "active",
+          "closed",
+          "hold"
+        ],
+        "through_date": "2025-05-22"
+      },
+      {
+        "ids": [
+          "rec-1f5f357",
+          "rec-532160f",
+          "rec-6c84b06",
+          "rec-888fe49",
+          "rec-9c0cf34",
+          "rec-9c6b753",
+          "rec-a74d3a7",
+          "rec-d3bb4f0",
+          "rec-e051b2d"
+        ],
+        "missing_notes": 4,
+        "total_grams": 347076
+      }
+    ],
+    [
+      {
+        "regions": [
+          "north",
+          "central",
+          "south",
+          "west"
+        ],
+        "statuses": [
+          "active",
+          "closed",
+          "hold"
+        ],
+        "through_date": "2025-05-26"
+      },
+      {
+        "ids": [
+          "rec-1f5f357",
+          "rec-532160f",
+          "rec-6c84b06",
+          "rec-888fe49",
+          "rec-9c0cf34",
+          "rec-9c6b753",
+          "rec-a74d3a7",
+          "rec-d3bb4f0",
+          "rec-e051b2d"
+        ],
+        "missing_notes": 4,
+        "total_grams": 347076
+      }
+    ],
+    [
+      {
+        "regions": [
+          "north",
+          "central",
+          "south",
+          "west"
+        ],
+        "statuses": [
+          "active",
+          "closed",
+          "hold"
+        ],
+        "through_date": "2025-05-27"
+      },
+      {
+        "ids": [
+          "rec-1f5f357",
+          "rec-532160f",
+          "rec-6c84b06",
+          "rec-888fe49",
+          "rec-9c0cf34",
+          "rec-9c6b753",
+          "rec-a74d3a7",
+          "rec-b3f8069",
+          "rec-d3bb4f0",
+          "rec-e051b2d"
+        ],
+        "missing_notes": 5,
+        "total_grams": 351076
+      }
+    ],
+    [
+      {
+        "regions": [
+          "north",
+          "central",
+          "south",
+          "west"
+        ],
+        "statuses": [
+          "active",
+          "closed",
+          "hold"
+        ],
+        "through_date": "2025-06-26"
+      },
+      {
+        "ids": [
+          "rec-1f5f357",
+          "rec-532160f",
+          "rec-6c84b06",
+          "rec-888fe49",
+          "rec-9c0cf34",
+          "rec-9c6b753",
+          "rec-a74d3a7",
+          "rec-b3f8069",
+          "rec-d3bb4f0",
+          "rec-e051b2d"
+        ],
+        "missing_notes": 5,
+        "total_grams": 351076
+      }
+    ],
+    [
+      {
+        "regions": [
+          "north",
+          "central",
+          "south",
+          "west"
+        ],
+        "statuses": [
+          "active",
+          "closed",
+          "hold"
+        ],
+        "through_date": "2025-06-27"
+      },
+      {
+        "ids": [
+          "rec-1f5f357",
+          "rec-532160f",
+          "rec-6c84b06",
+          "rec-888fe49",
+          "rec-9c0cf34",
+          "rec-9c6b753",
+          "rec-a74d3a7",
+          "rec-b3f8069",
+          "rec-d3bb4f0",
+          "rec-e051b2d",
+          "rec-fd6227d"
+        ],
+        "missing_notes": 6,
+        "total_grams": 351136
+      }
+    ],
+    [
+      {
+        "regions": [
+          "north",
+          "central",
+          "south",
+          "west"
+        ],
+        "statuses": [
+          "active",
+          "closed",
+          "hold"
+        ],
+        "through_date": "2025-07-06"
+      },
+      {
+        "ids": [
+          "rec-1f5f357",
+          "rec-532160f",
+          "rec-6c84b06",
+          "rec-888fe49",
+          "rec-9c0cf34",
+          "rec-9c6b753",
+          "rec-a74d3a7",
+          "rec-b3f8069",
+          "rec-d3bb4f0",
+          "rec-e051b2d",
+          "rec-fd6227d"
+        ],
+        "missing_notes": 6,
+        "total_grams": 351136
+      }
+    ],
+    [
+      {
+        "regions": [
+          "north",
+          "central",
+          "south",
+          "west"
+        ],
+        "statuses": [
+          "active",
+          "closed",
+          "hold"
+        ],
+        "through_date": "2025-07-07"
+      },
+      {
+        "ids": [
+          "rec-0b7a3ce",
+          "rec-1f5f357",
+          "rec-532160f",
+          "rec-6c84b06",
+          "rec-888fe49",
+          "rec-9c0cf34",
+          "rec-9c6b753",
+          "rec-a74d3a7",
+          "rec-b3f8069",
+          "rec-d3bb4f0",
+          "rec-e051b2d",
+          "rec-fd6227d"
+        ],
+        "missing_notes": 7,
+        "total_grams": 351171
+      }
+    ],
+    [
+      {
+        "regions": [
+          "north",
+          "central",
+          "south",
+          "west"
+        ],
+        "statuses": [
+          "active",
+          "closed",
+          "hold"
+        ],
+        "through_date": "2025-09-28"
+      },
+      {
+        "ids": [
+          "rec-0b7a3ce",
+          "rec-1f5f357",
+          "rec-532160f",
+          "rec-6c84b06",
+          "rec-888fe49",
+          "rec-9c0cf34",
+          "rec-9c6b753",
+          "rec-a74d3a7",
+          "rec-b3f8069",
+          "rec-d3bb4f0",
+          "rec-e051b2d",
+          "rec-fd6227d"
+        ],
+        "missing_notes": 7,
+        "total_grams": 351171
+      }
+    ],
+    [
+      {
+        "regions": [
+          "north",
+          "central",
+          "south",
+          "west"
+        ],
+        "statuses": [
+          "active",
+          "closed",
+          "hold"
+        ],
+        "through_date": "2025-09-29"
+      },
+      {
+        "ids": [
+          "rec-0b7a3ce",
+          "rec-1f5f357",
+          "rec-532160f",
+          "rec-6c84b06",
+          "rec-888fe49",
+          "rec-9c0cf34",
+          "rec-9c6b753",
+          "rec-a74d3a7",
+          "rec-b3f8069",
+          "rec-d009181",
+          "rec-d3bb4f0",
+          "rec-e051b2d",
+          "rec-fd6227d"
+        ],
+        "missing_notes": 7,
+        "total_grams": 436171
+      }
+    ],
+    [
+      {
+        "regions": [
+          "north",
+          "central",
+          "south",
+          "west"
+        ],
+        "statuses": [
+          "active",
+          "closed",
+          "hold"
+        ],
+        "through_date": "2025-10-01"
+      },
+      {
+        "ids": [
+          "rec-0b7a3ce",
+          "rec-1f5f357",
+          "rec-532160f",
+          "rec-6c84b06",
+          "rec-888fe49",
+          "rec-9c0cf34",
+          "rec-9c6b753",
+          "rec-a74d3a7",
+          "rec-b3f8069",
+          "rec-d009181",
+          "rec-d3bb4f0",
+          "rec-e051b2d",
+          "rec-fd6227d"
+        ],
+        "missing_notes": 7,
+        "total_grams": 436171
+      }
+    ],
+    [
+      {
+        "regions": [
+          "north",
+          "central",
+          "south",
+          "west"
+        ],
+        "statuses": [
+          "active",
+          "closed",
+          "hold"
+        ],
+        "through_date": "2025-10-02"
+      },
+      {
+        "ids": [
+          "rec-0b7a3ce",
+          "rec-158596c",
+          "rec-1f5f357",
+          "rec-532160f",
+          "rec-6c84b06",
+          "rec-888fe49",
+          "rec-9c0cf34",
+          "rec-9c6b753",
+          "rec-a74d3a7",
+          "rec-b3f8069",
+          "rec-d009181",
+          "rec-d3bb4f0",
+          "rec-e051b2d",
+          "rec-fd6227d"
+        ],
+        "missing_notes": 7,
+        "total_grams": 492171
+      }
+    ],
+    [
+      {
+        "regions": [
+          "north",
+          "central",
+          "south",
+          "west"
+        ],
+        "statuses": [
+          "active",
+          "closed",
+          "hold"
+        ],
+        "through_date": "2025-11-19"
+      },
+      {
+        "ids": [
+          "rec-0b7a3ce",
+          "rec-158596c",
+          "rec-1f5f357",
+          "rec-532160f",
+          "rec-6c84b06",
+          "rec-888fe49",
+          "rec-9c0cf34",
+          "rec-9c6b753",
+          "rec-a74d3a7",
+          "rec-b3f8069",
+          "rec-d009181",
+          "rec-d3bb4f0",
+          "rec-e051b2d",
+          "rec-fd6227d"
+        ],
+        "missing_notes": 7,
+        "total_grams": 492171
+      }
+    ],
+    [
+      {
+        "regions": [
+          "north",
+          "central",
+          "south",
+          "west"
+        ],
+        "statuses": [
+          "active",
+          "closed",
+          "hold"
+        ],
+        "through_date": "2025-11-20"
+      },
+      {
+        "ids": [
+          "rec-0b7a3ce",
+          "rec-158596c",
+          "rec-1f5f357",
+          "rec-532160f",
+          "rec-6c84b06",
+          "rec-6e26306",
+          "rec-888fe49",
+          "rec-9c0cf34",
+          "rec-9c6b753",
+          "rec-a74d3a7",
+          "rec-b3f8069",
+          "rec-d009181",
+          "rec-d3bb4f0",
+          "rec-e051b2d",
+          "rec-fd6227d"
+        ],
+        "missing_notes": 8,
+        "total_grams": 523171
+      }
+    ],
+    [
+      {
+        "regions": [
+          "north",
+          "central",
+          "south",
+          "west"
+        ],
+        "statuses": [
+          "active",
+          "closed",
+          "hold"
+        ],
+        "through_date": "2025-12-31"
+      },
+      {
+        "ids": [
+          "rec-0b7a3ce",
+          "rec-158596c",
+          "rec-1f5f357",
+          "rec-532160f",
+          "rec-6c84b06",
+          "rec-6e26306",
+          "rec-888fe49",
+          "rec-9c0cf34",
+          "rec-9c6b753",
+          "rec-a74d3a7",
+          "rec-b3f8069",
+          "rec-d009181",
+          "rec-d3bb4f0",
+          "rec-e051b2d",
+          "rec-fd6227d"
+        ],
+        "missing_notes": 8,
+        "total_grams": 523171
+      }
+    ]
+  ],
+  "state": {
+    "rows": {
+      "rec-0b7a3ce": {
+        "date": "2025-07-07",
+        "grams": 35,
+        "id": "rec-0b7a3ce",
+        "note": null,
+        "region": "west",
+        "status": "active"
+      },
+      "rec-158596c": {
+        "date": "2025-10-02",
+        "grams": 56000,
+        "id": "rec-158596c",
+        "note": "checked",
+        "region": "central",
+        "status": "hold"
+      },
+      "rec-1f5f357": {
+        "date": "2025-02-09",
+        "grams": 76000,
+        "id": "rec-1f5f357",
+        "note": null,
+        "region": "west",
+        "status": "closed"
+      },
+      "rec-532160f": {
+        "date": "2025-03-16",
+        "grams": 49,
+        "id": "rec-532160f",
+        "note": "checked",
+        "region": "central",
+        "status": "active"
+      },
+      "rec-6c84b06": {
+        "date": "2025-01-08",
+        "grams": 36000,
+        "id": "rec-6c84b06",
+        "note": null,
+        "region": "south",
+        "status": "closed"
+      },
+      "rec-6e26306": {
+        "date": "2025-11-20",
+        "grams": 31000,
+        "id": "rec-6e26306",
+        "note": null,
+        "region": "north",
+        "status": "closed"
+      },
+      "rec-888fe49": {
+        "date": "2025-01-01",
+        "grams": 33000,
+        "id": "rec-888fe49",
+        "note": "pending review",
+        "region": "west",
+        "status": "hold"
+      },
+      "rec-9c0cf34": {
+        "date": "2025-01-12",
+        "grams": 89000,
+        "id": "rec-9c0cf34",
+        "note": "pending review",
+        "region": "west",
+        "status": "closed"
+      },
+      "rec-9c6b753": {
+        "date": "2025-02-02",
+        "grams": 20,
+        "id": "rec-9c6b753",
+        "note": "checked",
+        "region": "north",
+        "status": "closed"
+      },
+      "rec-a74d3a7": {
+        "date": "2025-04-27",
+        "grams": 81000,
+        "id": "rec-a74d3a7",
+        "note": null,
+        "region": "north",
+        "status": "active"
+      },
+      "rec-b3f8069": {
+        "date": "2025-05-27",
+        "grams": 4000,
+        "id": "rec-b3f8069",
+        "note": null,
+        "region": "central",
+        "status": "active"
+      },
+      "rec-d009181": {
+        "date": "2025-09-29",
+        "grams": 85000,
+        "id": "rec-d009181",
+        "note": "checked",
+        "region": "north",
+        "status": "hold"
+      },
+      "rec-d3bb4f0": {
+        "date": "2025-02-16",
+        "grams": 32000,
+        "id": "rec-d3bb4f0",
+        "note": null,
+        "region": "west",
+        "status": "closed"
+      },
+      "rec-e051b2d": {
+        "date": "2025-05-22",
+        "grams": 7,
+        "id": "rec-e051b2d",
+        "note": "pending review",
+        "region": "central",
+        "status": "closed"
+      },
+      "rec-fd6227d": {
+        "date": "2025-06-27",
+        "grams": 60,
+        "id": "rec-fd6227d",
+        "note": null,
+        "region": "west",
+        "status": "hold"
+      }
+    }
+  }
+}

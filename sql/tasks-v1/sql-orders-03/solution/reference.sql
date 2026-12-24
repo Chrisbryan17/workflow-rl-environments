@@ -1,0 +1,6 @@
+WITH ranked AS (
+ SELECT *, ROW_NUMBER() OVER(PARTITION BY order_id ORDER BY day DESC, revision_id DESC) AS n
+ FROM order_rev WHERE day <= 28
+), latest AS (SELECT * FROM ranked WHERE n=1 AND state='shipped'),
+paid AS (SELECT order_id,SUM(signed_cents) AS net FROM payment WHERE day<=28 AND cleared=1 GROUP BY order_id)
+SELECT c.region,COUNT(*) AS order_count,SUM(l.gross_cents) AS gross_cents FROM latest l JOIN customer c ON c.id=l.customer_id GROUP BY c.region ORDER BY c.region;
